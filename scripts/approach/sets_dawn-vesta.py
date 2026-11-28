@@ -27,7 +27,7 @@ def frames(root):
         up = f.upper()
         if not f.startswith("/DATA/FITS/") or not m or m.group(1) != "1" or "_SAT" in up or "MOON" in up:
             continue
-        exp = float(r["EXPOSURE_DURATION"])
+        exp = float(r["EXPOSURE_DURATION"].split()[0])  # the calibrated index adds a <millisecond> unit
         exps[round(exp)] = exps.get(round(exp), 0) + 1
         if exp > MAX_EXPOSURE_MS:
             continue
