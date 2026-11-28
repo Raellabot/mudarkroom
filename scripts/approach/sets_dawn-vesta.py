@@ -4,7 +4,7 @@ import csv, datetime, re, sys, urllib.error, urllib.request
 
 VOLUMES = ["https://sbnarchive.psi.edu/pds3/dawn/fc/DWNVFC2_1B", "https://sbnarchive.psi.edu/pds3/dawn/fc/DWNVFC2_1A"]
 UA = "mudarkroom (github.com/Raellabot/mudarkroom)"
-MAX_EXPOSURE_MS = 2000
+MAX_EXPOSURE_MS = 100  # leaves out the 1.5 s navigation frames, where Vesta is overexposed
 LAST = "2011-08-11"
 
 
