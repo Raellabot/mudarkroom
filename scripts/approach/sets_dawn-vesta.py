@@ -13,6 +13,30 @@ def get(url):
         return r.read()
 
 
+LISTS = {}
+
+
+# The folder listing, cached; empty when the folder isn't there.
+def listing(folder):
+    if folder not in LISTS:
+        try:
+            LISTS[folder] = re.findall(r'href="([^"?#]+)"', get(folder + "/").decode("latin1"))
+        except urllib.error.HTTPError:
+            LISTS[folder] = []
+    return LISTS[folder]
+
+
+# Finds a frame's FITS file: the index path, or one folder deeper (DATA/FITS/FITS/, as at Ceres), matched by product stem in the folder listing.
+def locate(root, f):
+    d, stem = f.rsplit("/", 1)
+    stem = stem.split("_")[0].upper()
+    for folder in (root + d, root + "/DATA/FITS" + d[5:], root + d.replace("/DATA/FITS/", "/DATA/")):
+        hits = sorted({l.rsplit("/", 1)[-1] for l in listing(folder) if l.rsplit("/", 1)[-1].upper().startswith(stem) and l.upper().endswith((".FIT", ".FITS", ".FIT.GZ"))})
+        if hits:
+            return folder + "/" + hits[-1]
+    return None
+
+
 def frames(root):
     lines = get(f"{root}/INDEX/INDEX.TAB").decode("latin1").splitlines()
     head = [h.strip() for h in lines[0].split(",")]
@@ -36,10 +60,11 @@ def frames(root):
         iso = (datetime.date(int(y), 1, 1) + datetime.timedelta(doy - 1)).isoformat() + "T" + rest
         if iso[:10] >= LAST:
             continue
-        name = f[:-4] + ".FIT"
-        url = root + ("/DATA/FITS" + f[5:-4] + ".FIT" if root.endswith("_1B") else name)  # the calibrated volume keeps its FITS files one folder deeper (DATA/FITS/FITS/), as at Ceres
+        url = locate(root, f)
+        if not url:
+            continue
         rows.append(dict(label=r["PRODUCT_ID"], time=iso, caption="Dawn at Vesta", kind="fits", red=url, green=url, blue=url, exposure_ms=exp))
-    print(root, "exposures ms:count", sorted(exps.items()), flush=True)
+    print(root, "exposures ms:count", sorted(exps.items()), "folders found", sum(bool(v) for v in LISTS.values()), "of", len(LISTS), flush=True)
     return rows
 
 
