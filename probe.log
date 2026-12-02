@@ -1,0 +1,149 @@
+
+Q SELECT instrument_name, processing_level, granule_gid, COUNT(*) AS n FROM epn_core WHERE time_min > 2456841.5 AND time_min < 2456876.5 AND instrument_name IN ('NAVCAM','OSIRIS') GROUP BY instrument_name, processing_level, granule_gid 59 rows
+  {'instrument_name': 'NAVCAM', 'processing_level': '3', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'n': '214'}
+  {'instrument_name': 'NAVCAM', 'processing_level': '3', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'n': '214'}
+  {'instrument_name': 'NAVCAM', 'processing_level': '3', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP006-V1.0:DATA', 'n': '148'}
+  {'instrument_name': 'NAVCAM', 'processing_level': '3', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP006-V1.1:DATA', 'n': '148'}
+  {'instrument_name': 'NAVCAM', 'processing_level': '5', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'n': '214'}
+  {'instrument_name': 'NAVCAM', 'processing_level': '5', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP006-V1.0:DATA', 'n': '148'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '1', 'granule_gid': 'RO-C-OSINAC-2-PRL-67PCHURYUMOV-M05-V1.0:DATA', 'n': '1118'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '1', 'granule_gid': 'RO-C-OSINAC-2-PRL-67PCHURYUMOV-M06-V1.0:DATA', 'n': '410'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '1', 'granule_gid': 'RO-C-OSIWAC-2-PRL-67PCHURYUMOV-M05-V1.0:DATA', 'n': '751'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '1', 'granule_gid': 'RO-C-OSIWAC-2-PRL-67PCHURYUMOV-M06-V1.0:DATA', 'n': '286'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSINAC-2-PRL-67PCHURYUMOV-M05-V4.0:DATA', 'n': '2236'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSINAC-2-PRL-67PCHURYUMOV-M06-V4.0:DATA', 'n': '822'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA', 'n': '1106'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA', 'n': '410'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSIWAC-2-PRL-67PCHURYUMOV-M05-V4.0:DATA', 'n': '1502'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSIWAC-2-PRL-67PCHURYUMOV-M06-V4.0:DATA', 'n': '572'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA', 'n': '739'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '3', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA', 'n': '286'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M05-INF-REFL-V2.0:DATA', 'n': '588'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M05-INFLDSTR-V2.0:DATA', 'n': '588'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M05-REFLECT-V2.0:DATA', 'n': '4208'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M05-STR-REFL-V2.0:DATA', 'n': '4208'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M05-STRLIGHT-V2.0:DATA', 'n': '4208'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M06-INF-REFL-V2.0:DATA', 'n': '1512'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M06-INFLDSTR-V2.0:DATA', 'n': '1512'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M06-REFLECT-V2.0:DATA', 'n': '1640'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M06-STR-REFL-V2.0:DATA', 'n': '1640'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67P-M06-STRLIGHT-V2.0:DATA', 'n': '1640'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67PCHURYUMOV-M05-V3.0:DATA', 'n': '4208'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSINAC-4-PRL-67PCHURYUMOV-M06-V3.0:DATA', 'n': '1640'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M05-INF-REFL-V2.0:DATA', 'n': '68'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M05-INFLDSTR-V2.0:DATA', 'n': '68'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M05-REFLECT-V2.0:DATA', 'n': '2924'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M05-STR-REFL-V2.0:DATA', 'n': '2924'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M05-STRLIGHT-V2.0:DATA', 'n': '2924'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M06-INF-REFL-V2.0:DATA', 'n': '380'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M06-INFLDSTR-V2.0:DATA', 'n': '380'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M06-REFLECT-V2.0:DATA', 'n': '1032'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M06-STR-REFL-V2.0:DATA', 'n': '1032'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67P-M06-STRLIGHT-V2.0:DATA', 'n': '1032'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67PCHURYUMOV-M05-V3.0:DATA', 'n': '2924'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '4', 'granule_gid': 'RO-C-OSIWAC-4-PRL-67PCHURYUMOV-M06-V3.0:DATA', 'n': '1032'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V2.0:DATA', 'n': '54'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V4.0:DATA', 'n': '2104'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V2.0:DATA', 'n': '1'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V4.0:DATA', 'n': '820'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-5-PRL-67P-M05-GEO-V1.0:DATA', 'n': '3'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-5-PRL-67P-M05-GEO-V2.0:DATA', 'n': '1'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-5-PRL-67P-M05-GEOSPICE-V1.0:DATA', 'n': '1532'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-5-PRL-67P-M06-GEO-V2.0:DATA', 'n': '288'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSINAC-5-PRL-67P-M06-GEOSPICE-V1.0:DATA', 'n': '708'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M05-V2.0:DATA', 'n': '8'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M05-V4.0:DATA', 'n': '1462'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M06-V2.0:DATA', 'n': '28'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M06-V4.0:DATA', 'n': '516'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-5-PRL-67P-M05-GEOSPICE-V1.0:DATA', 'n': '1174'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-5-PRL-67P-M06-GEO-V1.0:DATA', 'n': '13'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-5-PRL-67P-M06-GEO-V2.0:DATA', 'n': '24'}
+  {'instrument_name': 'OSIRIS', 'processing_level': '5', 'granule_gid': 'RO-C-OSIWAC-5-PRL-67P-M06-GEOSPICE-V1.0:DATA', 'n': '464'}
+
+Q SELECT TOP 15 obs_id, granule_gid, time_min, time_exp_min, processing_level, target_name, access_estsize, access_url, thumbnail_url FROM epn_core WHERE time_min > 2456841.5 AND time_min < 2456876.5 AND instrument_name = 'NAVCAM' ORDER BY time_min 15 rows
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090002F', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.875023044', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2068', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090002F', 'thumbnail_url': ''}
+  {'obs_id': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090002C', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.875023044', 'time_exp_min': '', 'processing_level': '5', 'target_name': '67P', 'access_estsize': '5716', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090002C', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090002C::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090002', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'time_min': '2456841.875023044', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2667', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090002', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090002::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090604C', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.879189653', 'time_exp_min': '', 'processing_level': '5', 'target_name': '67P', 'access_estsize': '5769', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090604C', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090604C::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090604', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'time_min': '2456841.879189653', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2683', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090604', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090604::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090604F', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.879189653', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2068', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090604F', 'thumbnail_url': ''}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090803', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'time_min': '2456841.880578611', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2679', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090803', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T090803::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090803F', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.880578611', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2068', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090803F', 'thumbnail_url': ''}
+  {'obs_id': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090803C', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.880578611', 'time_exp_min': '', 'processing_level': '5', 'target_name': '67P', 'access_estsize': '5767', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090803C', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T090803C::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091002C', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.8819675', 'time_exp_min': '', 'processing_level': '5', 'target_name': '67P', 'access_estsize': '5681', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091002C', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091002C::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091002', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'time_min': '2456841.8819675', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2688', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091002', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091002::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091002F', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.8819675', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2068', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091002F', 'thumbnail_url': ''}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091602F', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.8861341667', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2068', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091602F', 'thumbnail_url': ''}
+  {'obs_id': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091602', 'granule_gid': 'RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA', 'time_min': '2456841.8861341667', 'time_exp_min': '', 'processing_level': '3', 'target_name': '67P', 'access_estsize': '2667', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091602', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-2-PRL-MTP005-V1.1:DATA:ROS_CAM1_20140703T091602::1.0'}
+  {'obs_id': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091602C', 'granule_gid': 'RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA', 'time_min': '2456841.8861341667', 'time_exp_min': '', 'processing_level': '5', 'target_name': '67P', 'access_estsize': '5713', 'access_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091602C', 'thumbnail_url': 'https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-C-NAVCAM-3-PRL-MTP005-V1.0:DATA:ROS_CAM1_20140703T091602C::1.0'}
+ fetched 688564 bytes, starts b'PK\x03\x04\x14\x00\x08\x08\x08\x00\xfb\xba\x82]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00E\x00\x00\x00RO-C-NAVCA'
+   RO-C-NAVCAM-2-PRL-MTP005-V1.0/DATA/CAM1/ROS_CAM1_20140703T090803F.LBL 9760
+PDS_VERSION_ID                 = PDS3                                         
+                                                                              
+/***      FILE CHARACTERISTICS                                            ***/
+FILE_NAME                      = "ROS_CAM1_20140703T090803F.LBL"              
+RECORD_TYPE                    = FIXED_LENGTH                                 
+RECORD_BYTES                   = 2880                                         
+FILE_RECORDS                   = 732                                          
+DATA_FORMAT                    = FITS                                         
+                                                                              
+/***      POINTERS TO DATA OBJECTS                                        ***/
+^HEADER                        = ("ROS_CAM1_20140703T090803F.FIT",1)          
+^IMAGE                         = ("ROS_CAM1_20140703T090803F.FIT",4)          
+                                                                              
+/***      IDENTIFICATION DATA ELEMENTS                                    ***/
+DATA_SET_ID                    = "RO-C-NAVCAM-2-PRL-MTP005-V1.0"              
+DATA_SET_NAME          = "ROSETTA-ORBITER 67P NAVCAM 2 PRELANDING MTP005 V1.0"
+PRODUCT_ID                     = "ROS_CAM1_20140703T090803F"                  
+PRODUCT_CREATION_TIME          = 2015-02-23T20:22:49                          
+PRODUCT_TYPE                   = EDR                                          
+PROCESSING_LEVEL_ID            = "2"                                          
+IMAGE_TIME                     = 2014-07-03T09:08:03.742                      
+START_TIME                     = 2014-07-03T09:08:01.992                      
+STOP_TIME                      = 2014-07-03T09:08:05.492                      
+SPACECRAFT_CLOCK_START_COUNT   = "1/362999214.45505"                          
+SPACECRAFT_CLOCK_STOP_COUNT    = "1/362999218.12737"                          
+MISSION_ID                     = "ROSETTA"                                    
+MISSION_NAME                   = "INTERNATIONAL ROSETTA MISSION"              
+MISSION_PHASE_NAME             = "PRELANDING MTP005"                          
+INSTRUMENT_HOST_ID             = RO                                           
+INSTRUMENT_HOST_NAME           = "ROSETTA-ORBITER"                            
+TARGET_NAME                    = "67P/CHURYUMOV-GERASIMENKO 1 (1969 R1)"      
+TARGET_TYPE                    = "COMET"                                      
+OBSERVATION_TYPE               = "NAVIGATION IMAGE"                           
+PRODUCER_ID                    = "ESA-ESAC"                                   
+PRODUCER_FULL_NAME             = "BERNHARD GEIGER"                            
+PRODUCER_INSTITUTION_NAME      = "EUROPEAN SPACE AGENCY-ESAC"                 
+                                                                              
+/***      INSTRUMENT RELATED PARAMETERS                                   ***/
+INSTRUMENT_ID                  = NAVCAM                                       
+INSTRUMENT_NAME                = "NAVIGATION CAMERA"                          
+INSTRUMENT_TYPE                = "CCD CAMERA"                                 
+CHANNEL_ID                     = "CAM1"                                       
+EXPOSURE_DURATION              =  3.50 <s>                                    
+DATA_QUALITY_ID                = "0"                                          
+DATA_QUALITY_DESC              = "0: Image Complete, 1: Lines Missing."       
+INSTRUMENT_MODE_ID             = "IMAGING"                                    
+INSTRUMENT_MODE_DESC           = "Instrument OPERATING MODE (from TM data)"   
+INSTRUMENT_TEMPERATURE         = (  -23.06 <degC>,   -1.10 <degC> )           
+INSTRUMENT_TEMPERATURE_POINT   = (       "CCD_T1",    "OPTICS_T7" )           
+                                                                              
+/***      ROSETTA MISSION SPECIFIC DATA DICTIONARY ENTRIES                ***/
+ROSETTA:CAM_ABSOLUTE_FRAME_NUMBER   = 4818293                                 
+ROSETTA:CAM_MODE_FRAME_NUMBER       = 2061                                    
+ROSETTA:CAM_COVER_POSITION          = FOC_ATT                                 
+ROSETTA:CAM_GAIN                    = HIGH                                    
+ROSETTA:CAM_DATA_VALID              = OK                                      
+ROSETTA:CAM_WINDOW_POS_ALONG_ROW    = 511                                     
+ROSETTA:CAM_WINDOW_POS_ALONG_COL    = 511                                     
+ROSETTA:CAM_MISSING_LINES           = 0                                       
+ROSETTA:PIPELINE_VERSION_ID         = "1.0.0"                                 
+                                                                              
+/***      SPACECRAFT POSITION AND POINTING (J2000)                        ***/
+COORDINATE_SYSTEM_ID           = J2000  
+
+Q SELECT TOP 15 obs_id, granule_gid, time_min, time_exp_min, processing_level, target_name, access_estsize, access_url FROM epn_core WHERE time_min > 2456841.5 AND time_min < 2456876.5 AND instrument_name = 'OSIRIS' AND obs_id LIKE 'N%' AND processing_level = 3 ORDER BY time_min 0 rows
+
+NAC level 3 rows 0 filters []
+NAC per day []
+NAVCAM per day [('20140703', 15), ('20140704', 15), ('20140705', 15), ('20140706', 15), ('20140707', 15), ('20140708', 15), ('20140709', 15), ('20140710', 15), ('20140711', 15), ('20140712', 15), ('20140713', 15), ('20140714', 15), ('20140715', 15), ('20140716', 30), ('20140718', 3), ('20140719', 15), ('20140720', 15), ('20140721', 15), ('20140722', 15), ('20140723', 30), ('20140725', 12), ('20140726', 12), ('20140727', 12), ('20140728', 12), ('20140729', 12), ('20140730', 36), ('20140731', 156), ('20140801', 126), ('20140802', 87), ('20140803', 66), ('20140804', 90), ('20140805', 84), ('20140806', 63)]
