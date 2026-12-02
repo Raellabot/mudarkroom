@@ -178,6 +178,9 @@ def prepare(args):
             chans[f] = np.roll(x, (dy, dx), axis=(0, 1))
             bads[f] = np.roll(bad, (dy, dx), axis=(0, 1))
             shifts[f] = [dy, dx, how, corr]
+        if pct >= 100:  # small body in a big frame: take out the frame's dark level first, or a raw frame's bias swamps the mask threshold
+            for f in CHANS:
+                chans[f] = chans[f] - float(np.median(chans[f][~bads[f]]))
         sky0 = ~ndimage.binary_dilation(body_mask(np.maximum.reduce([chans[f] for f in CHANS]), frac, pct)[0], iterations=25)
         for f in CHANS:
             good = sky0 & ~bads[f]
