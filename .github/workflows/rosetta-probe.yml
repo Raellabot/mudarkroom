@@ -1,0 +1,37 @@
+name: Rosetta probe
+
+# Run by hand: prints the layout of the Rosetta NAVCAM and OSIRIS approach volumes (scripts/rosetta/probe.py); log goes to a branch of its own (rosetta-probe-<run id>).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe
+        run: |
+          set -o pipefail
+          mkdir -p out
+          python -u scripts/rosetta/probe.py 2>&1 | tee out/probe.log
+      - name: Push to a branch of its own
+        if: always()
+        env:
+          RUN: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b "rosetta-probe-$RUN"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Output of run $RUN"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" "rosetta-probe-$RUN"
