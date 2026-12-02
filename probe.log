@@ -1,0 +1,63 @@
+ERR [tool] https://archives.esac.esa.int/psa/ftp/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [browser] https://archives.esac.esa.int/psa/ftp/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [tool] https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [browser] https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [tool] https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-C-NAVCAM-2-PRL-MTP005-V1.0/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [browser] https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-C-NAVCAM-2-PRL-MTP005-V1.0/ 401 Basic realm="Restricted Area" b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="UTF-8">\n    <meta name="viewport" content="width=device-width, initial-scale=1.0">\n    <meta name="robots" content="noindex, nofollow">\n\n    <!-- Favicon -->\n    <link rel="icon" type="image/x-icon" href="/errors/favicon.ico">\n\n    <style>\n '
+ERR [tool] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [browser] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [tool] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-C-NAVCAM-2-PRL-MTP005-V1.0/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [browser] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-C-NAVCAM-2-PRL-MTP005-V1.0/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [tool] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/OSIRIS/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [browser] ftp://psa.esac.esa.int/pub/mirror/INTERNATIONAL-ROSETTA-MISSION/OSIRIS/ URLError(gaierror(-2, 'Name or service not known'))
+ERR [tool] https://pds-smallbodies.astro.umd.edu/holdings/ro-c-navcam-2-prl-mtp005-v1.0/ 403  b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don\'t have permission to access this resource.</p>\n<hr>\n<address>Apache/2.4.62 Server at pds-smallbodies.astro.umd.edu Port 443</address>\n</body></html>\n'
+OK  [browser] https://pds-smallbodies.astro.umd.edu/holdings/ro-c-navcam-2-prl-mtp005-v1.0/ 2186B entries 24: ['/holdings/', '/holdings/', 'browse/', 'browse/', 'catalog/', 'catalog/', 'data/', 'data/', 'document/', 'document/', 'DOWNLOAD/', 'DOWNLOAD/', 'index/', 'index/', 'NOTES/', 'NOTES/', 'aareadme.txt', 'aareadme.txt', 'dataset.shtml', 'dataset.shtml', 'errata.txt', 'errata.txt', 'voldesc.cat', 'voldesc.cat']
+ERR [tool] https://pdssbn.astro.umd.edu/holdings/ro-c-navcam-2-prl-mtp005-v1.0/ 403  b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don\'t have permission to access this resource.</p>\n<hr>\n<address>Apache/2.4.62 Server at pdssbn.astro.umd.edu Port 443</address>\n</body></html>\n'
+OK  [browser] https://pdssbn.astro.umd.edu/holdings/ro-c-navcam-2-prl-mtp005-v1.0/ 2177B entries 24: ['/holdings/', '/holdings/', 'browse/', 'browse/', 'catalog/', 'catalog/', 'data/', 'data/', 'document/', 'document/', 'DOWNLOAD/', 'DOWNLOAD/', 'index/', 'index/', 'NOTES/', 'NOTES/', 'aareadme.txt', 'aareadme.txt', 'dataset.shtml', 'dataset.shtml', 'errata.txt', 'errata.txt', 'voldesc.cat', 'voldesc.cat']
+ERR [tool] https://sbnarchive.psi.edu/pds3/rosetta/ 404  b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088'
+ERR [browser] https://sbnarchive.psi.edu/pds3/rosetta/ 404  b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088'
+ERR [tool] https://pds-smallbodies.astro.umd.edu/data_sb/missions/rosetta/index.shtml 403  b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don\'t have permission to access this resource.</p>\n<hr>\n<address>Apache/2.4.62 Server at pds-smallbodies.astro.umd.edu Port 443</address>\n</body></html>\n'
+OK  [browser] https://pds-smallbodies.astro.umd.edu/data_sb/missions/rosetta/index.shtml 186462B entries 982: ['https://pds.nasa.gov/pds-app-bar/pds-app-bar.css', 'https://www.w3schools.com/w3css/4/w3.css', '/css-n-includes/sbn_style.css', '/css-n-includes/sbn_nav.css', '/feedback/css/feedback.css', '/index.shtml', 'https://www.nasa.gov/', '/sitemap.shtml', '/index.shtml', '/data_sb/index.shtml', '/data_sb/by_mission.shtml', '/data_sb/by_target.shtml', '/data_sb/by_datatype.shtml', '/data_other/Chandra.shtml', '/data_other/HST.shtml', '/data_other/Spitzer.shtml', 'https://archives.esac.esa.int/psa/', '/data_sb/resources/coordinate_systems.shtml', '/data_sb/resources/release_sched.shtml', '/data_sb/resources/designation_formats.shtml', '/data_sb/resources/periodic_comets.shtml', '/tools/software.shtml', '/tools/software.shtml', 'https://pds.nasa.gov/tools/tool-registry/', 'https://catch.astro.umd.edu/', 'https://maqi.astro.umd.edu//', 'https://olaf.psi.edu/', 'https://sbnapps.psi.edu/ferret/', 'http://sbib.psi.edu/', '/tools/form_sbxid.shtml', '/tools/form_cxid.shtml', 'https://naif.jpl.nasa.gov/naif/self_training.html', '/howto/index.shtml', '/howto/search_notes.shtml', '/howto/understand_PDS4.shtml', '/howto/prepare_PDS4.shtml', '/howto/review_PDS4.shtml', '/howto/understand.shtml', '/howto/prepare.shtml', '/howto/review.shtml']
+TAP SELECT TOP 3 * FROM epn_core WHERE instrument_name LIKE '%NAVCAM%' 
+ access_estsize,access_format,access_url,c1_resol_max,c1_resol_min,c1max,c1min,c2_resol_max,c2_resol_min,c2max,c2min,c3_resol_max,c3_resol_min,c3max,c3min,creation_date,datalabs_path,dataproduct_type,emergence_max,emergence_min,granule_gid,granule_uid,incidence_max,incidence_min,instrument_host_name,instrument_name,instrument_type,label_url,measurement_type,modification_date,obs_id,phase_max,phase_min,processing_level,release_date,s_region,service_title,spatial_frame_type,spectral_range_max,spectral_range_min,spectral_resolution_max,spectral_resolution_min,spectral_sampling_step_max,spectral_sampling_step_min,target_class,target_name,thumbnail_url,time_exp_max,time_exp_min,time_max,time_min,time_sampling_step_max,time_sampling_step_min
+2641,application/x-pds-zip,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060502,,,,,,,,,,,,,2021-03-16T00:13:39.321,/data/psa_psa01_datalabs01/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060502.LBL,ci,,,RO-A-NAVCAM-2-AST1-V1.1:DATA,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060502::1.0,,,Rosetta,NAVCAM,,https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060502.LBL,,2021-03-16T00:13:39.321,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060502,,,3,2017-08-25T00:00:00.0,,psa,none,,,,,,,asteroid,Steins,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060502::1.0,,,2454682.753516933,2454682.753493785,,
+2637,application/x-pds-zip,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060604,,,,,,,,,,,,,2021-03-16T00:13:34.974,/data/psa_psa01_datalabs01/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060604.LBL,ci,,,RO-A-NAVCAM-2-AST1-V1.1:DATA,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060604::1.0,,,Rosetta,NAVCAM,,https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060604.LBL,,2021-03-16T00:13:34.974,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060604,,,3,2017-08-25T00:00:00.0,,psa,none,,,,,,,asteroid,Steins,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060604::1.0,,,2454682.754246111,2454682.754188241,,
+2638,application/x-pds-zip,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060706,,,,,,,,,,,,,2021-03-16T00:13:27.89,/data/psa_psa01_datalabs01/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060706.LBL,ci,,,RO-A-NAVCAM-2-AST1-V1.1:DATA,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060706::1.0,,,Rosetta,NAVCAM,,https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/NAVCAM/RO-A-NAVCAM-2-AST1-V1.1/DATA/CAM1/ROS_CAM1_20080804T060706.LBL,,2021-03-16T00:13:27.89,RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060706,,,3,2017-08-25T00:00:00.0,,psa,none,,,,,,,asteroid,Steins,https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=IMAGE&lidvid=RO-A-NAVCAM-2-AST1-V1.1:DATA:ROS_CAM1_20080804T060706::1.0,,,2454682.7549984837,2454682.754882627,,
+
+TAP SELECT instrument_name, COUNT(*) AS n FROM epn_core WHERE time_min > 2456842 AND time_min < 2456876 GROUP BY instrument_name 
+ instrument_name,n
+ALFOSC,107
+ALICE,8433
+ASPERA-3,5008
+ASPERA-4,296
+CIVA,14
+CONSERT,11
+COSAC,1
+COSIMA,2296
+FORS2,616
+GIADA,237
+HRSC,288
+MAG,130
+MARSIS,482
+MIDAS,1387
+MIRO,79
+MaRS,450
+NAVCAM,1035
+OMEGA,30
+OSIRIS,63750
+PFS,736
+PTOLEMY,39
+ROMAP,12
+ROSETTA_HK,181
+ROSINA,87767
+RPC,2807
+RSI,154
+SD2,12
+SESAME,1
+SPICAM,432
+SPICAV-SOIR,65
+SREM,68
+VIRTIS,3840
+VMC,474
+,5
+
