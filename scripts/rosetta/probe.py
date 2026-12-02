@@ -33,41 +33,34 @@ def opened(url):
     for n in z.namelist():
         print("  ", n, z.getinfo(n).file_size, flush=True)
         if n.upper().endswith((".LBL", ".IMG")):
-            print(z.read(n)[:5000].decode("latin1", "replace").split("\nEND")[0][:5000], flush=True)
-            break
+            t = z.read(n)[:120000].decode("latin1", "replace").split("\nEND\r")[0].split("\nEND\n")[0]
+            print("\n".join(l for l in t.splitlines() if any(k in l for k in ("OBJECT", "LINES", "LINE_SAMPLES", "SAMPLE_TYPE", "SAMPLE_BITS", "FILTER", "EXPOSURE", "^", "RECORD_BYTES", "TARGET_CENTER_DISTANCE", "SC_TARGET", "IMAGE_TIME", "BINNING", "WINDOW"))), flush=True)
 
 
 def main():
-    for q in QUERIES:
-        try:
-            rows = tap(q)
-        except urllib.error.HTTPError as e:
-            print("TAP ERR", q, e.code, e.read(800), flush=True)
-            continue
-        print("\nQ", q, len(rows), "rows", flush=True)
-        for r in rows[:80]:
-            print(" ", r, flush=True)
-        if rows and "access_url" in rows[0]:
-            try:
-                opened(rows[len(rows) // 2]["access_url"])
-            except Exception as e:
-                print(" open ERR", repr(e)[:300], flush=True)
-    rows = tap(f"SELECT obs_id, time_min, time_exp_min FROM epn_core WHERE {WIN} AND instrument_name = 'OSIRIS' AND obs_id LIKE 'N%' AND processing_level = 3")
-    days, filt = {}, {}
+    nac = "RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA', 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA"
+    rows = tap(f"SELECT obs_id, time_min, access_url, access_estsize FROM epn_core WHERE {WIN} AND granule_gid IN ('{nac}')")
+    print("NAC level 3 rows", len(rows), [r["obs_id"] for r in rows[:5]], flush=True)
+    filt, days = {}, {}
     for r in rows:
-        f = r["obs_id"].split("F")[-1][:2] if "F" in r["obs_id"] else "?"
+        name = r["obs_id"].rsplit(":", 1)[-1]
+        f = name.split("F")[-1][:2] if "F" in name[16:] else "?"
         filt[f] = filt.get(f, 0) + 1
-    print("\nNAC level 3 rows", len(rows), "filters", sorted(filt.items(), key=lambda x: -x[1])[:20], flush=True)
-    for r in rows:
-        d = r["obs_id"][1:9]
-        days[d] = days.get(d, 0) + 1
-    print("NAC per day", sorted(days.items()), flush=True)
-    nv = tap(f"SELECT obs_id, time_min, time_exp_min FROM epn_core WHERE {WIN} AND instrument_name = 'NAVCAM'")
-    days, exps = {}, {}
-    for r in nv:
-        d = r["obs_id"].split("_")[-1][:8] if "_" in r["obs_id"] else r["obs_id"][:12]
-        days[d] = days.get(d, 0) + 1
-    print("NAVCAM per day", sorted(days.items()), flush=True)
+        days.setdefault(name[1:9], {}).setdefault(f, 0)
+        days[name[1:9]][f] += 1
+    print("filters", sorted(filt.items(), key=lambda x: -x[1]), flush=True)
+    for d in sorted(days):
+        print(" ", d, days[d], flush=True)
+    rows.sort(key=lambda r: r["time_min"])
+    for r in (rows[len(rows) // 4], rows[3 * len(rows) // 4]):
+        print("\nopen", r["obs_id"], r["access_estsize"], flush=True)
+        try:
+            opened(r["access_url"])
+        except Exception as e:
+            print(" open ERR", repr(e)[:300], flush=True)
+    nv = tap(f"SELECT TOP 1 obs_id, access_url FROM epn_core WHERE {WIN} AND granule_gid = 'RO-C-NAVCAM-2-PRL-MTP006-V1.1:DATA' ORDER BY time_min DESC")
+    print("\nopen NAVCAM V1.1", nv[0]["obs_id"], flush=True)
+    opened(nv[0]["access_url"])
 
 
 if __name__ == "__main__":
