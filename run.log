@@ -1,0 +1,27 @@
+sets 506
+failed 0 []
+{"sets": 506, "failed": 0, "cut_off": 257, "small": 0, "dropouts": 24, "used": 225, "top": 0.001241, "first": "2014-07-07T12:30:16.333", "last": "2014-08-06T06:43:16.608", "diam_first": 16.0, "diam_last": 1822.0, "gain": [1.0, 1.0, 1.0], "ratios": {}, "mode": "-", "roll": 15}
+{
+ "sets": 506,
+ "failed": 0,
+ "cut_off": 257,
+ "small": 0,
+ "dropouts": 24,
+ "used": 225,
+ "top": 0.001241,
+ "first": "2014-07-07T12:30:16.333",
+ "last": "2014-08-06T06:43:16.608",
+ "diam_first": 16.0,
+ "diam_last": 1822.0,
+ "gain": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "ratios": {},
+ "mode": "-",
+ "roll": 15,
+ "approach": 225,
+ "spin": 225,
+ "one_per_turn": 9
+}
