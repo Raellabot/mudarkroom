@@ -109,16 +109,21 @@ def fits(b):
         pos += -(-n * abs(bitpix) // 8 // 2880) * 2880
 
 
-# A zipped PDS3 product (as ESA's PSA serves them): the image under DATA/, read through its attached or detached label, or a FITS file.
+LABEL = {}
+
+
+# A zipped PDS3 product (as ESA's PSA serves them): the image under DATA/, read through its attached or detached label, or a FITS file; the label text is kept in LABEL["text"].
 def zipped(b):
     z = zipfile.ZipFile(io.BytesIO(b))
     names = [n for n in z.namelist() if "/DATA/" in n.upper()]
     for n in names:
         if n.upper().endswith(".IMG") and z.read(n)[:14] == b"PDS_VERSION_ID":
+            LABEL["text"] = z.read(n)[:200000].decode("latin1")
             return pds3(z.read(n))
     for n in names:
         if n.upper().endswith(".LBL"):
             text = z.read(n).decode("latin1")
+            LABEL["text"] = text
             m = re.search(r"\^IMAGE\s*=\s*\(\s*\"([^\"]+)\"", text)
             if m:
                 data = [d for d in names if d.rsplit("/", 1)[-1].upper() == m.group(1).upper()]
@@ -159,6 +164,7 @@ def prepare(args):
     try:
         gray = row["red"] == row["green"] == row["blue"]
         frames, used = {}, {}
+        LABEL.clear()
         for f in (("green",) if gray else CHANS):
             x, bad, u = read(row[f], row["kind"], row.get(f + "_scale") or 1)
             frames[f] = (x, bad)
@@ -212,23 +218,26 @@ def prepare(args):
         cy, cx = ndimage.center_of_mass(m)
         diam = float(max(ys.max() - ys.min(), xs.max() - xs.min()) + 1)
         top = float(np.percentile(rgb.max(-1)[m], 99.5))
+        v = chans["green"][m]
+        sat = float(np.mean(v >= 0.98 * np.percentile(v, 99.5))) if v.size else 0.0  # share of the body at its brightest level: large when the frame is saturated
+        dist = re.search(r"TARGET_CENTER_DISTANCE\s*=\s*([\d.]+)", LABEL.get("text", ""))
         if gray and max(h, w) > 1100:  # big gray frames are cut down to the body and a margin, so hundreds of them fit on disk
-            pad = int(max(diam, 64))
+            pad = int(max(0.6 * diam, 64))
             y0, x0 = max(0, ys.min() - pad), max(0, xs.min() - pad)
             rgb = rgb[y0:ys.max() + pad + 1, x0:xs.max() + pad + 1]
             cy, cx = cy - y0, cx - x0
         np.save(os.path.join(out, "cubes", row["label"] + ".npy"), rgb.astype(np.float16))
         return dict(label=row["label"], time=row["time"], caption=row["caption"], gray=gray, cy=float(cy), cx=float(cx), diam=diam, whole=whole, size=[h, w],
-                    top=top, shifts=shifts, lost=lost, ratio=ratio, white=white, files=used)
+                    top=top, shifts=shifts, lost=lost, ratio=ratio, white=white, files=used, sat=sat, area=area, dist=float(dist.group(1)) if dist else None)
     except Exception as e:
         return dict(label=row["label"], time=row["time"], error=repr(e)[:300])
 
 
-def compose(info, out, top, spin, gain, note):
+def compose(info, out, top, spin, gain, note, scale=None):
     rgb = np.load(os.path.join(out, "cubes", info["label"] + ".npy")).astype(np.float32)
     pic = Image.fromarray(render(rgb, info.get("top_roll", top), np.ones(3, np.float32) if info["gray"] else gain))
     cy, cx = info["cy"], info["cx"]
-    s = SPIN_DIAMETER / info["diam"] if spin else min(1.0, CANVAS / max(pic.width, pic.height))  # a frame bigger than the canvas is shrunk to fit
+    s = SPIN_DIAMETER / info["diam"] if spin else scale if scale else min(1.0, CANVAS / max(pic.width, pic.height))  # a frame bigger than the canvas is shrunk to fit (small-body runs use one scale for the whole movie)
     if s != 1.0:
         pic = pic.resize((max(1, round(pic.width * s)), max(1, round(pic.height * s))), Image.LANCZOS)
         cy, cx = cy * s, cx * s
@@ -239,11 +248,11 @@ def compose(info, out, top, spin, gain, note):
     return canvas
 
 
-def write(infos, out, name, top, spin, fps, gain, note):
+def write(infos, out, name, top, spin, fps, gain, note, scale=None):
     d = os.path.join(out, "frames-" + name)
     os.makedirs(d, exist_ok=True)
     for i, info in enumerate(infos):
-        compose(info, out, top, spin, gain, note).save(os.path.join(d, f"{i:04d}.png"))
+        compose(info, out, top, spin, gain, note, scale).save(os.path.join(d, f"{i:04d}.png"))
     movie(d, os.path.join(out, name + ".mp4"), fps)
     subprocess.run(["rm", "-rf", d])
     return len(infos)
@@ -286,10 +295,20 @@ def main(sets, out, rotation_hours, mode="-", frac="0.05", min_diam="0", roll="0
     else:
         bad, med = set(), {}
     good = [i for i in ok if max(i["lost"].values()) <= MAX_LOST and id(i) not in bad]
+    small = float(pct) >= 100
+    if small:  # small-body runs: drop saturated frames and frames whose size doesn't match the body's distance (something else picked up)
+        good = [i for i in good if not (i["sat"] > 0.25 and i["area"] > 500)]
+        dk = [i["diam"] * i["dist"] for i in good if i.get("dist")]
+        if dk:
+            k = float(np.median(dk))
+            good = [i for i in good if not i.get("dist") or 0.55 <= i["diam"] * i["dist"] / k <= 1.8]
     good.sort(key=lambda i: i["time"])
     top = float(np.median([i["top"] for i in good]))
     r = int(roll)
-    if r > 0:  # each frame's white point is the median top of its neighbors, so brightness drifts smoothly as the phase changes
+    if small:  # each frame on its own white point: exposures and filters vary a lot from frame to frame
+        for i in good:
+            i["top_roll"] = i["top"]
+    elif r > 0:  # each frame's white point is the median top of its neighbors, so brightness drifts smoothly as the phase changes
         tops = [i["top"] for i in good]
         for n, i in enumerate(good):
             i["top_roll"] = float(np.median(tops[max(0, n - r):n + r + 1]))
@@ -299,9 +318,16 @@ def main(sets, out, rotation_hours, mode="-", frac="0.05", min_diam="0", roll="0
                   gain=[round(float(v), 4) for v in gain], ratios=med, mode=mode, roll=r)
     print(json.dumps(counts), flush=True)
     rot = timedelta(hours=float(rotation_hours))
-    counts["approach"] = write(good, out, "approach", top, False, FPS, gain, note)
-    counts["spin"] = write(good, out, "spin", top, True, FPS, gain, note)
-    counts["one_per_turn"] = write(one_per_turn(good, rot), out, "one-per-turn", top, False, 6, gain, note)
+    if small:
+        scale = min(1.0, 0.85 * CANVAS / max(i["diam"] for i in good))
+        big = [i for i in good if i["diam"] >= SPIN_DIAMETER / 4]
+        counts.update(scale=round(scale, 4), spin_first=big[0]["time"] if big else None)
+        counts["approach"] = write(good, out, "approach", top, False, FPS, gain, note, scale)
+        counts["spin"] = write(big, out, "spin", top, True, FPS, gain, note) if big else 0
+    else:
+        counts["approach"] = write(good, out, "approach", top, False, FPS, gain, note)
+        counts["spin"] = write(good, out, "spin", top, True, FPS, gain, note)
+        counts["one_per_turn"] = write(one_per_turn(good, rot), out, "one-per-turn", top, False, 6, gain, note)
     json.dump(counts, open(os.path.join(out, "summary.json"), "w"), indent=1)
     print(json.dumps(counts, indent=1))
     subprocess.run(["rm", "-rf", os.path.join(out, "cubes")])
