@@ -1,0 +1,180 @@
+NAC level 3 rows 1516 ['RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140704T023416323ID30F28', 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140704T023425628ID30F28', 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140704T023448783ID30F24', 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140704T023457558ID30F24', 'RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140704T095557328ID30F22']
+filters [('22', 407), ('24', 187), ('28', 169), ('41', 141), ('23', 123), ('71', 123), ('82', 99), ('16', 90), ('27', 69), ('51', 36), ('61', 36), ('15', 36)]
+  20140704 {'28': 2, '24': 2, '22': 36}
+  20140705 {'28': 2, '24': 2}
+  20140706 {'28': 2, '24': 2}
+  20140707 {'28': 11, '24': 11, '22': 9, '23': 9, '16': 9, '27': 9, '41': 9, '51': 9, '61': 9, '71': 9, '15': 9}
+  20140708 {'28': 2, '24': 2}
+  20140711 {'28': 2, '24': 2, '22': 36}
+  20140712 {'28': 2, '24': 2}
+  20140713 {'22': 12, '28': 2, '24': 2}
+  20140714 {'28': 9, '24': 9, '22': 43, '23': 7, '16': 7, '27': 7, '41': 7, '51': 7, '61': 7, '71': 7, '15': 7}
+  20140715 {'22': 2, '23': 2, '24': 4, '16': 2, '27': 2, '28': 4, '41': 2, '51': 2, '61': 2, '71': 2, '15': 2}
+  20140718 {'28': 2, '24': 2}
+  20140719 {'28': 2, '24': 2}
+  20140720 {'28': 2, '24': 2, '22': 36}
+  20140721 {'28': 10, '24': 10, '22': 8, '23': 8, '16': 8, '27': 8, '41': 8, '51': 8, '61': 8, '71': 8, '15': 8}
+  20140722 {'22': 1, '23': 1, '24': 3, '16': 1, '27': 1, '28': 3, '41': 1, '51': 1, '61': 1, '71': 1, '15': 1}
+  20140725 {'28': 11, '24': 11, '22': 45, '23': 9, '16': 9, '41': 9, '71': 9}
+  20140726 {'28': 10, '24': 10, '22': 8, '23': 8, '16': 8, '41': 8, '71': 8}
+  20140727 {'22': 1, '23': 1, '24': 3, '16': 1, '28': 3, '41': 1, '71': 1}
+  20140728 {'28': 10, '24': 10, '22': 8, '23': 8, '16': 8, '27': 8, '41': 8, '51': 8, '61': 8, '71': 8, '15': 8}
+  20140729 {'22': 13, '23': 1, '24': 3, '16': 1, '27': 1, '28': 3, '41': 1, '51': 1, '61': 1, '71': 1, '15': 1}
+  20140730 {'28': 14, '24': 14, '22': 48, '23': 12, '16': 12, '41': 12, '71': 12}
+  20140731 {'22': 16, '23': 16, '24': 18, '16': 16, '28': 18, '41': 16, '71': 16}
+  20140801 {'22': 8, '23': 16, '24': 18, '16': 8, '28': 18, '41': 16, '71': 16, '82': 39, '27': 8}
+  20140802 {'82': 1, '23': 1, '24': 1, '27': 1, '28': 1, '41': 1, '71': 1}
+  20140803 {'82': 59, '23': 16, '24': 25, '27': 16, '28': 16, '41': 25, '71': 16}
+  20140804 {'22': 31, '24': 1, '41': 1}
+  20140805 {'22': 32, '24': 9, '41': 9, '23': 1, '27': 1, '28': 1, '71': 1}
+  20140806 {'22': 14, '23': 7, '24': 7, '27': 7, '28': 7, '41': 7, '71': 7}
+
+open RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0:DATA:N20140720T093447540ID30F22 36889
+ fetched 17817316 bytes, starts b'PK\x03\x04\x14\x00\x08\x08\x08\x00*\xbb\x82]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00S\x00\x00\x00RO-C-OSINA'
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0/DATA/2014_07/N20140720T093447540ID30F22.IMG 37774336
+RECORD_BYTES                                  = 512
+/* POINTERS TO DATA OBJECTS */
+^IMAGE                                        = 51
+^SIGMA_MAP_IMAGE                              = 32819
+^QUALITY_MAP_IMAGE                            = 65587
+^HISTORY                                      = 44
+EXPOSURE_TYPE                 = "MANUAL"
+    "The values of the keywords SC_SUN_POSITION_VECTOR SC_TARGET_POSITION_VECT
+    OR and SC_TARGET_VELOCITY_VECTOR are related to the Earth Mean Equator 
+SC_TARGET_POSITION_VECTOR     = (1152.381 <km>, -4845.349 <km>, -2884.598 <km>
+SC_TARGET_VELOCITY_VECTOR     = (-0.000 <km/s>, 0.007 <km/s>, 0.004 <km/s>)
+TARGET_CENTER_DISTANCE        = 5755.54475 <km>
+    ROSETTA:OVERCLOCKING_LINES_FLAG = FALSE
+    ROSETTA:EXPOSURE_STATUS_ID = SUCCESS
+    FILTER_NUMBER             = 22
+    FILTER_NAME               = "FFP-Vis_Orange"
+    EXPOSURE_DURATION         = 1.3000 <s>
+    ROSETTA:COMMANDED_FILTER_NUMBER = 22
+    ROSETTA:COMMANDED_FILTER_NAME = "FFP-Vis_Orange"
+    ROSETTA:HARDWARE_BINNING_ID = "1x1"
+    ROSETTA:OVERCLOCKING_LINES_FLAG = FALSE
+    ROSETTA:WINDOWING_ENABLED_FLAG = TRUE
+    ROSETTA:AUTOEXPOSURE_FLAG = FALSE
+    ROSETTA:DUAL_EXPOSURE_FLAG = FALSE
+    ROSETTA:SMOOTH_FILTER_ID  = (NONE, NONE, NONE, NONE, NONE, NONE, NONE, 
+    ROSETTA:SQRT_FILTER_FLAG  = (FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, 
+/* BLADE1_PULSE_ARRAY OBJECT */
+/* BLADE2_PULSE_ARRAY OBJECT */
+/* IMAGE OBJECTS */
+OBJECT                                        = QUALITY_MAP_IMAGE
+    LINES                                     = 2048
+    LINE_SAMPLES                              = 2048
+    SAMPLE_TYPE                               = LSB_UNSIGNED_INTEGER
+    SAMPLE_BITS                               = 8
+END_OBJECT                                    = QUALITY_MAP_IMAGE
+OBJECT                                        = SIGMA_MAP_IMAGE
+    LINES                                     = 2048
+    LINE_SAMPLES                              = 2048
+    SAMPLE_TYPE                               = PC_REAL
+    SAMPLE_BITS                               = 32
+END_OBJECT                                    = SIGMA_MAP_IMAGE
+OBJECT                                        = IMAGE
+    LINES                                     = 2048
+    LINE_SAMPLES                              = 2048
+    SAMPLE_TYPE                               = PC_REAL
+    SAMPLE_BITS                               = 32
+END_OBJECT                                    = IMAGE
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0/AAREADME.TXT 5604
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0/VOLDESC.CAT 1781
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M05-V1.0/ERRATA.TXT 1760
+   inventory.txt 242
+
+open RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA:N20140801T152201568ID30F82 9240
+ fetched 4680797 bytes, starts b'PK\x03\x04\x14\x00\x08\x08\x08\x006\xbb\x82]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00S\x00\x00\x00RO-C-OSINA'
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0/DATA/2014_08/N20140801T152201568ID30F82.IMG 9461248
+RECORD_BYTES                                  = 512
+/* POINTERS TO DATA OBJECTS */
+^IMAGE                                        = 48
+^SIGMA_MAP_IMAGE                              = 8240
+^QUALITY_MAP_IMAGE                            = 16432
+^HISTORY                                      = 41
+EXPOSURE_TYPE                 = "MANUAL"
+    "The values of the keywords SC_SUN_POSITION_VECTOR SC_TARGET_POSITION_VECT
+    OR and SC_TARGET_VELOCITY_VECTOR are related to the Earth Mean Equator 
+SC_TARGET_POSITION_VECTOR     = (376.879 <km>, -612.344 <km>, -300.275 <km>)
+SC_TARGET_VELOCITY_VECTOR     = (-0.001 <km/s>, 0.003 <km/s>, 0.002 <km/s>)
+TARGET_CENTER_DISTANCE        = 779.21002 <km>
+    ROSETTA:OVERCLOCKING_LINES_FLAG = FALSE
+    ROSETTA:EXPOSURE_STATUS_ID = SUCCESS
+    FILTER_NUMBER             = 82
+    FILTER_NAME               = "Neutral_Orange"
+    EXPOSURE_DURATION         = 1.6280 <s>
+    ROSETTA:COMMANDED_FILTER_NUMBER = 82
+    ROSETTA:COMMANDED_FILTER_NAME = "Neutral_Orange"
+    ROSETTA:HARDWARE_BINNING_ID = "1x1"
+    ROSETTA:OVERCLOCKING_LINES_FLAG = FALSE
+    ROSETTA:WINDOWING_ENABLED_FLAG = TRUE
+    ROSETTA:AUTOEXPOSURE_FLAG = FALSE
+    ROSETTA:DUAL_EXPOSURE_FLAG = FALSE
+    ROSETTA:SMOOTH_FILTER_ID  = (NONE, NONE, NONE, NONE, NONE, NONE, NONE, 
+    ROSETTA:SQRT_FILTER_FLAG  = (FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, 
+/* BLADE1_PULSE_ARRAY OBJECT */
+/* BLADE2_PULSE_ARRAY OBJECT */
+/* IMAGE OBJECTS */
+OBJECT                                        = QUALITY_MAP_IMAGE
+    LINES                                     = 1024
+    LINE_SAMPLES                              = 1024
+    SAMPLE_TYPE                               = LSB_UNSIGNED_INTEGER
+    SAMPLE_BITS                               = 8
+END_OBJECT                                    = QUALITY_MAP_IMAGE
+OBJECT                                        = SIGMA_MAP_IMAGE
+    LINES                                     = 1024
+    LINE_SAMPLES                              = 1024
+    SAMPLE_TYPE                               = PC_REAL
+    SAMPLE_BITS                               = 32
+END_OBJECT                                    = SIGMA_MAP_IMAGE
+OBJECT                                        = IMAGE
+    LINES                                     = 1024
+    LINE_SAMPLES                              = 1024
+    SAMPLE_TYPE                               = PC_REAL
+    SAMPLE_BITS                               = 32
+END_OBJECT                                    = IMAGE
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0/AAREADME.TXT 5604
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0/VOLDESC.CAT 1781
+   RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0/ERRATA.TXT 1760
+   inventory.txt 242
+
+open NAVCAM V1.1 RO-C-NAVCAM-2-PRL-MTP006-V1.1:DATA:ROS_CAM1_20140806T230718
+ fetched 935742 bytes, starts b'PK\x03\x04\x14\x00\x08\x08\x08\x00D\xbb\x82]\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00D\x00\x00\x00RO-C-NAVCA'
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/DATA/CAM1/ROS_CAM1_20140806T230718.LBL 8960
+RECORD_BYTES                   = 2048                                         
+/***      POINTERS TO DATA OBJECTS                                        ***/
+^IMAGE                         = ("ROS_CAM1_20140806T230718.IMG",1)           
+IMAGE_TIME                     = 2014-08-06T23:07:18.228                      
+EXPOSURE_DURATION              =  3.00 <s>                                    
+ROSETTA:CAM_WINDOW_POS_ALONG_ROW    = 511                                     
+ROSETTA:CAM_WINDOW_POS_ALONG_COL    = 511                                     
+ROSETTA:CAM_MISSING_LINES           = 0                                       
+SC_TARGET_POSITION_VECTOR      = (          70.342 <km>,                      
+SC_TARGET_VELOCITY_VECTOR      = (          -0.392 <m/s>,                     
+TARGET_CENTER_DISTANCE         =      92.558 <km>                             
+The values of the keywords SC_SUN_POSITION_VECTOR, SC_TARGET_POSITION_VECTOR, 
+SC_TARGET_VELOCITY_VECTOR, CELESTIAL_NORTH_CLOCK_ANGLE, RIGHT_ASCENSION, and  
+All values are computed for the time t = IMAGE_TIME. Distances are given in   
+OBJECT                         = IMAGE                                        
+   LINES                       = 1024                                         
+   LINE_SAMPLES                = 1024                                         
+   SAMPLE_TYPE                 = LSB_UNSIGNED_INTEGER                         
+   SAMPLE_BITS                 = 16                                           
+   SOURCE_SAMPLE_BITS          = 12                                           
+END_OBJECT                     = IMAGE                                        
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/DATA/CAM1/ROS_CAM1_20140806T230718.IMG 2097152
+ê ê ÷ ì ì ë ê ë ì í ê é ë ë ê ê ê ë ï ë ì ê ë ê ê ê ë ì ì í ì æ ë ì ë ÷ ê é &ì ê ë ë ë ì ê ê ë é ë ì ë ì ê í ì é ì ê ê ë ë í ì ë ê ë ë ÷ ë ë ç ç ÿ ë û ì é é é è é ê ê ë ê ì ê ð ë ê é é ê ì é ì ð ë ì ê ï ë ì ë ë ê ì þ ê ë ë ì ì í ì ê ë ì ì ï ê ì í ë ì ê ñ ì î ê ì è î ë ì ê ë ë í ë ì $é í ë ì í í ë í ì í í ì ì ë í ë í  î î ï í ë í ï é î ì í ë ë í ò ê ì í ì í î ê ë ì î "î ì í î ì î í û í í ï ê ñ í ì ì é î ë ë ñ ë ê î ð î ë í ì ë ì í é î ë í í í ì í ì ð ô í ë î í í ë í ë í ë î ë ì ï í î ì ï î í ì í î î ô í í í î î í í ì î í ï ì ë î ê ê ì í ý î ë î ì õ ë î í ï ù í í í î ñ í î ì ð í í ï î ú í î î ï í ì î í ì í î ï î õ í û î ì ð ó ï í ð ù ô õ ï í î ï í ü ñ î ë í ì ì î í î í î í í ë ñ ï í î ý ô ì ë î î í ì õ í ì í î í ï ï í í ï î é í í î ì î í î í ì ð ñ í í ð í ð î  í ï ð ð ï ï ú ë í í î î ï î î ï ì î í î î î î ì ð ê é ï ï í ñ í ñ î ú í ì ì î î î î õ ó í ì ï í ì î ð í ð ï ð î ñ î ð ð ò ð í ï ð ñ î ñ ð ò ó ð î ð ò ë ï ì ï í ï í í î ï í ð î í ï î ô î ï î í ï î î ï ì í ï ï í î ï ð ï ï ñ î í ð ñ é î í ô ó ó î ñ ñ ï î ñ é î ï ð ð î ð ï ö î ï ï î ð ð î î ò î ð ð í ì î ë î ð î ð ñ î ï ð ï ï ñ ï ñ ð ó ó ð ð ü ð í õ í ï ð ñ ð î ì ñ î ð ñ þ ð ð ð ð ù ð ð î ò ð ô ñ ð ñ ñ ð é ï î ï í ï î ï î ñ ï ò ï ï í ð ï î ô ñ ú î ì î ï ñ ï ð ï í î í ñ ï ð ï ð õ î ï  í ï ï ï ï ï í ð ñ î ù ð ð î ï ô ð ø û ñ î ï ï ð ï ï î î ð î ð ñ ð ò î ó ï ñ ñ ï ñ ñ ð î ï ï ð ï ñ ñ ø ï î î î ð ÿ î ð ò î ï î ï ï î ë ö î ñ ö ò ð ð ï ð ð ò ñ ï ï î ü ï ð ñ ñ î ï ò ï î î í î í í ê î î ñ ï ü ï ï î î ï ñ ñ ò õ í ï ì î î ð ó î ð î ï î î ñ í ï ï ï î î î î í ñ î ï ì ô ì í ì î í ÷ ï ð é ï ï ð î í í î î í î ï ë ï î í í í ï í í ï í ï ë ñ í ï í ï ì î í ì í í ì í í ð í ì ì í í ò ë í í ï ë í ï í ë î ì ñ ñ ð í í ñ î ü ï ð î î ï ì í î ì ë î ì í ì í í ì í ì ì ì ð ï ì ì î ì î í î î ì ì î í û ê é î í ì ë ì í ì ï î ï ì ì í í ì ë î í ð ê ì í ì ë î é ð ë ê ï ë ð ë ï ì ì ì ì ë ì ë ì ï ì î ì ê í ê ì ì î ë í í í ì ì ì í ì ì ê ì ì ì í ë ë î ë ë í ì ì ë í ì í í î ë í í í ë þ ï î ë ô í î ô î î î í î í ê ë ë ë ì ì ì í ì í í í ë ê ì ì ï ë í ì í ì ì î ì ë ì ì ì ë ì ë î ë ë ê ì ì ì ì è ë í ï é ë í ó ë ì ë ì ë ì ê ê ì ë ÷ ë í ì é ï ê ë ë ë ì ë ê é ê ë é é ë ð é ë ê ì ê ê ê é ì ë ë ê í ê ê ö ê ê é é ê ê è ë ë æ è ô í ^ô ë é ê è ç ê ï é ë í í ñ í ë ì ê ì ì ê ê ë í ì í ì ì ë ì ì í î é ò í ê ë ë ë ì ì õ í ë ì ì ì ë ë í î ú ë í ë í í ì ë è ë ê ë $è ï í ì ê í ë ñ î ñ ì î ì ó í ì î í í ì î ö ë ì ë ê í ì ï ñ í ñ í ï í è ê í ê ì ë í ï í í î î í ñ ë í í î ï í ï õ î ì ñ ê ï =í í í ì í ñ ì ï ï î ì ì ë ï ê 
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/BROWSE/CAM1/ROS_CAM1_20140806T230718.LBL 1840
+^BROWSE_IMAGE                  = "ROS_CAM1_20140806T230718.JPG"               
+OBJECT                         = BROWSE_IMAGE                                 
+   LINES                       = 1024                                         
+   LINE_SAMPLES                = 1024                                         
+   SAMPLE_TYPE                 = UNSIGNED_INTEGER                             
+   SAMPLE_BITS                 = 8                                            
+END_OBJECT                     = BROWSE_IMAGE                                 
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/BROWSE/CAM1/ROS_CAM1_20140806T230718.JPG 76188
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/AAREADME.TXT 17680
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/.PDSVOLUME.XML 876632
+   RO-C-NAVCAM-2-PRL-MTP006-V1.1/VOLDESC.CAT 3528
+   inventory.txt 415
