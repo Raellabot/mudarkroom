@@ -1,11 +1,11 @@
 name: Bulge probe
 
-# Run by hand: lists Hubble program 17776 (Roman galactic bulge fields) in MAST; the report is the run's artifact.
+# Run by hand: lists Hubble program 17776 (Roman galactic bulge fields) in MAST; the report goes to the `results` branch.
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probe:
@@ -18,10 +18,16 @@ jobs:
           python-version: "3.12"
       - run: pip install astropy astroquery numpy
       - run: python -u scripts/bulge/probe.py out 2>&1 | tee probe.log
-      - uses: actions/upload-artifact@v4
+      - name: Save to the results branch
         if: always()
-        with:
-          name: bulge-probe
-          path: |
-            out
-            probe.log
+        run: |
+          cp probe.log out/ || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin results
+          git worktree add -q -B results /tmp/mc origin/results
+          mkdir -p "/tmp/mc/bulge/probe-$GITHUB_RUN_ID"
+          cp -r out/. "/tmp/mc/bulge/probe-$GITHUB_RUN_ID/"
+          git -C /tmp/mc add -f bulge
+          git -C /tmp/mc commit -q -m "Bulge probe (run $GITHUB_RUN_ID)" || { echo "no changes"; exit 0; }
+          for i in 1 2 3 4 5; do git -C /tmp/mc push -q origin results && break; git -C /tmp/mc pull -q --rebase origin results; sleep 5; done
