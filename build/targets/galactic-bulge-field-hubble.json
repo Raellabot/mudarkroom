@@ -34,7 +34,8 @@
       "program": "17776",
       "instrument": "ACS/WFC",
       "radius_deg": 0.02,
-      "product_match": "_drc\\.fits$"
+      "product_match": "_drc\\.fits$",
+      "trail_pieces": true
     },
     "layers": [
       {
