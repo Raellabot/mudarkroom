@@ -1,0 +1,86 @@
+{
+  "id": "galactic-bulge-field-hubble",
+  "name": "Galactic Bulge Star Field (Hubble)",
+  "blurb": "A crowded patch of the Milky Way's central bulge in Sagittarius, about 26,000 light-years away, imaged by Hubble's ACS to prepare for the Roman Space Telescope.",
+  "type": "Star field",
+  "aliases": [
+    "galactic bulge",
+    "Milky Way bulge",
+    "galactic center",
+    "Sagittarius",
+    "GBTDS-HD70",
+    "Roman",
+    "Galactic Bulge Time-Domain Survey",
+    "microlensing",
+    "star field",
+    "ocean of stars"
+  ],
+  "missions": [
+    "Hubble"
+  ],
+  "story": "Nearly every point of light here is a star in the crowded hub of our galaxy. Hubble photographed this field, one of many in a survey that began in 2025, so astronomers know these stars before NASA's Roman Space Telescope watches the same region for microlensing, the brief brightening when a foreground star or planet bends the light of a star behind it.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      268.542,
+      -29.0859
+    ],
+    "size_px": [
+      4400,
+      4400
+    ],
+    "arcsec_per_pixel": 0.05,
+    "hubble": {
+      "program": "17776",
+      "instrument": "ACS/WFC",
+      "radius_deg": 0.02,
+      "product_match": "_drc\\.fits$"
+    },
+    "layers": [
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F606W",
+        "filter": "F606W",
+        "center_nm": 591.8,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F814W",
+        "filter": "F814W",
+        "center_nm": 805.7,
+        "primary_source": "https://mast.stsci.edu"
+      }
+    ],
+    "credit": "Data: NASA, ESA, STScI (Hubble, program 17776, S. Terry et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
+        "url": "https://mast.stsci.edu"
+      },
+      {
+        "name": "NASA: Hubble Views Ocean of Stars in Groundwork for Roman",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-03",
+    "claims": [
+      {
+        "text": "about 26,000 light-years",
+        "source": "https://science.nasa.gov/missions/hubble/hubble-probes-the-archeology-of-our-milky-ways-ancient-hub/"
+      },
+      {
+        "text": "Sagittarius; Hubble survey (program 17776) of the region Roman's Galactic Bulge Time-Domain Survey will watch for microlensing; survey began spring 2025",
+        "source": "https://science.nasa.gov/missions/roman-space-telescope/hubble-survey-sets-up-romans-future-look-near-milky-ways-center/"
+      },
+      {
+        "text": "field GBTDS-HD70 is the lead picture of the Nov 25 2026 release",
+        "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/"
+      }
+    ]
+  }
+}

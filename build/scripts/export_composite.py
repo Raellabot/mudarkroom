@@ -1,7 +1,7 @@
 # Builds a Hubble + Spitzer subject: Hubble HLSP mosaics from MAST and Spitzer SEIP mosaics from IRSA, resampled onto one sky grid, then exported like any target.
 # usage: export_composite.py part targets/<id>.json PARTDIR LAYER_INDEX   (one layer onto the grid, saved as PARTDIR/<i>.npz)
 #        export_composite.py build targets/<id>.json PARTDIR OUTDIR      (all saved layers into a manifest)
-import gzip, json, os, shutil, sys, time, urllib.parse, urllib.request, warnings
+import gzip, json, os, re, shutil, sys, time, urllib.parse, urllib.request, warnings
 import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 from astropy.io import fits
@@ -122,6 +122,8 @@ def hubble_files(src, filt):
             continue
         d = np.hypot((float(o["s_ra"]) - ra0) * np.cos(np.radians(dec0)), float(o["s_dec"]) - dec0)
         if d > h.get("radius_deg", 0.45):
+            continue
+        if h.get("product_match") and not re.search(h["product_match"], os.path.basename(url)):
             continue
         keep.append((os.path.basename(url), url))
     print(f"{filt}: {len(obs)} rows in MAST, {len(keep)} combined images near the grid", flush=True)
