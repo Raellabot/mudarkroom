@@ -1,0 +1,45 @@
+name: Mars frames
+
+# Run by hand: downloads the rover frames listed in a catalog csv (scripts/mars/fetch_frames.py); results go to a branch of their own (mars-frames-<run id>).
+on:
+  workflow_dispatch:
+    inputs:
+      csv:
+        description: "catalog/NAME.csv with utc,url columns"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch frames
+        env:
+          CSV: ${{ inputs.csv }}
+        run: |
+          set -o pipefail
+          echo "$CSV" | grep -Eq '^catalog/[A-Za-z0-9._-]+\.csv$'
+          mkdir -p out
+          cp "$CSV" out/
+          python -u scripts/mars/fetch_frames.py "$CSV" out/frames 2>&1 | tee out/run.log
+      - name: Push to a branch of its own
+        if: always()
+        env:
+          RUN: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b "mars-frames-$RUN"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Output of run $RUN"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" "mars-frames-$RUN"
