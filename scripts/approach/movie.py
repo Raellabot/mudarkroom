@@ -1,5 +1,5 @@
 # Approach movies from any mission's frames: reads a set list (one row per color set or single gray frame), downloads and reads each frame (VICAR, PDS3 or FITS), aligns the channels, centers the body, renders on one fixed brightness scale and writes three movies with ffmpeg.
-# Usage: movie.py SETS.csv OUTDIR ROTATION_HOURS [white|-] [frac] [min_diam] [roll] [pct]  (roll: smooth each frame's white point over this many neighbors each side; pct: frame percentile taken as the body's brightest part, 100 for a small body in a big frame)
+# Usage: movie.py SETS.csv OUTDIR ROTATION_HOURS [white|-] [frac] [min_diam] [roll] [pct] [curve]  (roll: smooth each frame's white point over this many neighbors each side; pct: frame percentile taken as the body's brightest part, 100 for a small body in a big frame; curve: asinh, or linear for dark low-contrast bodies)
 import csv, gzip, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timedelta
@@ -13,6 +13,7 @@ from screen import align
 UA = "mudarkroom (github.com/Raellabot/mudarkroom)"
 EDGE = 4
 CHANS = ("red", "green", "blue")
+CURVE = {"name": "asinh"}
 
 
 def get(url, tries=4):
@@ -214,7 +215,7 @@ def prepare(args):
         rgb = np.stack([chans[f] for f in CHANS], -1).astype(np.float32)
         ys, xs = np.where(m)
         h, w = g.shape
-        whole = bool(area > 150 and ys.min() > 3 and xs.min() > 3 and ys.max() < h - 4 and xs.max() < w - 4)
+        whole = bool(area > (40 if pct >= 100 else 150) and ys.min() > 3 and xs.min() > 3 and ys.max() < h - 4 and xs.max() < w - 4)
         cy, cx = ndimage.center_of_mass(m)
         diam = float(max(ys.max() - ys.min(), xs.max() - xs.min()) + 1)
         top = float(np.percentile(rgb.max(-1)[m], 99.5))
@@ -235,7 +236,12 @@ def prepare(args):
 
 def compose(info, out, top, spin, gain, note, scale=None):
     rgb = np.load(os.path.join(out, "cubes", info["label"] + ".npy")).astype(np.float32)
-    pic = Image.fromarray(render(rgb, info.get("top_roll", top), np.ones(3, np.float32) if info["gray"] else gain))
+    g = np.ones(3, np.float32) if info["gray"] else gain
+    t = info.get("top_roll", top)
+    if CURVE["name"] == "linear":  # dark, low-contrast bodies keep their surface detail on a near-linear curve
+        pic = Image.fromarray((np.clip(rgb * g / t, 0, 1) ** 0.85 * 255).astype(np.uint8))
+    else:
+        pic = Image.fromarray(render(rgb, t, g))
     cy, cx = info["cy"], info["cx"]
     s = SPIN_DIAMETER / info["diam"] if spin else scale if scale else min(1.0, CANVAS / max(pic.width, pic.height))  # a frame bigger than the canvas is shrunk to fit (small-body runs use one scale for the whole movie)
     if s != 1.0:
@@ -271,7 +277,8 @@ def one_per_turn(infos, rotation):
     return picked
 
 
-def main(sets, out, rotation_hours, mode="-", frac="0.05", min_diam="0", roll="0", pct="99.5"):
+def main(sets, out, rotation_hours, mode="-", frac="0.05", min_diam="0", roll="0", pct="99.5", curve="asinh"):
+    CURVE["name"] = curve
     os.makedirs(os.path.join(out, "cubes"), exist_ok=True)
     rows = list(csv.DictReader(open(sets)))
     print("sets", len(rows), flush=True)
@@ -298,6 +305,9 @@ def main(sets, out, rotation_hours, mode="-", frac="0.05", min_diam="0", roll="0
     small = float(pct) >= 100
     if small:  # small-body runs: drop saturated frames and frames whose size doesn't match the body's distance (something else picked up)
         good = [i for i in good if not (i["sat"] > 0.25 and i["area"] > 500)]
+        if good:  # frames far fainter than the rest found noise, not the body
+            mt = float(np.median([i["top"] for i in good]))
+            good = [i for i in good if i["top"] >= 0.15 * mt]
         dk = [i["diam"] * i["dist"] for i in good if i.get("dist")]
         if dk:
             k = float(np.median(dk))
