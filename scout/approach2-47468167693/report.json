@@ -1,0 +1,887 @@
+{
+ "juno-jupiter": {
+  "name": "juno-jupiter",
+  "frames": 2820,
+  "labels": [
+   "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0001/INDEX/INDEX.LBL",
+   "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0002/INDEX/INDEX.LBL",
+   "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0004/INDEX/INDEX.LBL",
+   "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0005/INDEX/INDEX.LBL",
+   "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0021/INDEX/INDEX.LBL"
+  ],
+  "columns": [
+   "VOLUME_ID",
+   "STANDARD_DATA_PRODUCT_ID",
+   "DATA_SET_ID",
+   "PRODUCT_ID",
+   "START_TIME",
+   "STOP_TIME",
+   "PROCESSING_LEVEL_ID",
+   "RATIONALE_DESC",
+   "SOLAR_DISTANCE",
+   "SPACECRAFT_ALTITUDE",
+   "SUB_SPACECRAFT_LATITUDE",
+   "SUB_SPACECRAFT_LONGITUDE",
+   "TARGET_NAME",
+   "FILE_SPECIFICATION_NAME",
+   "PRODUCT_CREATION_TIME",
+   "PRODUCT_LABEL_MD5CHECKSUM"
+  ],
+  "filter_key": null,
+  "target_key": "TARGET_NAME",
+  "instrument_key": null,
+  "by_instrument": [
+   [
+    "?",
+    2820
+   ]
+  ],
+  "by_target": [
+   [
+    "JUPITER",
+    2819
+   ],
+   [
+    "2:29:43,\"3b",
+    1
+   ]
+  ],
+  "by_filter": [
+   [
+    "?|?",
+    2820
+   ]
+  ],
+  "by_day": [
+   [
+    "2016-06-04",
+    24
+   ],
+   [
+    "2016-06-12",
+    96
+   ],
+   [
+    "2016-06-13",
+    192
+   ],
+   [
+    "2016-06-14",
+    192
+   ],
+   [
+    "2016-06-15",
+    192
+   ],
+   [
+    "2016-06-16",
+    192
+   ],
+   [
+    "2016-06-17",
+    192
+   ],
+   [
+    "2016-06-18",
+    192
+   ],
+   [
+    "2016-06-19",
+    192
+   ],
+   [
+    "2016-06-20",
+    192
+   ],
+   [
+    "2016-06-21",
+    156
+   ],
+   [
+    "2016-06-24",
+    192
+   ],
+   [
+    "2016-06-25",
+    144
+   ],
+   [
+    "2016-06-26",
+    176
+   ],
+   [
+    "2016-06-27",
+    192
+   ],
+   [
+    "2016-06-28",
+    128
+   ],
+   [
+    "2016-06-29",
+    176
+   ]
+  ],
+  "gaps": [
+   {
+    "days": 7.53,
+    "after": "2016-06-04",
+    "before": "2016-06-12"
+   },
+   {
+    "days": 2.2,
+    "after": "2016-06-21",
+    "before": "2016-06-24"
+   },
+   {
+    "days": 0.34,
+    "after": "2016-06-28",
+    "before": "2016-06-29"
+   },
+   {
+    "days": 0.34,
+    "after": "2016-06-25",
+    "before": "2016-06-26"
+   },
+   {
+    "days": 0.02,
+    "after": "2016-06-12",
+    "before": "2016-06-13"
+   }
+  ],
+  "size_px_by_day_for_camera": {
+   "camera": "dawn-fc",
+   "ifov_urad": 93.7,
+   "by_day": {}
+  },
+  "sample_rows": [
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-EDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-2-EDR-L0-V1.0",
+    "PRODUCT_ID": "JNCE_2016156_00R00189_V01",
+    "START_TIME": "2016-06-04T11:15:02.484",
+    "STOP_TIME": "2016-06-04T11:15:17.364",
+    "PROCESSING_LEVEL_ID": "2",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1389e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "20768902.4 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "10.2745",
+    "SUB_SPACECRAFT_LONGITUDE": "172.9322",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/EDR/JUPITER/ORBIT_00/JNCE_2016156_00R00189_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T14:42:00",
+    "PRODUCT_LABEL_MD5CHECKSUM": "1e638b00c265382f5070552f92f13bd1",
+    "t": 1465038902,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-EDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-2-EDR-L0-V1.0",
+    "PRODUCT_ID": "JNCE_2016168_00C00541_V01",
+    "START_TIME": "2016-06-16T02:40:02.417",
+    "STOP_TIME": "2016-06-16T02:40:32.921",
+    "PROCESSING_LEVEL_ID": "2",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1410e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "14147701.4 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "11.1279",
+    "SUB_SPACECRAFT_LONGITUDE": "228.1036",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/EDR/JUPITER/ORBIT_00/JNCE_2016168_00C00541_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T14:52:28",
+    "PRODUCT_LABEL_MD5CHECKSUM": "b5097a5cc5ae9caba6d8893d9b81f65d",
+    "t": 1466044802,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-EDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-2-EDR-L0-V1.0",
+    "PRODUCT_ID": "JNCE_2016171_00C00893_V01",
+    "START_TIME": "2016-06-19T18:40:02.510",
+    "STOP_TIME": "2016-06-19T18:40:33.014",
+    "PROCESSING_LEVEL_ID": "2",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1416e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "11951210.0 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "11.5954",
+    "SUB_SPACECRAFT_LONGITUDE": "180.0684",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/EDR/JUPITER/ORBIT_00/JNCE_2016171_00C00893_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T15:03:14",
+    "PRODUCT_LABEL_MD5CHECKSUM": "d316a8802854e71dd0df91635d5c55ae",
+    "t": 1466361602,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-EDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-2-EDR-L0-V1.0",
+    "PRODUCT_ID": "JNCE_2016177_00C01245_V01",
+    "START_TIME": "2016-06-25T15:10:02.463",
+    "STOP_TIME": "2016-06-25T15:10:32.967",
+    "PROCESSING_LEVEL_ID": "2",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1426e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "8242408.1 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "12.8671",
+    "SUB_SPACECRAFT_LONGITUDE": "236.3242",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/EDR/JUPITER/ORBIT_00/JNCE_2016177_00C01245_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T15:14:15",
+    "PRODUCT_LABEL_MD5CHECKSUM": "11fa97d117f4aae6dccb69513b6fc95d",
+    "t": 1466867402,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-RDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-3-RDR-L1A-V1.0",
+    "PRODUCT_ID": "JNCR_2016164_00C00197_V01",
+    "START_TIME": "2016-06-12T01:10:02.444",
+    "STOP_TIME": "2016-06-12T01:10:32.948",
+    "PROCESSING_LEVEL_ID": "3",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1402e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "16507865.1 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "10.7524",
+    "SUB_SPACECRAFT_LONGITUDE": "291.5515",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/RDR/JUPITER/ORBIT_00/JNCR_2016164_00C00197_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T14:42:10",
+    "PRODUCT_LABEL_MD5CHECKSUM": "df2abcce966fbc7c93887a5a24165845",
+    "t": 1465693802,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-RDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-3-RDR-L1A-V1.0",
+    "PRODUCT_ID": "JNCR_2016168_00C00549_V01",
+    "START_TIME": "2016-06-16T04:40:02.560",
+    "STOP_TIME": "2016-06-16T04:40:33.064",
+    "PROCESSING_LEVEL_ID": "3",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1410e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "14098563.9 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "11.1369",
+    "SUB_SPACECRAFT_LONGITUDE": "300.6497",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/RDR/JUPITER/ORBIT_00/JNCR_2016168_00C00549_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T14:52:42",
+    "PRODUCT_LABEL_MD5CHECKSUM": "868c7a96d3a4c79cfa4207ce625daf05",
+    "t": 1466052002,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-RDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-3-RDR-L1A-V1.0",
+    "PRODUCT_ID": "JNCR_2016171_00C00901_V01",
+    "START_TIME": "2016-06-19T20:40:02.501",
+    "STOP_TIME": "2016-06-19T20:40:33.005",
+    "PROCESSING_LEVEL_ID": "3",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1416e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "11900388.9 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "11.6080",
+    "SUB_SPACECRAFT_LONGITUDE": "252.6129",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/RDR/JUPITER/ORBIT_00/JNCR_2016171_00C00901_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T15:03:33",
+    "PRODUCT_LABEL_MD5CHECKSUM": "2dab628b96c9cc73e9a3af6ba679c8e3",
+    "t": 1466368802,
+    "size_px": null
+   },
+   {
+    "VOLUME_ID": "JNOJNC_0001",
+    "STANDARD_DATA_PRODUCT_ID": "JUNOCAM-RDR",
+    "DATA_SET_ID": "JUNO-J-JUNOCAM-3-RDR-L1A-V1.0",
+    "PRODUCT_ID": "JNCR_2016177_00C01253_V01",
+    "START_TIME": "2016-06-25T17:10:02.532",
+    "STOP_TIME": "2016-06-25T17:10:33.036",
+    "PROCESSING_LEVEL_ID": "3",
+    "RATIONALE_DESC": "Jupiter imaging",
+    "SOLAR_DISTANCE": "8.1426e+08 <km>",
+    "SPACECRAFT_ALTITUDE": "8187011.0 <km>",
+    "SUB_SPACECRAFT_LATITUDE": "12.8936",
+    "SUB_SPACECRAFT_LONGITUDE": "308.8694",
+    "TARGET_NAME": "JUPITER",
+    "FILE_SPECIFICATION_NAME": "DATA/RDR/JUPITER/ORBIT_00/JNCR_2016177_00C01253_V01.LBL",
+    "PRODUCT_CREATION_TIME": "2016-10-27T15:14:29",
+    "PRODUCT_LABEL_MD5CHECKSUM": "9c944a64a9e7b24b0d9b10f9d0994c7c",
+    "t": 1466874602,
+    "size_px": null
+   }
+  ],
+  "range_km_noon": {
+   "2016-06-04": 20547682.2,
+   "2016-06-12": 16033251.2,
+   "2016-06-13": 15454679.8,
+   "2016-06-14": 14872243.1,
+   "2016-06-15": 14285457.3,
+   "2016-06-16": 13694051.0,
+   "2016-06-17": 13097621.3,
+   "2016-06-18": 12495626.4,
+   "2016-06-19": 11887712.0,
+   "2016-06-20": 11273173.6,
+   "2016-06-21": 10651341.3,
+   "2016-06-24": 8731393.8,
+   "2016-06-25": 8068869.5,
+   "2016-06-26": 7392093.5,
+   "2016-06-27": 6698302.0,
+   "2016-06-28": 5983888.8,
+   "2016-06-29": 5243409.2
+  }
+ },
+ "deep-impact": {
+  "name": "deep-impact",
+  "frames": 0,
+  "labels": [],
+  "range_km_noon": {}
+ },
+ "hayabusa2-ryugu": {
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "orex-probe": {
+  "name": "orex-probe",
+  "folders": {
+   "https://sbnarchive.psi.edu/pds4/orex/": {
+    "dirs": 49,
+    "files": 34,
+    "dir_sample": [
+     "pds4/",
+     "certified/",
+     "downloads_ocams/",
+     "downloads_ola/",
+     "downloads_ovirs/",
+     "downloads_tagcams/",
+     "extras/",
+     "old_versions/",
+     "orex.altimetry/",
+     "orex.altimetry_v1.0/",
+     "orex.astronomy/",
+     "orex.astronomy_v1.0/",
+     "orex.derived_gravity/",
+     "orex.derived_gravity_v1.0/",
+     "orex.derived_gravity_v1.1/",
+     "orex.image_processing/",
+     "orex.image_processing_v1.0/",
+     "orex.mission.old.20210308/",
+     "orex.mission.old/",
+     "orex.mission/",
+     "orex.mission_v8.0/",
+     "orex.mission_v9.0/",
+     "orex.mission_v10.0/",
+     "orex.ocams.old.20190815/",
+     "orex.ocams.v11_0.old/",
+     "orex.ocams.v11_0/",
+     "orex.ocams.v11_1/",
+     "orex.ocams/",
+     "orex.ocams_v11.1/",
+     "orex.ola/",
+     "orex.ola_v5_0/",
+     "orex.otes/",
+     "orex.otes_v10.0/",
+     "orex.otes_v11.0/",
+     "orex.ovirs.old.20190815/",
+     "orex.ovirs.v11_0/",
+     "orex.ovirs/",
+     "orex.radioscience/",
+     "orex.radioscience_v1.0/",
+     "orex.sample_site/"
+    ],
+    "file_sample": [
+     "bundle_ocams.xml",
+     "bundle_ovirs.xml",
+     "bundle_tagcams.xml",
+     "nohup.out",
+     "orex.astronomy.zip",
+     "orex.astronomy_v1.0.zip",
+     "orex.derived_gravity.zip",
+     "orex.derived_gravity_v1.0.zip",
+     "orex.derived_gravity_v1.1.zip",
+     "orex.image_processing.zip",
+     "orex.image_processing_v1.0.zip",
+     "orex.mission.old.20210308.zip",
+     "orex.mission.zip",
+     "orex.mission_0.8.zip",
+     "orex.mission_v9.0.zip",
+     "orex.mission_v10.0.zip",
+     "orex.ocams.zip",
+     "orex.ola.zip",
+     "orex.ola_v4.0.zip",
+     "orex.ola_v5_0.zip",
+     "orex.otes.zip",
+     "orex.otes_v10.zip",
+     "orex.otes_v11.0.zip",
+     "orex.ovirs.v11.zip",
+     "orex.ovirs.v11_0.zip"
+    ],
+    "exts": [
+     [
+      ".zip",
+      30
+     ],
+     [
+      ".xml",
+      3
+     ],
+     [
+      ".out",
+      1
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/": {
+    "dirs": 10,
+    "files": 2,
+    "dir_sample": [
+     "orex/",
+     "SUPERSEDED/",
+     "calibration/",
+     "data_calibrated/",
+     "data_eng/",
+     "data_hkl0/",
+     "data_hkl1/",
+     "data_raw/",
+     "data_reduced/",
+     "document/"
+    ],
+    "file_sample": [
+     "bundle_ocams.xml",
+     "checksum.txt"
+    ],
+    "exts": [
+     [
+      ".xml",
+      1
+     ],
+     [
+      ".txt",
+      1
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_calibrated/": {
+    "dirs": 15,
+    "files": 2,
+    "dir_sample": [
+     "orex.ocams/",
+     "approach/",
+     "cruise_1/",
+     "cruise_2/",
+     "detailed_survey/",
+     "ega/",
+     "orbit_a/",
+     "orbit_b/",
+     "orbit_c/",
+     "orbit_r/",
+     "preliminary_survey/",
+     "recon/",
+     "recon_b/",
+     "recon_c/",
+     "sample_collection/"
+    ],
+    "file_sample": [
+     "collection_inventory_ocams_data_calibrated.csv",
+     "collection_ocams_data_calibrated.xml"
+    ],
+    "exts": [
+     [
+      ".csv",
+      1
+     ],
+     [
+      ".xml",
+      1
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/": {
+    "dirs": 15,
+    "files": 2,
+    "dir_sample": [
+     "orex.ocams/",
+     "approach/",
+     "cruise_1/",
+     "cruise_2/",
+     "detailed_survey/",
+     "ega/",
+     "orbit_a/",
+     "orbit_b/",
+     "orbit_c/",
+     "orbit_r/",
+     "preliminary_survey/",
+     "recon/",
+     "recon_b/",
+     "recon_c/",
+     "sample_collection/"
+    ],
+    "file_sample": [
+     "collection_inventory_ocams_data_raw.csv",
+     "collection_ocams_data_raw.xml"
+    ],
+    "exts": [
+     [
+      ".csv",
+      1
+     ],
+     [
+      ".xml",
+      1
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_reduced/": {
+    "dirs": 15,
+    "files": 2,
+    "dir_sample": [
+     "orex.ocams/",
+     "approach/",
+     "cruise_1/",
+     "cruise_2/",
+     "detailed_survey/",
+     "ega/",
+     "orbit_a/",
+     "orbit_b/",
+     "orbit_c/",
+     "orbit_r/",
+     "preliminary_survey/",
+     "recon/",
+     "recon_b/",
+     "recon_c/",
+     "sample_collection/"
+    ],
+    "file_sample": [
+     "collection_inventory_ocams_data_reduced.csv",
+     "collection_ocams_data_reduced.xml"
+    ],
+    "exts": [
+     [
+      ".csv",
+      1
+     ],
+     [
+      ".xml",
+      1
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_calibrated/orex.ocams/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_calibrated/approach/": {
+    "dirs": 1,
+    "files": 53280,
+    "dir_sample": [
+     "data_calibrated/"
+    ],
+    "file_sample": [
+     "20180817T053023S224_pol_iofL2pan.fits",
+     "20180817T053023S224_pol_iofL2pan.xml",
+     "20180817T053023S224_pol_radL2pan.fits",
+     "20180817T053023S224_pol_radL2pan.xml",
+     "20180817T053029S795_pol_iofL2pan.fits",
+     "20180817T053029S795_pol_iofL2pan.xml",
+     "20180817T053029S795_pol_radL2pan.fits",
+     "20180817T053029S795_pol_radL2pan.xml",
+     "20180817T053035S850_pol_iofL2pan.fits",
+     "20180817T053035S850_pol_iofL2pan.xml",
+     "20180817T053035S850_pol_radL2pan.fits",
+     "20180817T053035S850_pol_radL2pan.xml",
+     "20180817T053042S434_pol_iofL2pan.fits",
+     "20180817T053042S434_pol_iofL2pan.xml",
+     "20180817T053042S434_pol_radL2pan.fits",
+     "20180817T053042S434_pol_radL2pan.xml",
+     "20180817T053049S025_pol_iofL2pan.fits",
+     "20180817T053049S025_pol_iofL2pan.xml",
+     "20180817T053049S025_pol_radL2pan.fits",
+     "20180817T053049S025_pol_radL2pan.xml",
+     "20180817T053055S615_pol_iofL2pan.fits",
+     "20180817T053055S615_pol_iofL2pan.xml",
+     "20180817T053055S615_pol_radL2pan.fits",
+     "20180817T053055S615_pol_radL2pan.xml",
+     "20180817T053101S697_pol_iofL2pan.fits",
+     "20181202T101927S263_map_specradL2v.fits",
+     "20181202T101927S263_map_specradL2v.xml",
+     "20181202T101939S454_map_iofL2v.fits",
+     "20181202T101939S454_map_iofL2v.xml",
+     "20181202T101939S454_map_specradL2v.fits",
+     "20181202T101939S454_map_specradL2v.xml",
+     "20181202T101941S984_map_iofL2v.fits",
+     "20181202T101941S984_map_iofL2v.xml",
+     "20181202T101941S984_map_specradL2v.fits",
+     "20181202T101941S984_map_specradL2v.xml"
+    ],
+    "exts": [
+     [
+      ".fits",
+      26640
+     ],
+     [
+      ".xml",
+      26640
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/orex.ocams/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/approach/": {
+    "dirs": 1,
+    "files": 30912,
+    "dir_sample": [
+     "data_raw/"
+    ],
+    "file_sample": [
+     "20180817T053023S224_pol_L0pan.fits",
+     "20180817T053023S224_pol_L0pan.xml",
+     "20180817T053029S795_pol_L0pan.fits",
+     "20180817T053029S795_pol_L0pan.xml",
+     "20180817T053035S850_pol_L0pan.fits",
+     "20180817T053035S850_pol_L0pan.xml",
+     "20180817T053042S434_pol_L0pan.fits",
+     "20180817T053042S434_pol_L0pan.xml",
+     "20180817T053049S025_pol_L0pan.fits",
+     "20180817T053049S025_pol_L0pan.xml",
+     "20180817T053055S615_pol_L0pan.fits",
+     "20180817T053055S615_pol_L0pan.xml",
+     "20180817T053101S697_pol_L0pan.fits",
+     "20180817T053101S697_pol_L0pan.xml",
+     "20180817T053108S302_pol_L0pan.fits",
+     "20180817T053108S302_pol_L0pan.xml",
+     "20180817T053134S244_pol_L0sscal.fits",
+     "20180817T053134S244_pol_L0sscal.xml",
+     "20180817T053144S437_pol_L0sscal.fits",
+     "20180817T053144S437_pol_L0sscal.xml",
+     "20180817T062704S306_pol_L0sscal.fits",
+     "20180817T062704S306_pol_L0sscal.xml",
+     "20180817T062710S505_pol_L0sscal.fits",
+     "20180817T062710S505_pol_L0sscal.xml",
+     "20180817T062716S702_pol_L0sscal.fits",
+     "20181202T101927S263_map_L0v.fits",
+     "20181202T101927S263_map_L0v.xml",
+     "20181202T101939S454_map_L0v.fits",
+     "20181202T101939S454_map_L0v.xml",
+     "20181202T101941S984_map_L0v.fits",
+     "20181202T101941S984_map_L0v.xml",
+     "20181202T102014S477_map_L0ss.fits",
+     "20181202T102014S477_map_L0ss.xml",
+     "20181202T102020S051_map_L0ss.fits",
+     "20181202T102020S051_map_L0ss.xml"
+    ],
+    "exts": [
+     [
+      ".fits",
+      15456
+     ],
+     [
+      ".xml",
+      15456
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_reduced/orex.ocams/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_reduced/approach/": {
+    "dirs": 1,
+    "files": 26640,
+    "dir_sample": [
+     "data_reduced/"
+    ],
+    "file_sample": [
+     "20180817T053023S224_pol_L1pan.fits",
+     "20180817T053023S224_pol_L1pan.xml",
+     "20180817T053029S795_pol_L1pan.fits",
+     "20180817T053029S795_pol_L1pan.xml",
+     "20180817T053035S850_pol_L1pan.fits",
+     "20180817T053035S850_pol_L1pan.xml",
+     "20180817T053042S434_pol_L1pan.fits",
+     "20180817T053042S434_pol_L1pan.xml",
+     "20180817T053049S025_pol_L1pan.fits",
+     "20180817T053049S025_pol_L1pan.xml",
+     "20180817T053055S615_pol_L1pan.fits",
+     "20180817T053055S615_pol_L1pan.xml",
+     "20180817T053101S697_pol_L1pan.fits",
+     "20180817T053101S697_pol_L1pan.xml",
+     "20180817T053108S302_pol_L1pan.fits",
+     "20180817T053108S302_pol_L1pan.xml",
+     "20180817T063030S616_pol_L1pan.fits",
+     "20180817T063030S616_pol_L1pan.xml",
+     "20180817T063100S614_pol_L1pan.fits",
+     "20180817T063100S614_pol_L1pan.xml",
+     "20180817T063130S610_pol_L1pan.fits",
+     "20180817T063130S610_pol_L1pan.xml",
+     "20180817T063200S605_pol_L1pan.fits",
+     "20180817T063200S605_pol_L1pan.xml",
+     "20180817T063230S602_pol_L1pan.fits",
+     "20181202T101912S540_map_L1v.fits",
+     "20181202T101912S540_map_L1v.xml",
+     "20181202T101924S744_map_L1v.fits",
+     "20181202T101924S744_map_L1v.xml",
+     "20181202T101927S263_map_L1v.fits",
+     "20181202T101927S263_map_L1v.xml",
+     "20181202T101939S454_map_L1v.fits",
+     "20181202T101939S454_map_L1v.xml",
+     "20181202T101941S984_map_L1v.fits",
+     "20181202T101941S984_map_L1v.xml"
+    ],
+    "exts": [
+     [
+      ".fits",
+      13320
+     ],
+     [
+      ".xml",
+      13320
+     ]
+    ]
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_calibrated/approach/data_calibrated/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/approach/data_raw/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   },
+   "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_reduced/approach/data_reduced/": {
+    "error": "<HTTPError 404: 'Not Found'>"
+   }
+  }
+ },
+ "dart-probe": {
+  "name": "dart-probe",
+  "folders": {
+   "https://pdssbn.astro.umd.edu/holdings/pds4-dart-v3.0/": {
+    "error": "<HTTPError 403: 'Forbidden'>"
+   },
+   "https://pdssbn.astro.umd.edu/holdings/pds4-dart-v2.0/": {
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+   }
+  }
+ },
+ "hayabusa2-probe": {
+  "name": "hayabusa2-probe",
+  "folders": {
+   "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/": {
+    "dirs": 5,
+    "files": 0,
+    "dir_sample": [
+     "hayabusa2/",
+     "browse/",
+     "cal/",
+     "data/",
+     "doc/"
+    ],
+    "file_sample": [],
+    "exts": []
+   },
+   "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/browse/": {
+    "dirs": 8,
+    "files": 16,
+    "dir_sample": [
+     "hayabusa2/",
+     "darts.isas.jaxa.jp/",
+     "ds9.si.edu/",
+     "www.gimp.org/",
+     "fitsio/",
+     "sli/",
+     "fits/",
+     "calibration/"
+    ],
+    "file_sample": [
+     "index.html.ja",
+     "hyb2-00200.html",
+     "v03c",
+     "hyb2_onc_dpsis.pdf",
+     "hyb2_mission_event_timeline.pdf",
+     "j.asr.2015.06.037",
+     "s11214-015-0227-y",
+     "j.icarus.2017.09.011",
+     "j.icarus.2019.01.015",
+     "science.aaw0422",
+     "aa37096-19.html",
+     "S0019103521000452",
+     "S001910352100049X",
+     "v00",
+     "Eventlist.txt",
+     "doc"
+    ],
+    "exts": [
+     [
+      "",
+      6
+     ],
+     [
+      ".html",
+      2
+     ],
+     [
+      ".pdf",
+      2
+     ],
+     [
+      ".ja",
+      1
+     ],
+     [
+      ".037",
+      1
+     ],
+     [
+      ".011",
+      1
+     ],
+     [
+      ".015",
+      1
+     ],
+     [
+      ".aaw0422",
+      1
+     ]
+    ]
+   },
+   "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/data/": {
+    "dirs": 3,
+    "files": 0,
+    "dir_sample": [
+     "onc_bundle/",
+     "v00/",
+     "v03c/"
+    ],
+    "file_sample": [],
+    "exts": []
+   },
+   "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/data/v03c/": {
+    "dirs": 5,
+    "files": 3,
+    "dir_sample": [
+     "data/",
+     "data_calibrated_l2c/",
+     "data_partially_calibrated_l2b/",
+     "data_raw_l2a/",
+     "geometry_l2dbpc_latlon/"
+    ],
+    "file_sample": [
+     "Eventlist.txt",
+     "Readme.txt",
+     "RyuguViewingConditionRoughEstimate.csv"
+    ],
+    "exts": [
+     [
+      ".txt",
+      2
+     ],
+     [
+      ".csv",
+      1
+     ]
+    ]
+   }
+  }
+ }
+}
