@@ -1,0 +1,28 @@
+sets 408
+failed 0 []
+{"sets": 408, "failed": 0, "cut_off": 87, "small": 0, "dropouts": 69, "used": 252, "top": 0.038216, "first": "2018-10-23T05:18:45", "last": "2018-11-27T08:44:46", "diam_first": 18.0, "diam_last": 597.0, "gain": [1.0, 1.0, 1.0], "ratios": {}, "mode": "-", "roll": 15}
+{
+ "sets": 408,
+ "failed": 0,
+ "cut_off": 87,
+ "small": 0,
+ "dropouts": 69,
+ "used": 252,
+ "top": 0.038216,
+ "first": "2018-10-23T05:18:45",
+ "last": "2018-11-27T08:44:46",
+ "diam_first": 18.0,
+ "diam_last": 597.0,
+ "gain": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "ratios": {},
+ "mode": "-",
+ "roll": 15,
+ "scale": 1.0,
+ "spin_first": "2018-11-02T04:57:43",
+ "approach": 252,
+ "spin": 211
+}
