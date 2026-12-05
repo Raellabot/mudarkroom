@@ -1,0 +1,18 @@
+color swaths 1394 2016-06-12T00:10:02.433 2016-06-29T20:32:02.578
+measure errors ['AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")']
+overlap steps []
+offset-based steps []
+delays [] framelets per swath []
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+step used nan from filter offsets
+built 0 of 1394 errors ['AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")', 'AttributeError("\'NoneType\' object has no attribute \'group\'")']
+Traceback (most recent call last):
+  File "/home/runner/work/mudarkroom/mudarkroom/scripts/approach/juno_jupiter.py", line 224, in <module>
+    main(sys.argv[1])
+  File "/home/runner/work/mudarkroom/mudarkroom/scripts/approach/juno_jupiter.py", line 213, in main
+    counts = dict(swaths=len(ps), built=len(ok), used=len(keep), first=keep[0]["time"], last=keep[-1]["time"], diam_first=round(keep[0]["diam"], 1), diam_last=round(keep[-1]["diam"], 1),
+                                                                       ~~~~^^^
+IndexError: list index out of range
