@@ -57,7 +57,8 @@ def framelets(p):
     a = raw16(get(img), text)
     n = a.shape[0] // (H * len(filt))
     a = a[:n * H * len(filt)].reshape(n, len(filt), H, a.shape[1])
-    return {f: a[:, i] - float(np.median(a[:, i])) for i, f in enumerate(filt)}, dict(filters=filt, delay=delay, frames=n, width=a.shape[-1])
+    return {f: a[:, i] - np.median(a[:, i], axis=0) for i, f in enumerate(filt)}, dict(  # each pixel's median over the swath taken out: sky level and hot pixels go, Jupiter and moons (in a few framelets) stay
+        filters=filt, delay=delay, frames=n, width=a.shape[-1])
 
 
 # The detached 16-bit image; byte order picked by which reading has a dark sky (the label's type doesn't say for sure).
@@ -193,14 +194,15 @@ def render(cube, top, gain):
     return (np.clip(y, 0, 1) * 255).astype(np.uint8)
 
 
-# The moons: everything away from Jupiter's disk on a much harder stretch (sky noise floor taken out first), Jupiter on the soft one.
+# The moons: everything away from Jupiter's disk on a much harder stretch in gray (sky noise floor taken out first), Jupiter on the soft one in color.
 def render_moons(cube, top, gain, boost=12.0):
     x = np.clip(cube * gain / top, 0, None)
     lum = x.mean(-1)
     disk = ndimage.binary_dilation(ndimage.gaussian_filter(lum, 1.5) > 0.3, iterations=4)
-    sky = lum[~ndimage.binary_dilation(disk, iterations=20)]
-    floor = float(np.median(sky) + 3 * 1.4826 * np.median(np.abs(sky - np.median(sky)))) if sky.size else 0.0
-    xs = np.clip((x - floor) * boost, 0, None)
+    g = x[..., 1]  # moons drawn from green alone: the filters see them a few pixels apart, so color would split each into dots
+    sky = g[~ndimage.binary_dilation(disk, iterations=20)]
+    floor = float(np.median(sky) + 4 * 1.4826 * np.median(np.abs(sky - np.median(sky)))) if sky.size else 0.0
+    xs = np.repeat(np.clip((g - floor) * boost, 0, None)[..., None], 3, -1)
     a = 0.08
     y = np.arcsinh(x / a) / np.arcsinh(1 / a)
     ys = np.arcsinh(xs / a) / np.arcsinh(1 / a)

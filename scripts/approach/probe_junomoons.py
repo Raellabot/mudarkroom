@@ -21,7 +21,7 @@ def main(out):
         c, h = CANVAS // 2, 360
         crop = cube[c - h:c + h, c - h:c + h]
         Image.fromarray(render(crop, r["top"], gain)).save(os.path.join(out, p["pid"] + "_soft.png"))
-        for b in (8, 25, 80):
+        for b in (15, 30, 60):
             Image.fromarray(render_moons(crop, r["top"], gain, b)).save(os.path.join(out, p["pid"] + f"_moons{b}.png"))
         z = cube[c - 40:c + 40, c - 40:c + 40]
         Image.fromarray(render(z, r["top"], gain)).resize((320, 320), Image.NEAREST).save(os.path.join(out, p["pid"] + "_zoom.png"))
