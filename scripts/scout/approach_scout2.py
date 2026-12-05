@@ -1,4 +1,4 @@
-# Second approach scout: Juno, Deep Impact (PDS3 indexes), Hayabusa2 (DARTS browse folders by day), OSIRIS-REx and DART (PDS4 folder probe), with target range from JPL Horizons.
+# Second approach scout: Juno, Deep Impact (PDS3 indexes), Hayabusa2 (DARTS raw data folders), OSIRIS-REx (OCAMS raw approach folder), DART (PDS4 folder probe), with target range from JPL Horizons.
 # usage: approach_scout2.py OUTDIR [JOB,JOB...]
 import collections, json, os, re, sys, time, urllib.parse, urllib.request
 from approach_scout import day, gaps, get, index_job, listing, save, ts
@@ -9,7 +9,6 @@ INDEX = [
     dict(name="juno-jupiter", roots=["https://planetarydata.jpl.nasa.gov/img/data/juno/", "https://pds-imaging.jpl.nasa.gov/data/juno/"], vol=r"^JNOJNC_00(01|02|04|05|21)$", time1="2016-05-15", time2="2016-07-05", target="599", sc="-61"),
     dict(name="deep-impact", roots=["https://pdssbn.astro.umd.edu/holdings/"], vol=r"(?i)^di[fi]-c-(hriv|mri|its)-(2|3_4)-(nav-)?9p-encounter-v[\d.]+$", time1="2005-04-25", time2="2005-07-05", target="DES=9P;CAP<2006;", sc="-140"),
 ]
-DARTS_BROWSE = "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/browse/"
 PROBES = [
     dict(name="orex-probe", roots=["https://sbnarchive.psi.edu/pds4/orex/"], follow=r"(?i)^(orex\.ocams|data_raw|data_calibrated|data_reduced|2018.*|polycam|mapcam|samcam|approach.*)$", depth=4),
     dict(name="dart-probe", roots=["https://pdssbn.astro.umd.edu/holdings/pds4-dart-v3.0/", "https://pdssbn.astro.umd.edu/holdings/pds4-dart-v2.0/"], follow=r"(?i)^(data_dracocal|data_dracoraw|data_dracoddp|data|2022.*|20\d\d.*|\d{3}|draco)$", depth=4),
@@ -58,34 +57,82 @@ def pds3(out, job):
     return rep
 
 
-# Counts DARTS browse observations per day and tag (camera and filter letters after the time).
+H2 = "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/"
+OREX = "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/approach/"
+
+
+# Finds Hayabusa2 ONC level 2a files from Feb to Jul 2018 under the raw data folder and counts them per day and tag (camera and filter letters after the time).
 def hayabusa2(out, job):
-    vers = [n.rstrip("/") for n in listing(DARTS_BROWSE) if n.endswith("/")]
-    print("browse versions", vers, flush=True)
-    ver = sorted(vers)[-1]
-    base = f"{DARTS_BROWSE}{ver}/"
-    days = sorted(n.rstrip("/") for n in listing(base) if re.match(r"^2018(0[1-7])\d\d/?$", n))
-    print("days", days, flush=True)
-    rows = []
-    for d in days:
+    for extra in ("Eventlist.txt", "RyuguViewingConditionRoughEstimate.csv", "Readme.txt"):
         try:
-            names = listing(base + d + "/")
+            open(os.path.join(out, "hyb2-" + extra), "wb").write(get(H2 + "data/v03c/" + extra))
         except Exception as e:
-            print("cannot list", d, e, flush=True)
+            print("cannot get", extra, e, flush=True)
+    names, todo, listed = set(), [(H2 + "data/v03c/data_raw_l2a/", 0)], 0
+    while todo and listed < 300:
+        u, dep = todo.pop(0)
+        try:
+            ls = listing(u)
+        except Exception as e:
+            print("cannot list", u, e, flush=True)
             continue
-        obs = sorted({m.group(0) for n in names for m in [re.search(r"hyb2_onc_\d{8}_\d{6}_[a-z0-9]+", n)] if m})
-        for o in obs:
-            p = o.split("_")
-            rows.append(dict(id=o, day=day(ts(f"{p[2][:4]}-{p[2][4:6]}-{p[2][6:]}")), time=p[3], tag=p[4]))
-        print(d, len(obs), collections.Counter(r["tag"] for r in rows if r["day"] == f"{d[:4]}-{d[4:6]}-{d[6:]}").most_common(), flush=True)
-        if d == days[-1] or len(rows) < 40:
-            print("sample names", d, names[:30], flush=True)
+        listed += 1
+        dirs = [n.rstrip("/") for n in ls if n.endswith("/") and n.rstrip("/") not in u]
+        hits = [n for n in ls if re.match(r"hyb2_onc_2018(0[1-7])\d\d_\d{6}_", n)]
+        names.update(hits)
+        print("listed", u, len(ls), "dirs", dirs[:15], "hits", len(hits), ls[:6], flush=True)
+        if dep < 4:
+            for d in dirs:
+                m = re.search(r"(20\d\d)(\d\d)?", d)
+                if m and not (m.group(1) == "2018" and (m.group(2) is None or "01" <= m.group(2) <= "07")):
+                    continue
+                todo.append((u + d + "/", dep + 1))
+    rows = []
+    for n in sorted(names):
+        p = n.split("_")
+        if p[-1].startswith("l2a") and n.endswith((".fit", ".fits")):
+            rows.append(dict(id=n, day=f"{p[2][:4]}-{p[2][4:6]}-{p[2][6:]}", time=p[3], tag=p[4]))
+    print("hayabusa2 files", len(names), "images", len(rows), flush=True)
     byday = collections.Counter(r["day"] for r in rows)
-    rep = dict(name="hayabusa2-ryugu", version=ver, observations=len(rows), by_tag=collections.Counter(r["tag"] for r in rows).most_common(),
+    rep = dict(name="hayabusa2-ryugu", files=len(names), observations=len(rows), by_tag=collections.Counter(r["tag"] for r in rows).most_common(),
                by_day_tag={d: dict(collections.Counter(r["tag"] for r in rows if r["day"] == d)) for d in sorted(byday)},
-               gaps=gaps([ts(r["day"]) + int(r["time"][:2]) * 3600 + int(r["time"][2:4]) * 60 for r in rows]), sample=[r["id"] for r in rows[:: max(1, len(rows) // 12)]])
+               gaps=gaps([ts(r["day"]) + int(r["time"][:2]) * 3600 + int(r["time"][2:4]) * 60 for r in rows]), sample=sorted(names)[:: max(1, len(names) // 15)])
     rep["range_km_noon"] = noon_ranges(dict(target="162173;", sc="-37"), sorted(byday))
     with open(os.path.join(out, "hayabusa2-ryugu.json"), "w") as f:
+        json.dump(rows, f)
+    return rep
+
+
+# Counts OSIRIS-REx OCAMS raw approach frames per day, camera and filter, and MapCam color sets (b, v, w within 10 minutes).
+def orex(out, job):
+    names = [n for n in listing(OREX) if n.endswith(".fits")]
+    rows = []
+    for n in names:
+        m = re.match(r"(\d{8})T(\d{6})S\d+_([a-z]+)_L0([a-z0-9]+)\.fits", n)
+        if m:
+            d, t, cam, f = m.groups()
+            rows.append(dict(id=n, day=f"{d[:4]}-{d[4:6]}-{d[6:]}", t=ts(f"{d[:4]}-{d[4:6]}-{d[6:]}") + int(t[:2]) * 3600 + int(t[2:4]) * 60 + int(t[4:]), cam=cam, filt=f))
+    print("orex files", len(names), "parsed", len(rows), flush=True)
+    sets = []
+    mp = sorted((r for r in rows if r["cam"] == "map"), key=lambda r: r["t"])
+    for i, r in enumerate(mp):
+        if r["filt"] != "v":
+            continue
+        near = {x["filt"]: x for x in mp[max(0, i - 8):i + 8] if abs(x["t"] - r["t"]) < 600}
+        if "b" in near and "w" in near:
+            sets.append(dict(day=r["day"], t=r["t"]))
+    seen, uniq = set(), []
+    for s in sets:
+        k = s["t"] // 600
+        if k not in seen:
+            seen.add(k)
+            uniq.append(s)
+    days = sorted({r["day"] for r in rows})
+    rep = dict(name="orex-bennu", files=len(names), frames=len(rows), by_cam_filter=collections.Counter(f"{r['cam']}|{r['filt']}" for r in rows).most_common(),
+               by_day_cam={d: dict(collections.Counter(r["cam"] for r in rows if r["day"] == d)) for d in days}, map_color_sets=len(uniq),
+               map_color_sets_by_day=dict(sorted(collections.Counter(s["day"] for s in uniq).items())), gaps=gaps([r["t"] for r in rows]), sample=names[:: max(1, len(names) // 15)])
+    rep["range_km_noon"] = noon_ranges(dict(target="101955;", sc="-64"), days)
+    with open(os.path.join(out, "orex-bennu.json"), "w") as f:
         json.dump(rows, f)
     return rep
 
@@ -121,7 +168,7 @@ def main(out):
     os.makedirs(out, exist_ok=True)
     only = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and sys.argv[2] else None
     report = {}
-    jobs = [(j["name"], pds3, j) for j in INDEX] + [("hayabusa2-ryugu", hayabusa2, {})] + [(j["name"], probe, j) for j in PROBES]
+    jobs = [(j["name"], pds3, j) for j in INDEX] + [("hayabusa2-ryugu", hayabusa2, {}), ("orex-bennu", orex, {})] + [(j["name"], probe, j) for j in PROBES]
     for name, fn, job in jobs:
         if only and name not in only:
             continue
@@ -131,7 +178,7 @@ def main(out):
             report[name] = dict(error=repr(e))
             print("FAILED", name, e, flush=True)
         save(out, "report.json", report)
-    print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk in ("frames", "observations", "by_filter", "by_tag", "range_km_noon", "error")} for k, v in report.items()}, indent=1, default=str)[:20000], flush=True)
+    print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk in ("frames", "observations", "by_filter", "by_tag", "by_cam_filter", "map_color_sets", "range_km_noon", "error")} for k, v in report.items()}, indent=1, default=str)[:20000], flush=True)
 
 
 if __name__ == "__main__":
