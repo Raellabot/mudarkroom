@@ -221,7 +221,7 @@ def prepare(args):
         v = chans["green"][m]
         sat = float(np.mean(v >= 0.98 * np.percentile(v, 99.5))) if v.size else 0.0  # share of the body at its brightest level: large when the frame is saturated
         dist = re.search(r"TARGET_CENTER_DISTANCE\s*=\s*([\d.]+)", LABEL.get("text", ""))
-        if gray and max(h, w) > 1100:  # big gray frames are cut down to the body and a margin, so hundreds of them fit on disk
+        if gray and (max(h, w) > 1100 or pct >= 100):  # big gray frames (and small-body runs) are cut down to the body and a margin, so hundreds of them fit on disk
             pad = int(max(0.6 * diam, 64))
             y0, x0 = max(0, ys.min() - pad), max(0, xs.min() - pad)
             rgb = rgb[y0:ys.max() + pad + 1, x0:xs.max() + pad + 1]
