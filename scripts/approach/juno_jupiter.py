@@ -50,14 +50,24 @@ def products():
 # Framelets of one swath: {filter: array (frames, 128, 1648)} and the label values used.
 def framelets(p):
     text = get(p["lbl"]).decode("latin-1")
-    filt = re.findall(r'"?(BLUE|GREEN|RED|METHANE)"?', re.search(r"FILTER_NAME\s*=\s*\(([^)]*)\)", text).group(1))
+    filt = re.findall(r"(BLUE|GREEN|RED|METHANE)", re.search(r"FILTER_NAME\s*=\s*[({]([^)}]*)[)}]", text).group(1))
     delay = float((re.search(r"INTERFRAME_DELAY\s*=\s*([\d.]+)", text) or [0, "nan"])[1])
     m = re.search(r'\^IMAGE\s*=\s*\(?\s*"([^"]+)"', text)
     img = p["lbl"].rsplit("/", 1)[0] + "/" + (m.group(1) if m else p["pid"] + ".IMG")
-    a = pds3(get(img), text).astype(np.float32)
+    a = raw16(get(img), text)
     n = a.shape[0] // (H * len(filt))
     a = a[:n * H * len(filt)].reshape(n, len(filt), H, a.shape[1])
     return {f: a[:, i] - float(np.median(a[:, i])) for i, f in enumerate(filt)}, dict(filters=filt, delay=delay, frames=n, width=a.shape[-1])
+
+
+# The detached 16-bit image; byte order picked by which reading has a dark sky (the label's type doesn't say for sure).
+def raw16(b, text):
+    nl = int(re.search(r"\bLINES\s*=\s*(\d+)", text).group(1))
+    ns = int(re.search(r"LINE_SAMPLES\s*=\s*(\d+)", text).group(1))
+    big = np.frombuffer(b, dtype=">u2", count=nl * ns).reshape(nl, ns)
+    little = big.byteswap().view(">u2")
+    a = big if np.median(big) <= np.median(little) else little
+    return a.astype(np.float32)
 
 
 # Jupiter in one filter: the framelet holding most of the brightest blob, and the blob's centroid row and column in it.
