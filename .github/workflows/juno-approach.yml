@@ -1,0 +1,39 @@
+name: Juno approach movie
+
+# Run by hand: stitches JunoCam's Jun 2016 approach swaths into a Jupiter approach movie (scripts/approach/juno_jupiter.py); results go to a branch of their own (approach-out-<run id>).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pillow scipy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Make movies
+        run: |
+          set -o pipefail
+          mkdir -p out
+          python -u scripts/approach/juno_jupiter.py out 2>&1 | tee out/run.log
+      - name: Push to a branch of its own
+        if: always()
+        env:
+          RUN: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b "approach-out-$RUN"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Output of run $RUN"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" "approach-out-$RUN"
