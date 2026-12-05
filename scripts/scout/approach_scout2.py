@@ -61,36 +61,28 @@ H2 = "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/"
 OREX = "https://sbnarchive.psi.edu/pds4/orex/orex.ocams/data_raw/approach/"
 
 
-# Finds Hayabusa2 ONC level 2a files from Feb to Jul 2018 under the raw data folder and counts them per day and tag (camera and filter letters after the time).
+# Counts Hayabusa2 ONC observations per day and tag (camera and filter letters after the time) from the DARTS browse pages of each 2018 day that has raw data.
 def hayabusa2(out, job):
     for extra in ("Eventlist.txt", "RyuguViewingConditionRoughEstimate.csv", "Readme.txt"):
         try:
             open(os.path.join(out, "hyb2-" + extra), "wb").write(get(H2 + "data/v03c/" + extra))
         except Exception as e:
             print("cannot get", extra, e, flush=True)
-    names, todo, listed = set(), [(H2 + "data/v03c/data_raw_l2a/", 0)], 0
-    while todo and listed < 300:
-        u, dep = todo.pop(0)
+    tgz = [n for n in listing(H2 + "data/v03c/data_raw_l2a/") if re.match(r"^2018(0[1-7])\d\d_l2a", n)]
+    names = set()
+    for d in sorted({n[:8] for n in tgz}):
         try:
-            ls = listing(u)
+            ls = listing(H2 + "browse/v03c/" + d + "/")
         except Exception as e:
-            print("cannot list", u, e, flush=True)
+            print("cannot list", d, e, flush=True)
             continue
-        listed += 1
-        dirs = [n.rstrip("/") for n in ls if n.endswith("/") and n.rstrip("/") not in u]
-        hits = [n for n in ls if re.match(r"hyb2_onc_2018(0[1-7])\d\d_\d{6}_", n)]
+        hits = {m.group(0) for n in ls for m in [re.search(r"hyb2_onc_\d{8}_\d{6}_[a-z0-9]+", n)] if m}
         names.update(hits)
-        print("listed", u, len(ls), "dirs", dirs[:15], "hits", len(hits), ls[:6], flush=True)
-        if dep < 4:
-            for d in dirs:
-                m = re.search(r"(20\d\d)(\d\d)?", d)
-                if m and not (m.group(1) == "2018" and (m.group(2) is None or "01" <= m.group(2) <= "07")):
-                    continue
-                todo.append((u + d + "/", dep + 1))
+        print("browse", d, len(hits), collections.Counter(h.split("_")[4] for h in hits).most_common(), flush=True)
     rows = []
     for n in sorted(names):
         p = n.split("_")
-        if p[-1].startswith("l2a") and n.endswith((".fit", ".fits")):
+        if len(p) == 5:
             rows.append(dict(id=n, day=f"{p[2][:4]}-{p[2][4:6]}-{p[2][6:]}", time=p[3], tag=p[4]))
     print("hayabusa2 files", len(names), "images", len(rows), flush=True)
     byday = collections.Counter(r["day"] for r in rows)
