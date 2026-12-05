@@ -17,7 +17,7 @@ VOL = "https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0001/"
 UA = "mudarkroom (github.com/Raellabot/mudarkroom)"
 H = 128  # framelet height in rows
 CCD_ROW = {"BLUE": 291, "GREEN": 457, "RED": 631, "METHANE": 1158}  # first row of each filter strip on the detector (rough; colors are lined up on Jupiter afterwards)
-CANVAS, CLOSE, FPS = 1080, 270, 12
+CANVAS, CLOSE, FPS = 1080, 160, 12
 FIRST, LAST = "2016-06-12", "2016-06-30"
 
 
