@@ -1,0 +1,45 @@
+name: Approach probe
+
+# Run by hand: runs one probe script under scripts/approach/ (probe_<name>.py) and keeps its log and pictures; output goes to a branch of its own (approach-probe-<run id>).
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "probe name (scripts/approach/probe_<name>.py)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pillow scipy
+      - name: Probe
+        env:
+          NAME: ${{ inputs.name }}
+        run: |
+          set -o pipefail
+          echo "$NAME" | grep -Eq '^[a-z0-9_-]+$'
+          mkdir -p out
+          python -u "scripts/approach/probe_$NAME.py" out 2>&1 | tee out/probe.log
+      - name: Push to a branch of its own
+        if: always()
+        env:
+          RUN: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b "approach-probe-$RUN"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Output of run $RUN"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" "approach-probe-$RUN"
