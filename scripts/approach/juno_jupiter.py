@@ -128,6 +128,31 @@ def strip(fr, step, ccd):
     return acc / np.maximum(cnt, 1), lo
 
 
+# Red and blue moved onto green by the sub-pixel shift that best matches Jupiter (centroids alone leave colored fringes on a half-lit disk).
+def register(cube, win=48):
+    c = CANVAS // 2
+    g = cube[c - win:c + win, c - win:c + win, 1]
+    for i in (0, 2):
+        x = cube[c - win:c + win, c - win:c + win, i]
+        best, by, bx = -1e30, 0, 0
+        cc = np.zeros((9, 9))
+        for dy in range(-4, 5):
+            for dx in range(-4, 5):
+                v = float((np.roll(x, (dy, dx), (0, 1)) * g).sum())
+                cc[dy + 4, dx + 4] = v
+                if v > best:
+                    best, by, bx = v, dy, dx
+        fy = fx = 0.0
+        if 0 < by + 4 < 8:  # parabola through the peak and its neighbors
+            a, b, d = cc[by + 3, bx + 4], cc[by + 4, bx + 4], cc[by + 5, bx + 4]
+            fy = 0.5 * (a - d) / (a - 2 * b + d) if a - 2 * b + d else 0.0
+        if 0 < bx + 4 < 8:
+            a, b, d = cc[by + 4, bx + 3], cc[by + 4, bx + 4], cc[by + 4, bx + 5]
+            fx = 0.5 * (a - d) / (a - 2 * b + d) if a - 2 * b + d else 0.0
+        cube[..., i] = ndimage.shift(cube[..., i], (by + fy, bx + fx), order=1, mode="constant")
+    return cube
+
+
 def build(args):
     p, step, out = args
     try:
@@ -150,6 +175,7 @@ def build(args):
             sy0, sx0 = max(0, y0), max(0, x0)
             sy1, sx1 = min(s.shape[0], y0 + CANVAS), min(s.shape[1], x0 + CANVAS)
             cube[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0, i] = s[sy0:sy1, sx0:sx1]
+        cube = register(cube)
         disk = ndimage.gaussian_filter(cube[..., 1], 1.5) > 0.3 * ndimage.gaussian_filter(cube[..., 1], 1.5).max()
         diam = float(2 * np.sqrt(disk.sum() / np.pi))
         jup = {f: float(np.median(cube[..., i][disk])) for i, f in enumerate(("RED", "GREEN", "BLUE"))}
@@ -165,6 +191,21 @@ def render(cube, top, gain):
     a = 0.08  # soft stretch: Jupiter stays bright, the moons (a pixel or two) still show
     y = np.arcsinh(x / a) / np.arcsinh(1 / a)
     return (np.clip(y, 0, 1) * 255).astype(np.uint8)
+
+
+# The moons: everything away from Jupiter's disk on a much harder stretch (sky noise floor taken out first), Jupiter on the soft one.
+def render_moons(cube, top, gain, boost=12.0):
+    x = np.clip(cube * gain / top, 0, None)
+    lum = x.mean(-1)
+    disk = ndimage.binary_dilation(ndimage.gaussian_filter(lum, 1.5) > 0.3, iterations=4)
+    sky = lum[~ndimage.binary_dilation(disk, iterations=20)]
+    floor = float(np.median(sky) + 3 * 1.4826 * np.median(np.abs(sky - np.median(sky)))) if sky.size else 0.0
+    xs = np.clip((x - floor) * boost, 0, None)
+    a = 0.08
+    y = np.arcsinh(x / a) / np.arcsinh(1 / a)
+    ys = np.arcsinh(xs / a) / np.arcsinh(1 / a)
+    w = ndimage.gaussian_filter(disk.astype(np.float32), 3)[..., None]
+    return (np.clip(w * y + (1 - w) * ys, 0, 1) * 255).astype(np.uint8)
 
 
 def write(rows, out, name, top, gain, close):
