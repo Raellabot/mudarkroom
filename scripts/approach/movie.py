@@ -239,7 +239,7 @@ def compose(info, out, top, spin, gain, note, scale=None):
     g = np.ones(3, np.float32) if info["gray"] else gain
     t = info.get("top_roll", top)
     if CURVE["name"] == "linear":  # dark, low-contrast bodies keep their surface detail on a near-linear curve
-        pic = Image.fromarray((np.clip(rgb * g / t, 0, 1) ** 0.85 * 255).astype(np.uint8))
+        pic = Image.fromarray((np.clip(rgb * g / t, 0, 1) ** 1.2 * 255).astype(np.uint8))
     else:
         pic = Image.fromarray(render(rgb, t, g))
     cy, cx = info["cy"], info["cx"]
