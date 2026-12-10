@@ -6,7 +6,7 @@ import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 from astropy.io import fits
 from astropy.wcs import WCS, FITSFixedWarning
-from scipy.ndimage import binary_closing, binary_dilation, binary_erosion, binary_opening, binary_propagation, gaussian_filter, map_coordinates, maximum_filter, median_filter, minimum_filter, percentile_filter, rotate, uniform_filter
+from scipy.ndimage import binary_closing, binary_dilation, binary_erosion, binary_opening, binary_propagation, find_objects, gaussian_filter, label, map_coordinates, maximum_filter, median_filter, minimum_filter, percentile_filter, rotate, uniform_filter
 from scipy.sparse import lil_matrix
 from scipy.sparse.linalg import lsqr
 
@@ -616,6 +616,53 @@ def finish_manifest(cfg, outdir):
         json.dump(m, f, indent=1)
 
 
+def roman_fill_holes(raw, src):
+    # Roman's commissioning visits left some detectors empty in one filter and saturated the brightest star cores in all; a hole another filter saw is filled from the nearest-wavelength filter, scaled to match around the hole, and a hole no filter saw is filled smoothly from its edge. Holes touching the grid's edge stay empty.
+    nm = [lay["center_nm"] for lay in src["layers"]]
+    fin = [np.isfinite(a) for a in raw]
+    for i, a in enumerate(raw):
+        lab, n = label(~fin[i])
+        if not n:
+            continue
+        edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+        sl = find_objects(lab)
+        by_ratio = smooth = 0
+        for k in range(1, n + 1):
+            if k in edge:
+                continue
+            ys, xs = sl[k - 1]
+            ys = slice(max(ys.start - 40, 0), ys.stop + 40)
+            xs = slice(max(xs.start - 40, 0), xs.stop + 40)
+            hole = lab[ys, xs] == k
+            ring = binary_dilation(hole, iterations=15) & ~hole & fin[i][ys, xs]
+            if ring.sum() < 50:
+                continue
+            done = False
+            for j in sorted(range(len(raw)), key=lambda j: abs(nm[j] - nm[i])):
+                if j == i or fin[j][ys, xs][hole].mean() < 0.98:
+                    continue
+                both = ring & fin[j][ys, xs]
+                if both.sum() < 50:
+                    continue
+                aa, bb = np.polyfit(raw[j][ys, xs][both], a[ys, xs][both], 1)
+                patch = raw[j][ys, xs] * aa + bb
+                a[ys, xs][hole & fin[j][ys, xs]] = patch[hole & fin[j][ys, xs]]
+                by_ratio += int(hole.sum())
+                done = True
+                break
+            if not done:
+                f = np.where(fin[i][ys, xs], a[ys, xs], 0.0)
+                w = fin[i][ys, xs].astype(np.float32)
+                out = a[ys, xs]
+                for sig in (2, 4, 8, 16, 32, 64):
+                    num, den = gaussian_filter(f, sig), gaussian_filter(w, sig)
+                    todo = hole & ~np.isfinite(out) & (den > 0.05)
+                    out[todo] = num[todo] / den[todo]
+                smooth += int(hole.sum())
+        print(f"  {src['layers'][i]['label']}: filled {by_ratio} pixels from a neighboring filter and {smooth} saturated pixels from their edge", flush=True)
+    return raw
+
+
 def build(cfg_path, partdir, outdir):
     cfg = json.load(open(cfg_path))
     src = cfg["source"]
@@ -627,6 +674,8 @@ def build(cfg_path, partdir, outdir):
         c = lay["center_nm"]
         chosen.append({"obs_collection": lay["mission"], "filters": lay["label"], "instrument_name": lay["instrument"], "em_min": c, "em_max": c,
                        "obs_id": ids[0] if ids else lay["label"], "tiles": [{"obs_id": t} for t in ids], "t_exptime": None})
+    if src.get("roman", {}).get("fill_holes"):
+        raw = roman_fill_holes(raw, src)
     cover = np.all([np.isfinite(a) for a in raw], axis=0)
     focus = None
     if src.get("focus"):
