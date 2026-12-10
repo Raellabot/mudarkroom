@@ -3,6 +3,10 @@ name: Roman probe
 # Run by hand: lists Roman commissioning data (first-mosaic programs) in MAST; the report goes to the `results` branch.
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: "Probe script in scripts/roman/"
+        default: "probe.py"
 
 permissions:
   contents: write
@@ -10,14 +14,14 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -U astropy astroquery numpy asdf fsspec
-      - run: python -u scripts/roman/probe.py out 2>&1 | tee probe.log
+      - run: pip install -U astropy astroquery numpy asdf fsspec roman_datamodels gwcs
+      - run: python -u scripts/roman/${{ inputs.script }} out 2>&1 | tee probe.log
       - name: Save to the results branch
         if: always()
         run: |
