@@ -1,0 +1,125 @@
+{
+  "id": "galactic-center-field-roman",
+  "name": "Milky Way Center Field (Roman)",
+  "blurb": "A crowded star field near the center of our Milky Way, about 26,000 light-years away, in six filters from the Roman Space Telescope's first weeks in space.",
+  "type": "Star field",
+  "aliases": [
+    "galactic center",
+    "Milky Way core",
+    "Milky Way center",
+    "galactic bulge",
+    "Sagittarius",
+    "Galactic Bulge Time-Domain Survey",
+    "star field",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Almost every point of light here is a star in the galaxy's central bulge. Roman took these test pictures in October 2026 to prepare for its Galactic Bulge Time-Domain Survey, which will watch hundreds of millions of stars in this region for planets and other objects.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      266.98,
+      -28.98
+    ],
+    "size_px": [
+      4500,
+      4050
+    ],
+    "arcsec_per_pixel": 0.4,
+    "roman": {
+      "program": "1054",
+      "dates": [
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-20"
+      ]
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F213",
+        "filter": "F213",
+        "center_nm": 2125.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1054, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "name": "STScI Roman News Hub: Image Mosaics Datasets",
+        "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      },
+      {
+        "name": "NASA: Roman's First Images",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-10",
+    "claims": [
+      {
+        "text": "about 26,000 light-years",
+        "source": "https://science.nasa.gov/missions/hubble/hubble-probes-the-archeology-of-our-milky-ways-ancient-hub/"
+      },
+      {
+        "text": "dataset B, Galactic Center/Bulge, program 1054, Oct 7-8, 12, 19-20 2026, filters F062 F106 F129 F158 F184 F213",
+        "source": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      },
+      {
+        "text": "Galactic Bulge Time-Domain Survey will monitor hundreds of millions of stars for planets and other objects",
+        "source": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      }
+    ]
+  }
+}

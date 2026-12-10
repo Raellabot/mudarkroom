@@ -64,7 +64,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install astropy astroquery jsonschema numpy pillow scipy
+      - run: pip install -U asdf astropy astroquery fsspec gwcs jsonschema numpy pillow roman_datamodels scipy
       - run: set -o pipefail; python -u scripts/export_composite.py part "targets/$TARGET.json" parts ${{ matrix.layer }} 2>&1 | tee part-${{ matrix.layer }}.log
       - name: Keep the pieces
         run: |
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install astropy astroquery jsonschema numpy pillow scipy
+      - run: pip install -U asdf astropy astroquery fsspec gwcs jsonschema numpy pillow roman_datamodels scipy
       - name: Gather the layers
         run: mkdir -p parts out && gh release download "parts-$TARGET" -D parts --clobber && mv parts/*.log out/ && ls -la parts
       - name: Check the target

@@ -15,7 +15,7 @@ import argparse, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
-MISSION_WORDS = {"Hubble": {"HST"}, "Webb": {"JWST"}, "Chandra": {"Chandra"}, "ALMA": {"ALMA"}, "Cassini": {"Cassini"}, "Juno": {"Juno"}, "JunoCam": {"Juno"}, "Voyager": {"Voyager"}, "Spitzer": {"Spitzer"}}
+MISSION_WORDS = {"Hubble": {"HST"}, "Webb": {"JWST"}, "Chandra": {"Chandra"}, "ALMA": {"ALMA"}, "Cassini": {"Cassini"}, "Juno": {"Juno"}, "JunoCam": {"Juno"}, "Voyager": {"Voyager"}, "Spitzer": {"Spitzer"}, "Roman": {"Roman"}}
 INSTRUMENT_WORDS = {"NIRCam": "NIRCAM", "MIRI": "MIRI", "WFC3": "WFC3", "ACS": "ACS", "WFPC2": "WFPC2", "UVIS": "UVIS"}
 QUANTITY = re.compile(r"(?<![\w.])(\d[\d,]*(?:\.\d+)?)\s*(million|billion|thousand)?\s*(light-years|light years|kilometers|kilometres|km|years old|years|parsecs|solar masses)", re.I)
 
@@ -71,6 +71,7 @@ def check(cfg, manifest, strict=False):
                     errs.append(f"{where}: lists {v} nm but no layer is centered near it ({', '.join(f'{h:.0f}' for h in have)} nm)")
     # telescope and instrument names
     named = re.sub(r"Hubble (Ultra )?Deep Field|Hubble Ultra Deep Field", "", texts["blurb"])  # a field's name is not a claim about the data
+    named = re.sub(r"(prepare|groundwork) for (the |NASA's )?(Nancy Grace )?Roman( Space Telescope)?", "", named)  # a picture taken to prepare for Roman is not Roman data
     for word, ms in MISSION_WORDS.items():
         if re.search(rf"\b{word}\b", named) and not (ms & f["missions"]):
             errs.append(f"blurb names {word} but no layer comes from it (layers: {sorted(f['missions'])})")

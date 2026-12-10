@@ -1,0 +1,128 @@
+{
+  "id": "ngc-1433-roman",
+  "name": "NGC 1433 (Roman)",
+  "blurb": "The barred spiral galaxy NGC 1433 in Horologium, about 46 million light-years away, in seven filters from the Roman Space Telescope's commissioning.",
+  "type": "Galaxy",
+  "aliases": [
+    "NGC 1433",
+    "barred spiral",
+    "spiral galaxy",
+    "Horologium",
+    "SN 2026ahvu",
+    "supernova",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Roman looked here twice in November 2026. STScI lists these pictures with SN 2026ahvu, a Type Ia supernova that went off in this galaxy in 2026, and notes that Roman's focus was still being adjusted, so stars look softer than they will in its science images.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      55.52,
+      -47.24
+    ],
+    "size_px": [
+      4500,
+      3960
+    ],
+    "arcsec_per_pixel": 0.2,
+    "roman": {
+      "program": "1089",
+      "title": "CAR-922"
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F087",
+        "filter": "F087",
+        "center_nm": 871.9,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F213",
+        "filter": "F213",
+        "center_nm": 2125.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1089, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "name": "STScI Roman News Hub: Image Mosaics Datasets",
+        "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      }
+    ],
+    "focus": {
+      "name": "NGC 1433",
+      "ra": 55.5065,
+      "dec": -47.2221,
+      "middle": 0.3
+    }
+  },
+  "facts": {
+    "checked": "2026-12-10",
+    "claims": [
+      {
+        "text": "about 46 million light-years; constellation Horologium; barred spiral",
+        "source": "https://www.esa.int/ESA_Multimedia/Images/2024/01/NGC_1433"
+      },
+      {
+        "text": "dataset H, NGC 1433 / SN 2026ahvu, program 1089, Nov 5-6 and Nov 16-17 2026, focus significantly degraded",
+        "source": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      },
+      {
+        "text": "SN 2026ahvu is a Type Ia supernova in NGC 1433",
+        "source": "https://www.space.com/astronomy/a-newfound-supernova-explodes-50-million-light-years-away-space-photo-of-the-day-for-nov-18-2026"
+      }
+    ]
+  }
+}

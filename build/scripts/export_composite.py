@@ -1,4 +1,4 @@
-# Builds a Hubble + Spitzer subject: Hubble HLSP mosaics from MAST and Spitzer SEIP mosaics from IRSA, resampled onto one sky grid, then exported like any target.
+# Builds a multi-archive subject (Hubble and Roman from MAST, Spitzer SEIP mosaics from IRSA), resampled onto one sky grid, then exported like any target.
 # usage: export_composite.py part targets/<id>.json PARTDIR LAYER_INDEX   (one layer onto the grid, saved as PARTDIR/<i>.npz)
 #        export_composite.py build targets/<id>.json PARTDIR OUTDIR      (all saved layers into a manifest)
 import gzip, json, os, re, shutil, sys, time, urllib.parse, urllib.request, warnings
@@ -20,6 +20,8 @@ warnings.simplefilter("ignore", FITSFixedWarning)
 UA = os.environ.get("CONTACT_INFO") or "cosmic-darkroom builder"
 WORK = os.environ.get("WORK_DIR", "work")
 MAST_DL = "https://mast.stsci.edu/api/v0.1/Download/file?uri="
+ROMAN_DL = "https://mast.stsci.edu/search/roman/api/v0.1/retrieve_product?product_name="
+ROMAN_PX = 0.055
 IRSA_SEIP = "https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/SEIP/images/{a}/{b}/{aor}/{c}/{tile}/{aor}.{tile}{short}.IRAC.{band}.mosaic.fits"
 
 
@@ -346,6 +348,115 @@ def mast_get(uri, path):
     fetch(MAST_DL + urllib.parse.quote(uri, safe=":/"), path)
 
 
+def roman_files(src, filt, g, shape):
+    # Roman's per-visit stacked images (skycell coadds) in this filter whose footprint touches the grid, from MAST's Roman search; a title or date list keeps one commissioning activity.
+    from astroquery.mast import MastMissions
+    r = src["roman"]
+    m = MastMissions(mission="roman")
+    h, w = shape
+    keep, n, off = [], 0, 0
+    while True:
+        t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off)
+        for row in t:
+            n += 1
+            if r.get("title") and not re.search(r["title"], str(row["program_title"])):
+                continue
+            if r.get("dates") and str(row["exposure_start_time"])[:10] not in r["dates"]:
+                continue
+            v = [float(x) for x in re.findall(r"-?\d+\.\d+", str(row["s_region"]))]
+            ras, decs = np.array(v[0::2]), np.array(v[1::2])
+            if not ras.size:
+                ras, decs = np.array([float(row["ra"])]), np.array([float(row["dec"])])
+            x, y = g.world_to_pixel_values(ras, decs)
+            if x.max() < 0 or y.max() < 0 or x.min() > w - 1 or y.min() > h - 1:
+                continue
+            keep.append((str(row["fileSetName"]) + "_coadd.asdf", str(row["fileSetName"])))
+        if len(t) < 5000:
+            break
+        off += 5000
+    keep = sorted(set(keep))
+    print(f"{filt}: {n} Roman stacks in the program, {len(keep)} touch the grid", flush=True)
+    return keep
+
+
+def roman_get(fs, path):
+    url = ROMAN_DL + urllib.parse.quote(f"{fs}/{fs}_coadd.asdf", safe="")
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r, open(path + ".part", "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 22)
+            with open(path + ".part", "rb") as f:
+                head = f.read(20)
+            if not head.startswith(b"#ASDF"):
+                raise RuntimeError("not an ASDF file, starts with " + repr(head))
+            os.replace(path + ".part", path)
+            return path
+        except Exception as e:
+            print(f"  retry {attempt + 1} for {fs}: {e}", flush=True)
+            time.sleep(10 * (attempt + 1))
+    raise RuntimeError("could not download " + fs)
+
+
+def roman_piece(path, g, shape, scale):
+    # One Roman stack onto the grid: weight-aware block mean down to the grid scale, then each grid pixel looked up through the stack's own sky coordinates.
+    import roman_datamodels as rdm
+    with rdm.open(path) as dm:
+        d = np.array(dm.data, dtype=np.float32)
+        wt = np.array(dm.weight, dtype=np.float32)
+        w = dm.meta.wcs
+    good = np.isfinite(d) & (wt > 0)
+    if not good.any():
+        return None
+    good &= wt >= 0.25 * np.median(wt[good])
+    ny, nx = d.shape
+    k = max(1, int(round(scale / ROMAN_PX)))
+    hh, ww = ny // k, nx // k
+    v = np.where(good, d, 0)[:hh * k, :ww * k].reshape(hh, k, ww, k).sum(axis=(1, 3))
+    c = good[:hh * k, :ww * k].reshape(hh, k, ww, k).sum(axis=(1, 3))
+    red = np.where(c >= 0.5 * k * k, v / np.maximum(c, 1), np.nan).astype(np.float32)
+    cx = np.array([0, nx - 1, nx - 1, 0, nx / 2.0])
+    cy = np.array([0, 0, ny - 1, ny - 1, ny / 2.0])
+    cra, cdec = w(cx, cy)
+    gx, gy = g.world_to_pixel_values(np.asarray(cra), np.asarray(cdec))
+    h, wd = shape
+    x0, x1 = max(0, int(np.floor(gx.min())) - 2), min(wd, int(np.ceil(gx.max())) + 3)
+    y0, y1 = max(0, int(np.floor(gy.min())) - 2), min(h, int(np.ceil(gy.max())) + 3)
+    if x1 <= x0 or y1 <= y0:
+        return None
+    yy, xx = np.mgrid[y0:y1, x0:x1]
+    ra, dec = g.pixel_to_world_values(xx.astype(np.float64), yy.astype(np.float64))
+    px, py = w.invert(ra, dec)
+    xr, yr = (np.asarray(px) - (k - 1) / 2.0) / k, (np.asarray(py) - (k - 1) / 2.0) / k
+    inside = np.isfinite(xr) & np.isfinite(yr) & (xr >= 0) & (yr >= 0) & (xr <= ww - 1) & (yr <= hh - 1)
+    out = np.full(ra.shape, np.nan, dtype=np.float32)
+    if inside.any():
+        mm = np.isfinite(red)
+        vals = map_coordinates(np.where(mm, red, 0), [yr[inside], xr[inside]], order=1, mode="nearest")
+        cover = map_coordinates(mm.astype(np.float32), [yr[inside], xr[inside]], order=1, mode="nearest")
+        out[inside] = np.where(cover > 0.99, vals, np.nan)
+    piece = crop_piece(out)
+    if piece is None:
+        return None
+    return (piece[0] + y0, piece[1] + x0, piece[2])
+
+
+def roman_band(src, filt, g, shape, scale):
+    pieces, ids = [], []
+    files = roman_files(src, filt, g, shape)
+    for k, (name, fs) in enumerate(files):
+        path = os.path.join(WORK, name)
+        roman_get(fs, path)
+        p = roman_piece(path, g, shape, scale)
+        os.remove(path)
+        if p is not None:
+            pieces.append(p)
+            ids.append(fs)
+        if k % 10 == 0 or k == len(files) - 1:
+            print(f"  {k + 1} of {len(files)} stacks read, {len(pieces)} kept", flush=True)
+    return pieces, ids
+
+
 def spitzer_band(src, band, ra, dec, scale):
     # Long- and short-exposure (HDR) mosaics of each tile, kept apart so the build decides how to join them.
     s = src["spitzer"]
@@ -397,11 +508,13 @@ def part(cfg_path, partdir, i):
     os.makedirs(WORK, exist_ok=True)
     os.makedirs(partdir, exist_ok=True)
     g, shape = grid_wcs(src)
-    ra, dec = sky_of_grid(g, shape)
+    ra, dec = sky_of_grid(g, shape) if lay["mission"] != "Roman" else (None, None)
     scale = src["arcsec_per_pixel"]
     print(f"== layer {i}: {lay['mission']} {lay['label']} onto a {shape[1]}x{shape[0]} grid at {scale}\"", flush=True)
     if lay["mission"] == "HST":
         pieces, ids = collect(hubble_files(src, lay["filter"]), mast_get, ra, dec, scale, True)
+    elif lay["mission"] == "Roman":
+        pieces, ids = roman_band(src, lay["filter"], g, shape, scale)
     else:
         pieces, ids = spitzer_band(src, lay["band"], ra, dec, scale)
     print(f"layer {i}: {len(pieces)} pieces kept", flush=True)
@@ -419,6 +532,8 @@ def combine(src, i, partdir):
         for t in src.get("hubble", {}).get("trails", []):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
         ids = [x for x in ids]
+    elif lay["mission"] == "Roman":
+        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000)
     else:
         a = spitzer_join(pieces, ids, shape, src["spitzer"].get("join", "short"))
         ids = [x for x in ids if ("-short" in x) == (src["spitzer"].get("join", "short") == "short")]
