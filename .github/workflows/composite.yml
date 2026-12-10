@@ -16,6 +16,9 @@ on:
       reuse_parts:
         description: "yes = skip the downloads and rebuild from the pieces saved by an earlier run"
         default: "no"
+      layers:
+        description: "all, or layer numbers to download again (like 0,2); the rest come from the pieces saved earlier"
+        default: "all"
 
 permissions:
   contents: write
@@ -28,6 +31,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       TARGET: ${{ inputs.target }}
+      LAYERS: ${{ inputs.layers }}
     steps:
       - uses: actions/checkout@v4
       - name: Make the release that keeps each layer's pieces
@@ -40,14 +44,17 @@ jobs:
           assert re.fullmatch(r"[a-z0-9-]+", t), "bad target id"
           cfg = json.load(open(f"build/targets/{t}.json"))
           assert cfg["source"]["kind"] == "composite"
-          print("matrix=" + json.dumps({"include": [{"layer": i} for i in range(len(cfg["source"]["layers"]))]}))
+          n = len(cfg["source"]["layers"])
+          want = os.environ.get("LAYERS", "all")
+          todo = range(n) if want in ("", "all") else [int(x) for x in re.findall(r"\d+", want) if int(x) < n]
+          print("matrix=" + json.dumps({"include": [{"layer": i} for i in todo]}))
           PY
 
   part:
     needs: plan
     if: inputs.reuse_parts != 'yes'
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
