@@ -1,0 +1,33 @@
+name: Roman probe
+
+# Run by hand: lists Roman commissioning data (first-mosaic programs) in MAST; the report goes to the `results` branch.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -U astropy astroquery numpy asdf fsspec
+      - run: python -u scripts/roman/probe.py out 2>&1 | tee probe.log
+      - name: Save to the results branch
+        if: always()
+        run: |
+          mkdir -p out; cp probe.log out/ || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin results
+          git worktree add -q -B results /tmp/mc origin/results
+          mkdir -p "/tmp/mc/roman/probe-$GITHUB_RUN_ID"
+          cp -r out/. "/tmp/mc/roman/probe-$GITHUB_RUN_ID/"
+          git -C /tmp/mc add -f roman
+          git -C /tmp/mc commit -q -m "Roman probe (run $GITHUB_RUN_ID)" || { echo "no changes"; exit 0; }
+          for i in 1 2 3 4 5; do git -C /tmp/mc push -q origin results && break; git -C /tmp/mc pull -q --rebase origin results; sleep 5; done
