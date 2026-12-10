@@ -1,0 +1,394 @@
+gum-31 {
+ "rows_0.7deg": 4896,
+ "by_filter": {
+  "F062": 612,
+  "F087": 612,
+  "F106": 612,
+  "F129": 612,
+  "F146": 612,
+  "F158": 612,
+  "F184": 612,
+  "F213": 612
+ },
+ "within": {
+  "0.1": {
+   "F062": 15,
+   "F087": 15,
+   "F106": 15,
+   "F129": 15,
+   "F146": 15,
+   "F158": 15,
+   "F184": 15,
+   "F213": 15
+  },
+  "0.2": {
+   "F062": 69,
+   "F087": 69,
+   "F106": 69,
+   "F129": 69,
+   "F146": 69,
+   "F158": 69,
+   "F184": 69,
+   "F213": 69
+  },
+  "0.3": {
+   "F062": 162,
+   "F087": 162,
+   "F106": 162,
+   "F129": 162,
+   "F146": 162,
+   "F158": 162,
+   "F184": 162,
+   "F213": 162
+  },
+  "0.5": {
+   "F062": 415,
+   "F087": 415,
+   "F106": 415,
+   "F129": 415,
+   "F146": 415,
+   "F158": 415,
+   "F184": 415,
+   "F213": 415
+  },
+  "0.7": {
+   "F062": 612,
+   "F087": 612,
+   "F106": 612,
+   "F129": 612,
+   "F146": 612,
+   "F158": 612,
+   "F184": 612,
+   "F213": 612
+  }
+ },
+ "distinct_cells_0.3deg": {
+  "F062": 55,
+  "F087": 55,
+  "F106": 55,
+  "F129": 55,
+  "F146": 55,
+  "F158": 55,
+  "F184": 55,
+  "F213": 55
+ },
+ "titles": {
+  "CAR 169.1: Mosaics and Dithers - BOXGAP6, 3x1, Imaging": 4896
+ },
+ "dates": {
+  "2026-10-23": 4896
+ }
+}
+WARNING: NoResultsWarning: Query returned no results. [astroquery.mast.services]
+ngc-1433 {
+ "rows_0.7deg": 7975,
+ "by_filter": {
+  "F062": 584,
+  "F087": 584,
+  "F106": 1124,
+  "F129": 1124,
+  "F158": 2311,
+  "F184": 1124,
+  "F213": 1124
+ },
+ "within": {
+  "0.1": {
+   "F062": 46,
+   "F087": 46,
+   "F106": 96,
+   "F129": 96,
+   "F158": 189,
+   "F184": 96,
+   "F213": 96
+  },
+  "0.2": {
+   "F062": 155,
+   "F087": 155,
+   "F106": 327,
+   "F129": 327,
+   "F158": 642,
+   "F184": 327,
+   "F213": 327
+  },
+  "0.3": {
+   "F062": 326,
+   "F087": 326,
+   "F106": 690,
+   "F129": 690,
+   "F158": 1341,
+   "F184": 690,
+   "F213": 690
+  },
+  "0.5": {
+   "F062": 570,
+   "F087": 570,
+   "F106": 1110,
+   "F129": 1110,
+   "F158": 2254,
+   "F184": 1110,
+   "F213": 1110
+  },
+  "0.7": {
+   "F062": 584,
+   "F087": 584,
+   "F106": 1124,
+   "F129": 1124,
+   "F158": 2311,
+   "F184": 1124,
+   "F213": 1124
+  }
+ },
+ "distinct_cells_0.3deg": {
+  "F062": 50,
+  "F087": 50,
+  "F106": 50,
+  "F129": 50,
+  "F146": 0,
+  "F158": 52,
+  "F184": 50,
+  "F213": 50
+ },
+ "titles": {
+  "CAR-922: Gap Filling Opportunities 1": 7975
+ },
+ "dates": {
+  "2026-11-05": 5208,
+  "2026-11-17": 996,
+  "2026-11-16": 1707,
+  "2026-11-06": 64
+ }
+}
+WARNING: MaxResultsWarning: Maximum results returned, may not include all matching datasets. [astroquery.mast.missions]
+galactic-center F213 query failed: The server was unable to process the request due to invalid input. Please check the query parameters and try again. Use the `MastMissions.get_column_list` method to see the available searchable columns and their expected data types.
+galactic-center {
+ "rows_0.7deg": 9400,
+ "by_filter": {
+  "F062": 1372,
+  "F087": 403,
+  "F106": 827,
+  "F129": 827,
+  "F146": 2876,
+  "F158": 827,
+  "F184": 1372,
+  "F213": 896
+ },
+ "within": {
+  "0.1": {
+   "F062": 25,
+   "F087": 7,
+   "F106": 14,
+   "F129": 14,
+   "F146": 40,
+   "F158": 14,
+   "F184": 25,
+   "F213": 18
+  },
+  "0.2": {
+   "F062": 127,
+   "F087": 42,
+   "F106": 82,
+   "F129": 82,
+   "F146": 280,
+   "F158": 82,
+   "F184": 127,
+   "F213": 94
+  },
+  "0.3": {
+   "F062": 280,
+   "F087": 95,
+   "F106": 186,
+   "F129": 186,
+   "F146": 650,
+   "F158": 186,
+   "F184": 280,
+   "F213": 196
+  },
+  "0.5": {
+   "F062": 727,
+   "F087": 222,
+   "F106": 427,
+   "F129": 427,
+   "F146": 1545,
+   "F158": 427,
+   "F184": 727,
+   "F213": 478
+  },
+  "0.7": {
+   "F062": 1372,
+   "F087": 403,
+   "F106": 827,
+   "F129": 827,
+   "F146": 2876,
+   "F158": 827,
+   "F184": 1372,
+   "F213": 896
+  }
+ },
+ "distinct_cells_0.3deg": {
+  "F062": 59,
+  "F087": 34,
+  "F106": 59,
+  "F129": 59,
+  "F146": 34,
+  "F158": 59,
+  "F184": 59,
+  "F213": 58
+ },
+ "titles": {
+  "CAR-910 Early GBTDS observations": 9400
+ },
+ "dates": {
+  "2026-10-07": 1782,
+  "2026-10-19": 481,
+  "2026-09-15": 869,
+  "2026-09-16": 243,
+  "2026-09-30": 1221,
+  "2026-10-12": 2481,
+  "2026-09-29": 1195,
+  "2026-10-20": 481,
+  "2026-10-08": 647
+ }
+}
+orion {
+ "rows_0.7deg": 3825,
+ "by_filter": {
+  "F062": 765,
+  "F106": 765,
+  "F146": 765,
+  "F158": 765,
+  "F213": 765
+ },
+ "within": {
+  "0.1": {
+   "F062": 28,
+   "F106": 28,
+   "F146": 28,
+   "F158": 28,
+   "F213": 28
+  },
+  "0.2": {
+   "F062": 75,
+   "F106": 75,
+   "F146": 75,
+   "F158": 75,
+   "F213": 75
+  },
+  "0.3": {
+   "F062": 150,
+   "F106": 150,
+   "F146": 150,
+   "F158": 150,
+   "F213": 150
+  },
+  "0.5": {
+   "F062": 408,
+   "F106": 408,
+   "F146": 408,
+   "F158": 408,
+   "F213": 408
+  },
+  "0.7": {
+   "F062": 765,
+   "F106": 765,
+   "F146": 765,
+   "F158": 765,
+   "F213": 765
+  }
+ },
+ "distinct_cells_0.3deg": {
+  "F062": 52,
+  "F087": 0,
+  "F106": 52,
+  "F129": 0,
+  "F146": 52,
+  "F158": 52,
+  "F184": 0,
+  "F213": 52
+ },
+ "titles": {
+  "CAR-916.5: Orion Nebula/Trapezium Cluster": 3825
+ },
+ "dates": {
+  "2026-10-08": 3825
+ }
+}
+ngc-300 {
+ "rows_0.7deg": 744,
+ "by_filter": {
+  "F062": 248,
+  "F158": 248,
+  "F184": 248
+ },
+ "within": {
+  "0.1": {
+   "F062": 20,
+   "F158": 20,
+   "F184": 20
+  },
+  "0.2": {
+   "F062": 70,
+   "F158": 70,
+   "F184": 70
+  },
+  "0.3": {
+   "F062": 146,
+   "F158": 146,
+   "F184": 146
+  },
+  "0.5": {
+   "F062": 243,
+   "F158": 243,
+   "F184": 243
+  },
+  "0.7": {
+   "F062": 248,
+   "F158": 248,
+   "F184": 248
+  }
+ },
+ "distinct_cells_0.3deg": {
+  "F062": 49,
+  "F087": 0,
+  "F106": 0,
+  "F129": 0,
+  "F146": 0,
+  "F158": 49,
+  "F184": 49,
+  "F213": 0
+ },
+ "titles": {
+  "CAR-922: Gap Filling Opportunities 1": 744
+ },
+ "dates": {
+  "2026-11-05": 744
+ }
+}
+dataset categories seen: Counter({'skycell': 51830, 'detector': 32256})
+downloading r01059_p_v01001001001002_160m57x54y31_f062_coadd.asdf 503636468
+Downloading URL https://mast.stsci.edu/search/roman/api/v0.1/retrieve_product?product_name=r01059_p_v01001001001002_160m57x54y31_f062%2Fr01059_p_v01001001001002_160m57x54y31_f062_coadd.asdf to dl/r01059_p_v01001001001002_160m57x54y31_f062_coadd.asdf ... [Done]
+                       Local Path                         Status  Message URL 
+-------------------------------------------------------- -------- ------- ----
+dl/r01059_p_v01001001001002_160m57x54y31_f062_coadd.asdf COMPLETE    None None
+asdf tree keys: ['asdf_library', 'history', 'roman']
+roman keys: ['meta', 'data', 'context', 'err', 'weight', 'var_poisson', 'var_rnoise', 'individual_image_cal_logs']
+  meta dict   
+  data NDArrayType (5000, 5000) float32 
+  context NDArrayType (1, 5000, 5000) uint32 
+  err NDArrayType (5000, 5000) float32 
+  weight NDArrayType (5000, 5000) float32 
+  var_poisson NDArrayType (5000, 5000) float32 
+  var_rnoise NDArrayType (5000, 5000) float32 
+  individual_image_cal_logs list   
+meta keys: ['association', 'cal_logs', 'cal_step', 'calibration_software_name', 'calibration_software_version', 'coadd_info', 'coordinates', 'data_release_id', 'file_date', 'filename', 'individual_image_meta', 'instrument', 'model_type', 'observation', 'origin', 'product_type', 'program', 'resample', 'statistics', 'telescope', 'wcs', 'wcsinfo']
+meta wcsinfo {'dec': -58.55695298233457, 'dec_ref': -57.16512156349489, 'image_shape': [5000, 5000], 'orientation': 0.47247891951003185, 'orientation_ref': 0.0, 'pixel_scale': 1.5270705166702233e-05, 'pixel_scale_ref': 1.5277777777777777e-05, 'projection': 'TAN', 'ra': 159.43784708355707, 'ra_ref': 160.0, 'rotation_matrix': [[-1.0, 0.0], [0.0, 1.0]], 's_region': 'POLYGON ICRS  159.510514840 -58.595421673 159.511564549 -58.519080663 159.365336974 -58.518442378 159.363973050 -58.594781516', 'skycell_name': '160m57x54y31', 'x_ref': -16700.5, 'y_ref': 93699.5}
+meta resample {'good_bits': '~DO_NOT_USE', 'members': ['r0105901001001001002_0001_wfi01_f062_cal.asdf', 'r0105901001001001002_0001_wfi10_f062_cal.asdf', 'r0105901001001001002_0002_wfi01_f062_cal.asdf', 'r0105901001001001002_0003_wfi01_f062_cal.asdf', 'r0105901001001001002_0004_wfi01_f062_cal.asdf', 'r0105901001001001002_0004_wfi02_f062_cal.asdf', 'r0105901001001001002_0005_wfi01_f062_cal.asdf', 'r0105901001001001002_0005_wfi02_f062_cal.asdf', 'r0105901001001001002_0006_wfi01_f062_cal.asdf', 'r0105901001001001002_0006_wfi02_f062_cal.asdf', 'r0105901001001001002_0006_wfi10_f062_cal.asdf', 'r0105901001001001002_0006_wfi11_f062_cal.asdf'], 'pixel_scale_ratio': 0.5034829829491907, 'pixfrac': 1.0, 'pixmap_order': 3, 'pixmap_stepsize': 10, 'pointings': 6, 'weight_type': 'ivm'}
+meta coadd_info {'exposure_time': 1116.1708323537955, 'max_exposure_time': 1499.01123046875, 'time_first': <Time object: scale='utc' format='isot' value=2026-10-23T06:38:02.175>, 'time_last': <Time object: scale='utc' format='isot' value=2026-10-23T07:07:07.149>, 'time_mean': <Time object: scale='utc' format='isot' value=2026-10-23T06:53:21.992>}
+meta instrument {'name': 'WFI', 'optical_element': 'F062'}
+wcs: WCS   From          Transform       
+-------- -----------------------
+detector FITSImagingWCSTransform
+    icrs                    None
+corners (np.float64(159.51050029113483), np.float64(-58.5954139834702)) (np.float64(159.36535146016035), np.float64(-58.518450084695225))
+inverse at center (np.float64(2499.999999999105), np.float64(2499.999999999549))
+data stats [ 0.77947831  1.09455359  2.30198623 25.64103957] nan frac 0.00016664 zero frac 0.0
+weight stats [ 7220.33247559 19841.07519531 31720.61728516] zero frac 0.00016664
