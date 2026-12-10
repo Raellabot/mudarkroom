@@ -419,8 +419,10 @@ def roman_piece(path, g, shape, scale):
     red = np.where(c >= 0.5 * k * k, v / np.maximum(c, 1), np.nan).astype(np.float32)
     cx = np.array([0, nx - 1, nx - 1, 0, nx / 2.0])
     cy = np.array([0, 0, ny - 1, ny - 1, ny / 2.0])
-    cra, cdec = w(cx, cy)
+    cra, cdec = w(cx, cy, with_bounding_box=False)
     gx, gy = g.world_to_pixel_values(np.asarray(cra), np.asarray(cdec))
+    if not (np.isfinite(gx).all() and np.isfinite(gy).all()):
+        return None
     h, wd = shape
     x0, x1 = max(0, int(np.floor(gx.min())) - 2), min(wd, int(np.ceil(gx.max())) + 3)
     y0, y1 = max(0, int(np.floor(gy.min())) - 2), min(h, int(np.ceil(gy.max())) + 3)
@@ -428,7 +430,7 @@ def roman_piece(path, g, shape, scale):
         return None
     yy, xx = np.mgrid[y0:y1, x0:x1]
     ra, dec = g.pixel_to_world_values(xx.astype(np.float64), yy.astype(np.float64))
-    px, py = w.invert(ra, dec)
+    px, py = w.invert(ra, dec, with_bounding_box=False)
     xr, yr = (np.asarray(px) - (k - 1) / 2.0) / k, (np.asarray(py) - (k - 1) / 2.0) / k
     inside = np.isfinite(xr) & np.isfinite(yr) & (xr >= 0) & (yr >= 0) & (xr <= ww - 1) & (yr <= hh - 1)
     out = np.full(ra.shape, np.nan, dtype=np.float32)
