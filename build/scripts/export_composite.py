@@ -356,8 +356,10 @@ def roman_files(src, filt, g, shape):
     h, w = shape
     keep, n, off = [], 0, 0
     while True:
-        t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off)
+        t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["dataset_category", "fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off)
         for row in t:
+            if str(row["dataset_category"]) != "skycell":
+                continue
             n += 1
             if r.get("title") and not re.search(r["title"], str(row["program_title"])):
                 continue
@@ -442,11 +444,18 @@ def roman_piece(path, g, shape, scale):
 
 
 def roman_band(src, filt, g, shape, scale):
-    pieces, ids = [], []
+    pieces, ids, missed = [], [], []
     files = roman_files(src, filt, g, shape)
     for k, (name, fs) in enumerate(files):
         path = os.path.join(WORK, name)
-        roman_get(fs, path)
+        try:
+            roman_get(fs, path)
+        except RuntimeError as e:
+            missed.append(fs)
+            print("  skipped:", e, flush=True)
+            if len(missed) > max(3, len(files) // 5):
+                raise
+            continue
         p = roman_piece(path, g, shape, scale)
         os.remove(path)
         if p is not None:
