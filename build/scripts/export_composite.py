@@ -410,7 +410,7 @@ def roman_piece(path, g, shape, scale):
     good = np.isfinite(d) & (wt > 0)
     if not good.any():
         return None
-    good &= wt >= 0.25 * np.median(wt[good])
+    good &= wt >= 0.02 * np.median(wt[good])
     ny, nx = d.shape
     k = max(1, int(round(scale / ROMAN_PX)))
     hh, ww = ny // k, nx // k
