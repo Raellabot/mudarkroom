@@ -1,0 +1,103 @@
+{
+  "id": "north-deep-field-roman",
+  "name": "North deep field in Draco (Roman)",
+  "blurb": "A deep look at a quiet patch of sky in Draco, full of faint, far-off galaxies behind a scatter of foreground stars, in five filters from the Roman Space Telescope's commissioning.",
+  "type": "Deep field",
+  "aliases": [
+    "deep field",
+    "Draco",
+    "PFAC Deep Field",
+    "galaxies",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Roman's team called this test target the PFAC Deep Field and came back to it again and again between October 1 and December 1, 2026. The bright points with spikes are stars in our own galaxy; most of the small smudges behind them are distant galaxies.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      264.28,
+      73.07
+    ],
+    "size_px": [
+      4000,
+      3200
+    ],
+    "arcsec_per_pixel": 0.3,
+    "roman": {
+      "program": "1084",
+      "one_per_cell": true,
+      "fill_holes": true
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F087",
+        "filter": "F087",
+        "center_nm": 871.9,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1084, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "focus": {
+      "name": "North deep field",
+      "ra": 264.28,
+      "dec": 73.07,
+      "middle": 0.3
+    }
+  },
+  "facts": {
+    "checked": "2026-12-10",
+    "claims": [
+      {
+        "text": "program 1084 CAR-917: PFAC Deep Field, 5 filters F087 F106 F129 F158 F184, 2026-10-01 to 2026-12-01",
+        "source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "text": "RA 264.28 Dec +73.07 lies in Draco (astropy get_constellation)",
+        "source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ]
+  }
+}

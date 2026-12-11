@@ -1,0 +1,130 @@
+{
+  "id": "m13-hercules-cluster-roman",
+  "name": "M13, the Hercules Cluster (Roman)",
+  "blurb": "M13, the Great Globular Cluster in Hercules, a ball of more than 100,000 stars about 25,000 light-years away, in seven filters from the Roman Space Telescope's commissioning.",
+  "type": "Star cluster",
+  "aliases": [
+    "M13",
+    "Messier 13",
+    "NGC 6205",
+    "Hercules Cluster",
+    "Great Globular Cluster in Hercules",
+    "globular cluster",
+    "Hercules",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Edmond Halley found this cluster in 1714. Near its core, stars are packed about 100 times more tightly than around our Sun. Roman photographed this field over and over between October 2 and November 5, 2026, testing how well it can track a crowded patch of sky over time.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      250.4218,
+      36.4599
+    ],
+    "size_px": [
+      4800,
+      4800
+    ],
+    "arcsec_per_pixel": 0.3,
+    "roman": {
+      "program": "1055",
+      "one_per_cell": true,
+      "fill_holes": true
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F087",
+        "filter": "F087",
+        "center_nm": 871.9,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F213",
+        "filter": "F213",
+        "center_nm": 2125.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1055, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "name": "NASA Hubble Messier Catalog: Messier 13",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"
+      }
+    ],
+    "focus": {
+      "name": "M13",
+      "ra": 250.4218,
+      "dec": 36.4599,
+      "middle": 0.3
+    }
+  },
+  "facts": {
+    "checked": "2026-12-10",
+    "claims": [
+      {
+        "text": "25,000 light-years; over 100,000 stars; Hercules; discovered by Edmond Halley in 1714; core density about 100 times that near the Sun",
+        "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"
+      },
+      {
+        "text": "position RA 16h41m41.24s Dec +36 27 35.5",
+        "source": "https://en.wikipedia.org/wiki/Messier_13"
+      },
+      {
+        "text": "program 1055 CAR-912 Time series of a second crowded field, 7 filters, 2026-10-02 to 2026-11-05, covers M13",
+        "source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ]
+  }
+}
