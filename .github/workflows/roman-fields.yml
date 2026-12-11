@@ -1,0 +1,26 @@
+name: Roman fields
+
+# Run by hand: lists every public Roman skycell stack, one job per filter; each job saves its rows as an artifact.
+on:
+  workflow_dispatch:
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        filter: [F062, F087, F106, F129, F146, F158, F184, F213]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -U astropy astroquery numpy
+      - run: python -u scripts/roman/fields.py out ${{ matrix.filter }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: roman-fields-${{ matrix.filter }}
+          path: out/
