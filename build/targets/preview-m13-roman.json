@@ -1,0 +1,47 @@
+{
+  "id": "preview-m13-roman",
+  "name": "M13 (preview)",
+  "note": "Quick preview only, not a darkroom subject; delete after she picks.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      250.4218,
+      36.4599
+    ],
+    "size_px": [
+      2880,
+      2880
+    ],
+    "arcsec_per_pixel": 0.5,
+    "roman": {
+      "program": "1055",
+      "one_per_cell": true
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ]
+  }
+}

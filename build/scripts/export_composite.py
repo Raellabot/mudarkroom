@@ -349,12 +349,12 @@ def mast_get(uri, path):
 
 
 def roman_files(src, filt, g, shape):
-    # Roman's per-visit stacked images (skycell coadds) in this filter whose footprint touches the grid, from MAST's Roman search; a title or date list keeps one commissioning activity.
+    # Roman's per-visit stacked images (skycell coadds) in this filter whose footprint touches the grid, from MAST's Roman search; a title or date list keeps one commissioning activity, and one_per_cell keeps one visit per sky cell for a quick preview.
     from astroquery.mast import MastMissions
     r = src["roman"]
     m = MastMissions(mission="roman")
     h, w = shape
-    keep, n, off = [], 0, 0
+    keep, n, off, seen = [], 0, 0, set()
     while True:
         t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["dataset_category", "fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off)
         for row in t:
@@ -372,6 +372,11 @@ def roman_files(src, filt, g, shape):
             x, y = g.world_to_pixel_values(ras, decs)
             if x.max() < 0 or y.max() < 0 or x.min() > w - 1 or y.min() > h - 1:
                 continue
+            if r.get("one_per_cell"):
+                cell = str(row["s_region"])
+                if cell in seen:
+                    continue
+                seen.add(cell)
             keep.append((str(row["fileSetName"]) + "_coadd.asdf", str(row["fileSetName"])))
         if len(t) < 5000:
             break
