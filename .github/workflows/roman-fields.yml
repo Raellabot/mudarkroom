@@ -24,3 +24,18 @@ jobs:
         with:
           name: roman-fields-${{ matrix.filter }}
           path: out/
+  group:
+    needs: list
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with:
+          path: dl
+          merge-multiple: true
+      - run: python -u scripts/roman/group_fields.py dl
