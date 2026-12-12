@@ -317,6 +317,26 @@ def clean_rows(f, k=5.0):
     return m, fill
 
 
+def round_star(a, x, y, r):
+    # a very bright star's short bleed sits inside its own glow, where trail cleaning keeps it as starlight; inside radius r, each pixel takes the median of the ring at its distance from the star, blended back to the original over the outer quarter so no edge shows
+    yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
+    d = np.rint(np.hypot(yy, xx)).astype(int)
+    y0, x0 = int(round(y)), int(round(x))
+    if y0 - r < 0 or x0 - r < 0 or y0 + r >= a.shape[0] or x0 + r >= a.shape[1]:
+        return a
+    sub = a[y0 - r:y0 + r + 1, x0 - r:x0 + r + 1]
+    out = sub.copy()
+    for k in range(r + 1):
+        ring = d == k
+        v = sub[ring]
+        if np.isfinite(v).any():
+            w = float(np.clip((r - k) / max(0.25 * r, 1), 0, 1))
+            out[ring] = w * np.nanmedian(v) + (1 - w) * v
+    a = a.copy()
+    a[y0 - r:y0 + r + 1, x0 - r:x0 + r + 1] = out
+    return a
+
+
 def destreak_pieces(pieces, ids, angle=None):
     # each Hubble visit has its own roll: take the trail angle from the chip edges (median per visit), or the layer's own trail_angle when the pieces show no chip edge, turn the piece so trails are rows, clean, and put only the changed pixels back
     angles = [edge_angle(c) if angle is None else float(angle) for _, _, c in pieces]
@@ -545,6 +565,13 @@ def combine(src, i, partdir):
         if src.get("hubble", {}).get("trail_pieces"):
             pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
         a = level_pieces(pieces, shape)
+        rs = (lay.get("hubble") or {}).get("round_stars") or src.get("hubble", {}).get("round_stars")
+        if rs:
+            g, _ = grid_wcs(src)
+            for ra, dec, r in rs:
+                sx, sy = g.all_world2pix([[ra, dec]], 0)[0]
+                a = round_star(a, float(sx), float(sy), int(r))
+                print(f"  rounded the bright star at {ra:.5f} {dec:+.5f} (radius {int(r)} px)", flush=True)
         for t in src.get("hubble", {}).get("trails", []):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
         ids = [x for x in ids]
