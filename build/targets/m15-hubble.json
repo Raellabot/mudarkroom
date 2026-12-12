@@ -1,0 +1,134 @@
+{
+  "id": "m15-hubble",
+  "name": "Messier 15 (Hubble)",
+  "blurb": "The packed core of globular cluster Messier 15 in Pegasus, about 35,000 light-years away, with the planetary nebula Pease 1 glowing among its stars, from Hubble's WFC3 and ACS.",
+  "type": "Globular cluster",
+  "aliases": [
+    "M15",
+    "Messier 15",
+    "NGC 7078",
+    "Pease 1",
+    "K 648",
+    "globular cluster",
+    "planetary nebula",
+    "Pegasus",
+    "Pronounced Peace"
+  ],
+  "missions": [
+    "Hubble"
+  ],
+  "story": "Messier 15 is one of the oldest globular clusters known, about 12 billion years old, and one of the densest, with most of its mass crowded into its core. Hidden among its stars is Pease 1, a planetary nebula found by Francis G. Pease in 1928: the glowing shell of a dying star, one of only four planetary nebulae known inside a globular cluster.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      322.49304,
+      12.167
+    ],
+    "size_px": [
+      3600,
+      3600
+    ],
+    "arcsec_per_pixel": 0.05,
+    "hubble": {
+      "program": "10775",
+      "instrument": "ACS/WFC",
+      "radius_deg": 0.03,
+      "product_match": "_drc\\.fits$",
+      "trail_pieces": true
+    },
+    "layers": [
+      {
+        "mission": "HST",
+        "instrument": "WFC3/UVIS",
+        "label": "F275W",
+        "filter": "F275W",
+        "center_nm": 270.4,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "12605",
+          "instrument": "WFC3/UVIS"
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/UVIS",
+        "label": "F336W",
+        "filter": "F336W",
+        "center_nm": 335.5,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "12605",
+          "instrument": "WFC3/UVIS"
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/UVIS",
+        "label": "F438W",
+        "filter": "F438W",
+        "center_nm": 432.5,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "12605",
+          "instrument": "WFC3/UVIS"
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F606W",
+        "filter": "F606W",
+        "center_nm": 591.8,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "10775",
+          "instrument": "ACS/WFC"
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F814W",
+        "filter": "F814W",
+        "center_nm": 805.7,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "10775",
+          "instrument": "ACS/WFC"
+        }
+      }
+    ],
+    "credit": "Data: NASA, ESA, STScI (Hubble, programs 12605, G. Piotto et al., and 10775, A. Sarajedini et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
+        "url": "https://mast.stsci.edu"
+      },
+      {
+        "name": "NASA: Hubble Messier catalog, Messier 15",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-15"
+      },
+      {
+        "name": "ESA/Hubble: New Hubble image of star cluster Messier 15",
+        "url": "https://esahubble.org/images/heic1321a/"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-12",
+    "claims": [
+      {
+        "text": "about 35,000 light-years; Pegasus; around 12 billion years old; one of the oldest globular clusters known; one of the densest, most mass concentrated at its core",
+        "source": "https://esahubble.org/images/heic1321a/"
+      },
+      {
+        "text": "Pease 1 planetary nebula found in 1928 by Francis G. Pease; one of four known planetary nebulae within a globular cluster",
+        "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-15"
+      },
+      {
+        "text": "Pease 1 (K648) at RA 21:29:59.4, Dec +12:10:26, about 30 arcseconds from the cluster center",
+        "source": "https://www.deepskyforum.com/showthread.php?p=9688"
+      }
+    ]
+  }
+}

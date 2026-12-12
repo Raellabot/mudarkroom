@@ -111,10 +111,10 @@ def fetch(url, path):
     raise RuntimeError("could not download " + url)
 
 
-def hubble_files(src, filt):
-    # The program's own calibrated, combined Hubble images (one per pointing) for this filter, from MAST's standard HST collection.
+def hubble_files(src, filt, lay=None):
+    # The program's own calibrated, combined Hubble images (one per pointing) for this filter, from MAST's standard HST collection; a layer's own "hubble" settings (program, instrument) override the subject's.
     from astroquery.mast import Observations
-    h = src["hubble"]
+    h = dict(src["hubble"], **((lay or {}).get("hubble") or {}))
     ra0, dec0 = src["center"]
     obs = Observations.query_criteria(obs_collection="HST", proposal_id=h["program"], instrument_name=h["instrument"], filters=filt)
     keep = []
@@ -528,7 +528,7 @@ def part(cfg_path, partdir, i):
     scale = src["arcsec_per_pixel"]
     print(f"== layer {i}: {lay['mission']} {lay['label']} onto a {shape[1]}x{shape[0]} grid at {scale}\"", flush=True)
     if lay["mission"] == "HST":
-        pieces, ids = collect(hubble_files(src, lay["filter"]), mast_get, ra, dec, scale, True)
+        pieces, ids = collect(hubble_files(src, lay["filter"], lay), mast_get, ra, dec, scale, True)
     elif lay["mission"] == "Roman":
         pieces, ids = roman_band(src, lay["filter"], g, shape, scale)
     else:
