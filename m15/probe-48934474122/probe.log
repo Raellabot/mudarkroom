@@ -1,0 +1,49 @@
+Pease 1 Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+
+M15 Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+1056 HST image rows within 3 arcmin
+prog 17763  WFC3/UVIS    n 200 drc/drz 200 offset    30-   31" pi Ferraro, Francesco   mjd ['60800', '60801', '60802'] rights {'PUBLIC'} filters(s) {'F275W': 150400, 'F336W': 36960, 'detection': 75200}
+prog 9792   ACS/SBC      n  36 drc/drz  36 offset    31-   31" pi Knigge, Christian    mjd ['52956', '53292', '53302'] rights {'PUBLIC'} filters(s) {'F140LP': 49600, 'detection': 29710, 'F165LP': 5000, 'F150LP': 4820}
+prog 6751   WFPC2/PC     n 138 drc/drz  59 offset     3-   33" pi Bond, Howard         mjd ['51162', '51163', '51164'] rights {'PUBLIC'} filters(s) {'F336W': 644, 'F439W': 560, 'F502N': 2080, 'F547M': 360, 'F675W': 3800, 'F814W': 392, 'detection': 16238, 'F656N': 22840, 'F658N': 1800}
+prog --     ACS/WFC      n   9 drc/drz   9 offset    31-  379" pi --                   mjd ['53843', '53857', '59114'] rights {'PUBLIC'} filters(s) {'F435W': 19628, 'F606W': 5469, 'F814W': 13204}
+prog 11975  WFPC2/PC     n  27 drc/drz   7 offset    26-   30" pi Ferraro, Francesco R mjd ['54937'] rights {'PUBLIC'} filters(s) {'F160BW': 3000, 'F170W': 6200, 'F255W': 7200, 'F300W': 3760, 'F336W': 4680, 'F555W': 242, 'detection': 12541}
+prog --     WFC3/UVIS    n  24 drc/drz  24 offset    30-  352" pi --                   mjd ['55335', '55841', '56187'] rights {'PUBLIC'} filters(s) {'F275W': 5640, 'F336W': 1386, 'F343N': 2100, 'F555W': 60, 'F814W': 1056, 'F438W': 6578, 'F606W': 564, 'F390W': 14886}
+prog 11988  WFPC2/PC     n  56 drc/drz   8 offset    16-   31" pi Chandar, Rupali      mjd ['54949', '54950', '54951'] rights {'PUBLIC'} filters(s) {'F450W': 18880, 'detection': 9440}
+prog 15857  ACS/WFC      n  24 drc/drz  24 offset    11-  352" pi Bellini, Andrea      mjd ['59114', '59122', '59133'] rights {'PUBLIC'} filters(s) {'F435W': 10952, 'F814W': 4238, 'detection': 5978}
+prog 12605  WFC3/UVIS    n  21 drc/drz  21 offset    25-   40" pi Piotto, Giampaolo    mjd ['55841', '55850', '55856'] rights {'PUBLIC'} filters(s) {'F275W': 7890, 'F336W': 4200, 'F438W': 780, 'detection': 6435}
+prog 5742   WFPC2/PC     n  13 drc/drz   2 offset    31-   63" pi Westphal, J. A.      mjd ['49651'] rights {'PUBLIC'} filters(s) {'F336W': 10000, 'detection': 5000}
+prog 11233  WFC3/UVIS    n   6 drc/drz   6 offset   137-  149" pi Piotto, Giampaolo    mjd ['55335', '55336'] rights {'PUBLIC'} filters(s) {'F390W': 9924, 'detection': 4962}
+prog 7469   WFPC2/PC     n  45 drc/drz   6 offset    23-  104" pi van Altena, William  mjd ['51421', '51431'] rights {'PUBLIC'} filters(s) {'F555W': 5304, 'F785LP': 3932, 'detection': 4618}
+prog 10524  WFPC2/PC     n  14 drc/drz   6 offset    26-   30" pi Ferraro, Francesco R mjd ['53843'] rights {'PUBLIC'} filters(s) {'F255W': 6000, 'F555W': 220, 'detection': 4510, 'F336W': 2800}
+prog --     WFC3/IR      n   6 drc/drz   6 offset   148-  148" pi --                   mjd ['55335'] rights {'PUBLIC'} filters(s) {'F160W': 12559}
+prog 16839  ACS/WFC      n  13 drc/drz  13 offset    31-   31" pi Homan, Jeroen        mjd ['59855', '59882'] rights {'PUBLIC'} filters(s) {'F435W': 4376, 'F814W': 2768, 'detection': 3572}
+prog 10841  WFPC2/PC     n  16 drc/drz   4 offset    13-   31" pi Chandar, Rupali      mjd ['54259', '54323'] rights {'PUBLIC'} filters(s) {'F450W': 4720, 'detection': 2360}
+prog 9792   ACS/HRC      n   3 drc/drz   3 offset    31-   31" pi Knigge, Christian    mjd ['52939'] rights {'PUBLIC'} filters(s) {'F220W': 4640, 'detection': 2320}
+prog 11233  WFC3/IR      n   3 drc/drz   3 offset   123-  148" pi Piotto, Giampaolo    mjd ['55335'] rights {'PUBLIC'} filters(s) {'detection': 2093, 'F160W': 4186}
+prog 12751  WFC3/UVIS    n   7 drc/drz   7 offset    38-   38" pi Heinke, Craig        mjd ['56187'] rights {'PUBLIC'} filters(s) {'detection': 1880, 'F438W': 2720, 'F814W': 664, 'F606W': 376}
+prog 11233  WFPC2/PC     n   7 drc/drz   3 offset    85-   95" pi Piotto, Giampaolo    mjd ['54637'] rights {'PUBLIC'} filters(s) {'F450W': 2800, 'F814W': 860, 'detection': 1830}
+prog 10401  ACS/HRC      n   6 drc/drz   6 offset    28-   29" pi Chandar, Rupali      mjd ['53345'] rights {'PUBLIC'} filters(s) {'F435W': 3250, 'detection': 1625}
+prog 10775  ACS/WFC      n   5 drc/drz   5 offset    31-   32" pi Sarajedini, Ata      mjd ['53857'] rights {'PUBLIC'} filters(s) {'F606W': 1070, 'F814W': 1230, 'detection': 1150}
+prog 13295  WFC3/UVIS    n   7 drc/drz   7 offset    30-   30" pi Larsen, Soeren       mjd ['56536'] rights {'PUBLIC'} filters(s) {'F343N': 1400, 'F555W': 40, 'F814W': 40, 'detection': 740}
+prog 5324   WFPC2/PC     n  12 drc/drz   4 offset    28-   31" pi Yanny, Brian         mjd ['49449'] rights {'PUBLIC'} filters(s) {'F336W': 800, 'F439W': 160, 'F555W': 64, 'detection': 512}
+prog 5687   WFPC2/PC     n   4 drc/drz   2 offset    31-   35" pi Bahcall, John        mjd ['49594'] rights {'PUBLIC'} filters(s) {'F555W': 800, 'detection': 400}
+prog 9039   WFPC2/PC     n  19 drc/drz   3 offset    29-   30" pi McNamara, Bernard J. mjd ['52369'] rights {'PUBLIC'} filters(s) {'F439W': 320, 'F555W': 384, 'detection': 352}
+prog 10788  WFPC2/PC     n  12 drc/drz   2 offset    20-   31" pi Cohn, Haldan N       mjd ['54228'] rights {'PUBLIC'} filters(s) {'F555W': 556, 'detection': 278}
