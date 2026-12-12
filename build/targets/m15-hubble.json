@@ -82,7 +82,8 @@
         "primary_source": "https://mast.stsci.edu",
         "hubble": {
           "program": "10775",
-          "instrument": "ACS/WFC"
+          "instrument": "ACS/WFC",
+          "trail_angle": -16
         }
       },
       {
@@ -94,7 +95,8 @@
         "primary_source": "https://mast.stsci.edu",
         "hubble": {
           "program": "10775",
-          "instrument": "ACS/WFC"
+          "instrument": "ACS/WFC",
+          "trail_angle": -16
         }
       }
     ],

@@ -317,9 +317,9 @@ def clean_rows(f, k=5.0):
     return m, fill
 
 
-def destreak_pieces(pieces, ids):
-    # each Hubble visit has its own roll: take the trail angle from the chip edges (median per visit), turn the piece so trails are rows, clean, and put only the changed pixels back
-    angles = [edge_angle(c) for _, _, c in pieces]
+def destreak_pieces(pieces, ids, angle=None):
+    # each Hubble visit has its own roll: take the trail angle from the chip edges (median per visit), or the layer's own trail_angle when the pieces show no chip edge, turn the piece so trails are rows, clean, and put only the changed pixels back
+    angles = [edge_angle(c) if angle is None else float(angle) for _, _, c in pieces]
     visit = {}
     for i, t in zip(ids, angles):
         visit.setdefault(i[:6], []).append(t)
@@ -543,7 +543,7 @@ def combine(src, i, partdir):
     print(f"== layer {i}: {lay['label']} from {len(pieces)} pieces", flush=True)
     if lay["mission"] == "HST":
         if src.get("hubble", {}).get("trail_pieces"):
-            pieces = destreak_pieces(pieces, ids)
+            pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
         a = level_pieces(pieces, shape)
         for t in src.get("hubble", {}).get("trails", []):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
