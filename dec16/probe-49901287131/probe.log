@@ -1,0 +1,20 @@
+freggs: target J025027.7+600849             prog 15208 ACS/WFC      ra 42.61533 dec 60.14697 mjd ['58118'] rights {'PUBLIC'} filters {'F814W': 1392, 'F658N': 1800, 'F606W': 1392, 'detection': 2292}
+freggs: target J025157.5+600606             prog 15208 ACS/WFC      ra 42.98975 dec 60.10166 mjd ['58174'] rights {'PUBLIC'} filters {'F606W': 1392, 'F658N': 1800, 'F814W': 1392, 'detection': 2292}
+freggs: target J025838.6+604259             prog 15208 ACS/WFC      ra 44.66096 dec 60.71653 mjd ['58172'] rights {'PUBLIC'} filters {'F606W': 1392, 'F814W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J025918.5+600828             prog 15208 ACS/WFC      ra 44.81281 dec 60.14042 mjd ['58173'] rights {'PUBLIC'} filters {'F658N': 1800, 'F814W': 1392, 'F606W': 1392, 'detection': 2292}
+freggs: target J025941.7+601059             prog 15208 ACS/WFC      ra 44.91696 dec 60.18231 mjd ['58115'] rights {'PUBLIC'} filters {'F814W': 1392, 'F606W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J025949.6+602040             prog 15208 ACS/WFC      ra 44.95073 dec 60.35006 mjd ['58172'] rights {'PUBLIC'} filters {'F658N': 1800, 'F814W': 1392, 'F606W': 1392, 'detection': 2292}
+freggs: target J203311.6+404125             prog 15208 ACS/WFC      ra 308.32946 dec 40.69231 mjd ['58457'] rights {'PUBLIC'} filters {'F606W': 1392, 'F814W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J203410.7+410656             prog 15208 ACS/WFC      ra 308.55921 dec 41.12889 mjd ['58457'] rights {'PUBLIC'} filters {'F814W': 1392, 'F658N': 1800, 'F606W': 1392, 'detection': 2292}
+freggs: target J203441.7+405216             prog 15208 ACS/WFC      ra 308.66278 dec 40.87633 mjd ['58244'] rights {'PUBLIC'} filters {'F606W': 1392, 'F814W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J203448.0+411445             prog 15208 ACS/WFC      ra 308.70000 dec 41.24583 mjd ['58457'] rights {'PUBLIC'} filters {'F606W': 1392, 'F814W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J203515.7+404733             prog 15208 ACS/WFC      ra 308.81367 dec 40.79819 mjd ['58457'] rights {'PUBLIC'} filters {'F814W': 1392, 'F606W': 1392, 'F658N': 1800, 'detection': 2292}
+freggs: target J203642.5+394952             prog 15208 ACS/WFC      ra 308.94183 dec 39.83647 mjd ['58458'] rights {'PUBLIC'} filters {'F814W': 1392, 'F658N': 1800, 'F606W': 1392, 'detection': 2292}
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+eso480: target DARK-NM                      prog 17948 WFC3/UVIS    ra 43.61516 dec -22.51239 mjd ['61290'] rights {'PUBLIC'} filters {'F467M': 1800}
+eso480: target SN2023ONO                    prog -- WFC3/IR      ra 43.60762 dec -22.50268 mjd ['61290'] rights {'PUBLIC'} filters {'F105W': 147, 'F125W': 147, 'F140W': 239, 'F160W': 239}
+eso480: target SN2023ONO                    prog -- WFC3/UVIS    ra 43.60762 dec -22.50268 mjd ['61290'] rights {'PUBLIC'} filters {'F300X': 702, 'F336W': 665, 'F555W': 60}
+eso480: target SN2023ONO                    prog 17128 WFC3/IR      ra 43.60762 dec -22.50268 mjd ['60216'] rights {'PUBLIC'} filters {'F105W': 148, 'F125W': 148, 'F140W': 239, 'F160W': 239, 'detection': 386}
+eso480: target SN2023ONO                    prog 17128 WFC3/UVIS    ra 43.60762 dec -22.50268 mjd ['60216'] rights {'PUBLIC'} filters {'F300X': 1404, 'F336W': 1336, 'F555W': 120, 'detection': 1430}
+eso480: target SN2023ONO                    prog 17410 WFC3/IR      ra 43.60762 dec -22.50268 mjd ['61290'] rights {'PUBLIC'} filters {'F105W': 148, 'F125W': 148, 'F140W': 239, 'F160W': 239, 'detection': 386}
+eso480: target SN2023ONO                    prog 17410 WFC3/UVIS    ra 43.60762 dec -22.50268 mjd ['61290'] rights {'PUBLIC'} filters {'F300X': 1404, 'F336W': 1330, 'F555W': 120, 'detection': 1427}
