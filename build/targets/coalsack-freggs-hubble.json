@@ -36,7 +36,33 @@
       "instrument": "ACS/WFC",
       "radius_deg": 0.02,
       "product_match": "^hst_15208_.*_drc\\.fits$",
-      "trail_pieces": true
+      "trail_pieces": false,
+      "trails": [
+        {
+          "angle": 12.65,
+          "length": 61,
+          "width": 41,
+          "grow": 3
+        },
+        {
+          "angle": 12.65,
+          "length": 21,
+          "width": 21,
+          "grow": 2
+        }
+      ],
+      "round_stars": [
+        [
+          308.686443,
+          40.862918,
+          110
+        ],
+        [
+          308.6838,
+          40.866266,
+          50
+        ]
+      ]
     },
     "layers": [
       {
