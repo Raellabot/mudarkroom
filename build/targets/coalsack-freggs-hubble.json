@@ -1,0 +1,96 @@
+{
+  "id": "coalsack-freggs-hubble",
+  "name": "Northern Coalsack frEGGs (Hubble)",
+  "blurb": "Two dark, dense globules of gas and dust in the Northern Coalsack Nebula in Cygnus, their heads rimmed in glowing hydrogen and trailing long tails, beside two hot, bright stars, from Hubble's ACS in three filters.",
+  "type": "Star-forming globules",
+  "aliases": [
+    "frEGGs",
+    "frEGG",
+    "free-floating evaporating gaseous globules",
+    "J203441.7+405216",
+    "Northern Coalsack",
+    "Northern Coalsack Nebula",
+    "Cygnus",
+    "Great Rift",
+    "star formation",
+    "dark globule",
+    "The darker side of star formation"
+  ],
+  "missions": [
+    "Hubble"
+  ],
+  "story": "These clumps are frEGGs, free-floating evaporating gaseous globules: knots of gas and dust dense enough to survive while ultraviolet light and winds from nearby massive stars, a hot O-type star and a B-type supergiant, clear away the thinner cloud around them. Hydrogen boiling off their surfaces glows red. New stars may be forming inside them. Hubble looked at about two dozen frEGGs to learn how they form and how they shape the birth of stars.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      308.66278,
+      40.87633
+    ],
+    "size_px": [
+      4400,
+      4400
+    ],
+    "arcsec_per_pixel": 0.05,
+    "hubble": {
+      "program": "15208",
+      "instrument": "ACS/WFC",
+      "radius_deg": 0.02,
+      "product_match": "^hst_15208_.*_drc\\.fits$",
+      "trail_pieces": true
+    },
+    "layers": [
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F606W",
+        "filter": "F606W",
+        "center_nm": 591.8,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F658N",
+        "filter": "F658N",
+        "center_nm": 658.4,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "ACS/WFC",
+        "label": "F814W",
+        "filter": "F814W",
+        "center_nm": 805.7,
+        "primary_source": "https://mast.stsci.edu"
+      }
+    ],
+    "credit": "Data: NASA, ESA, STScI (Hubble, program 15208, R. Sahai et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
+        "url": "https://mast.stsci.edu"
+      },
+      {
+        "name": "NASA: Hubble Reveals the Darker Side of Star Formation",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+      },
+      {
+        "name": "NASA: Hubble Spots Dark Star-Hatching frEGGs",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-spots-dark-star-hatching-freggs"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-16",
+    "claims": [
+      {
+        "text": "Northern Coalsack Nebula, Cygnus, near one end of the Great Rift; frEGGs = free-floating evaporating gaseous globules; denser than surroundings so they survive UV and winds from nearby bright stars, a smaller O-type star and larger B-type supergiant; ionized hydrogen glows red; new stars may form inside; Hubble ACS, program 15208 (R. Sahai) studied two dozen frEGGs; two clumps with bulbous heads and long thin tails",
+        "source": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+      },
+      {
+        "text": "field is MAST target J203441.7+405216 (program 15208, ACS/WFC F606W, F658N, F814W, May 6 2018); same frEGG field as NASA's 2021 release with the O-type star left and B-type supergiant right",
+        "source": "https://www.sci.news/astronomy/hubble-free-floating-eggs-northern-coalsack-nebula-10256.html"
+      }
+    ]
+  }
+}
