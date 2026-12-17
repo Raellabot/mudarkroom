@@ -127,20 +127,24 @@
           150,
           900
         ]
-      ]
+      ],
+      "smooth_band": [
+        "F658N"
+      ],
+      "smooth_sigma": 1.5
     },
     "extra_preset": {
       "id": "hydrogen-red",
       "name": "Hydrogen red",
       "first": true,
-      "black_point": 25,
+      "black_point": 30,
       "colors": {
         "F606W": "#2f6bff",
         "F658N": "#ff2a1a",
         "F814W": "#ffb21a"
       },
       "weights": {
-        "F658N": 0.7
+        "F658N": 0.5
       }
     }
   },

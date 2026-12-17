@@ -664,9 +664,12 @@ def deghost(a, box, size=9, feather=30):
     y0, y1, x0, x1 = box
     s = np.nan_to_num(a[y0:y1, x0:x1]).astype(np.float32)
     sm = median_filter(s, size=size)
-    sky = np.percentile(sm, 20)
+    edge = np.ones(s.shape, bool)
+    edge[feather:-feather, feather:-feather] = False
+    sky = np.median(sm[edge])
     sd = 1.4826 * np.median(np.abs(s - np.median(s)))
-    g = gaussian_filter(np.clip(sm - sky, 0, None), 2)
+    d = gaussian_filter(sm - sky, 3)
+    g = np.clip(d - 1.4826 * np.median(np.abs(d[edge] - np.median(d[edge]))), 0, None)
     star = binary_dilation(s - sm > 6 * sd, iterations=3)
     g = np.where(star, gaussian_filter(np.where(star, 0, g), 6) / np.maximum(gaussian_filter((~star).astype(np.float32), 6), 1e-3), g)
     w = np.zeros_like(s)
@@ -766,6 +769,19 @@ def build(cfg_path, partdir, outdir):
         print(f"detector-gap band covers {100 * band.mean():.1f}% of the grid", flush=True)
         for _ in range(cl.get("rounds", 2)):
             raw = clean_hits(raw, band, cl.get("k", 3.0), cl.get("quiet", 3.0))
+    for lab in cl.get("smooth_band", []):
+        # the band's extra noise in a faint narrowband layer shows as streaks once that layer is brightened, so there its spikes are clipped and its noise scaled down to match the rest, faded in at the band's edges
+        i = [l["label"] for l in src["layers"]].index(lab)
+        a = np.nan_to_num(raw[i])
+        med = median_filter(a, size=9)
+        r = a - med
+        fin = np.isfinite(raw[i])
+        sf = 1.4826 * np.median(np.abs(r[~band & fin]))
+        sb = 1.4826 * np.median(np.abs(r[band & fin]))
+        tamed = med + np.clip(r, -3 * sb, 3 * sb) * (sf / max(sb, 1e-9))
+        print(f"{lab}: band noise {sb / max(sf, 1e-9):.1f} times the rest; scaled down to match", flush=True)
+        w = gaussian_filter(band.astype(np.float32), 8)
+        raw[i] = np.where(fin, w * tamed + (1 - w) * raw[i], np.nan).astype(raw[i].dtype)
     for lab in cl.get("everywhere", []):
         i = [l["label"] for l in src["layers"]].index(lab)
         raw = clean_hits(raw, np.ones(raw[0].shape, bool), cl.get("k_everywhere", 4.5), cl.get("quiet", 3.0), only=[i])
