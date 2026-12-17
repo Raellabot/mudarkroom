@@ -714,7 +714,8 @@ def build(cfg_path, partdir, outdir):
         fx, fy = g.all_world2pix([[src["focus"]["ra"], src["focus"]["dec"]]], 0)[0]
         focus = (float(fx), float(fy))
         print(f"keeping {src['focus'].get('name', 'the focus')} near the middle (grid x {fx:.0f}, y {fy:.0f})", flush=True)
-    y0, y1, x0, x1 = best_box(cover, focus=focus, middle=src.get("focus", {}).get("middle", 0.3))
+    # box_aspect lets a tall or wide subject pick a crop shape outside the near-square default (width over height, min and max)
+    y0, y1, x0, x1 = best_box(cover, aspect=tuple(src.get("box_aspect", (0.75, 1.34))), focus=focus, middle=src.get("focus", {}).get("middle", 0.3))
     print(f"every layer covers the box x {x0}-{x1}, y {y0}-{y1} ({(x1 - x0) * src['arcsec_per_pixel'] / 60:.1f} x {(y1 - y0) * src['arcsec_per_pixel'] / 60:.1f} arcmin)", flush=True)
     raw = [a[y0:y1, x0:x1] for a in raw]
     g.wcs.crpix = [g.wcs.crpix[0] - x0, g.wcs.crpix[1] - y0]

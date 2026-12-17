@@ -32,6 +32,10 @@
       2400
     ],
     "arcsec_per_pixel": 0.06,
+    "box_aspect": [
+      0.4,
+      0.7
+    ],
     "hubble": {
       "program": "17128",
       "instrument": "WFC3/IR",
