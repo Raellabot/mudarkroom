@@ -104,7 +104,45 @@
         "name": "NASA: Hubble Spots Dark Star-Hatching frEGGs",
         "url": "https://science.nasa.gov/missions/hubble/hubble-spots-dark-star-hatching-freggs"
       }
-    ]
+    ],
+    "clean": {
+      "gap_band": true,
+      "k": 3.0,
+      "quiet": 3.0,
+      "rounds": 2,
+      "everywhere": [
+        "F658N"
+      ],
+      "k_everywhere": 4.5,
+      "ghosts": [
+        [
+          2450,
+          3400,
+          2300,
+          3900
+        ],
+        [
+          450,
+          1150,
+          150,
+          900
+        ]
+      ]
+    },
+    "extra_preset": {
+      "id": "hydrogen-red",
+      "name": "Hydrogen red",
+      "first": true,
+      "black_point": 25,
+      "colors": {
+        "F606W": "#2f6bff",
+        "F658N": "#ff2a1a",
+        "F814W": "#ffb21a"
+      },
+      "weights": {
+        "F658N": 0.7
+      }
+    }
   },
   "facts": {
     "checked": "2026-12-16",

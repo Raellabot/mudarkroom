@@ -625,6 +625,58 @@ def best_box(cover, aspect=(0.75, 1.34), middle=0.3, focus=None):
     return y0 * f, y1 * f, x0 * f, x1 * f
 
 
+def gap_band(raw, f=16, ratio=1.45, grow=10):
+    # Where the camera's detector gap left fewer exposures, pixel-to-pixel noise runs well above the rest of the picture; finds that band from block noise in any layer.
+    m = np.zeros(raw[0].shape, bool)
+    for a in raw:
+        d = np.abs(np.diff(a, axis=1, append=np.nan))
+        H, W = d.shape[0] // f * f, d.shape[1] // f * f
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            s = np.nanmedian(d[:H, :W].reshape(H // f, f, W // f, f).transpose(0, 2, 1, 3).reshape(H // f, W // f, -1), axis=2)
+        b = median_filter(np.nan_to_num(s) > ratio * np.nanmedian(s), size=(9, 3))
+        m[:H, :W] |= np.kron(b, np.ones((f, f), bool))
+    return binary_dilation(m, iterations=grow)
+
+
+def clean_hits(raw, where, k=3.0, quiet=3.0, only=None):
+    # Replaces sharp spikes that show in one filter while every other filter is quiet at that spot (cosmic-ray hits) with the local median, inside `where`.
+    meds = [median_filter(np.nan_to_num(a), size=5) for a in raw]
+    z = []
+    for a, m in zip(raw, meds):
+        r = np.nan_to_num(a) - m
+        v = r[where & np.isfinite(a)]
+        z.append(r / (1.4826 * np.median(np.abs(v - np.median(v))) or 1e-6))
+    zmax = [maximum_filter(x, size=3) for x in z]
+    out = list(raw)
+    for i in range(len(raw)):
+        if only is not None and i not in only:
+            continue
+        others = np.all([zmax[j] < quiet for j in range(len(raw)) if j != i], axis=0)
+        hit = binary_dilation((z[i] > k) & others & where, iterations=2) & where & np.isfinite(raw[i])
+        print(f"layer {i}: replaced {100 * hit.sum() / max(where.sum(), 1):.2f}% of the cleaned area as cosmic-ray hits", flush=True)
+        out[i] = np.where(hit, meds[i], raw[i]).astype(raw[i].dtype)
+    return out
+
+
+def deghost(a, box, size=9, feather=30):
+    # Takes out a smooth reflection inside a box (grid y0, y1, x0, x1): subtracts the median-smoothed light above the box's sky level, filling star cores from around them so stars stay.
+    y0, y1, x0, x1 = box
+    s = np.nan_to_num(a[y0:y1, x0:x1]).astype(np.float32)
+    sm = median_filter(s, size=size)
+    sky = np.percentile(sm, 20)
+    sd = 1.4826 * np.median(np.abs(s - np.median(s)))
+    g = gaussian_filter(np.clip(sm - sky, 0, None), 2)
+    star = binary_dilation(s - sm > 6 * sd, iterations=3)
+    g = np.where(star, gaussian_filter(np.where(star, 0, g), 6) / np.maximum(gaussian_filter((~star).astype(np.float32), 6), 1e-3), g)
+    w = np.zeros_like(s)
+    w[feather:-feather, feather:-feather] = 1
+    w = gaussian_filter(w, feather / 2)
+    out = a.copy()
+    out[y0:y1, x0:x1] = np.where(np.isfinite(a[y0:y1, x0:x1]), s - g * w, np.nan)
+    return out
+
+
 def finish_manifest(cfg, outdir):
     src = cfg["source"]
     target_dir = os.path.join(outdir, cfg["id"])
@@ -643,7 +695,9 @@ def finish_manifest(cfg, outdir):
         p["id"], p["name"] = ep["id"], ep["name"]
         p["colors"] = {by_label[k]: v for k, v in ep["colors"].items()}
         p["weights"] = {lid: ep.get("weights", {}).get(lab, m["presets"][0]["weights"][lid]) for lab, lid in by_label.items()}
-        m["presets"].append(p)
+        if "black_point" in ep:
+            p["black_point"] = ep["black_point"]
+        m["presets"].insert(0, p) if ep.get("first") else m["presets"].append(p)
     with open(mpath, "w") as f:
         json.dump(m, f, indent=1)
 
@@ -706,6 +760,18 @@ def build(cfg_path, partdir, outdir):
         c = lay["center_nm"]
         chosen.append({"obs_collection": lay["mission"], "filters": lay["label"], "instrument_name": lay["instrument"], "em_min": c, "em_max": c,
                        "obs_id": ids[0] if ids else lay["label"], "tiles": [{"obs_id": t} for t in ids], "t_exptime": None})
+    cl = src.get("clean") or {}
+    if cl.get("gap_band"):
+        band = gap_band(raw)
+        print(f"detector-gap band covers {100 * band.mean():.1f}% of the grid", flush=True)
+        for _ in range(cl.get("rounds", 2)):
+            raw = clean_hits(raw, band, cl.get("k", 3.0), cl.get("quiet", 3.0))
+    for lab in cl.get("everywhere", []):
+        i = [l["label"] for l in src["layers"]].index(lab)
+        raw = clean_hits(raw, np.ones(raw[0].shape, bool), cl.get("k_everywhere", 4.5), cl.get("quiet", 3.0), only=[i])
+    for g in cl.get("ghosts", []):
+        print(f"taking out a reflection in box {g}", flush=True)
+        raw = [deghost(a, g) for a in raw]
     if src.get("roman", {}).get("fill_holes"):
         raw = roman_fill_holes(raw, src)
     cover = np.all([np.isfinite(a) for a in raw], axis=0)
