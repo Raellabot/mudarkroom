@@ -769,9 +769,9 @@ def build(cfg_path, partdir, outdir):
     for lab in cl.get("everywhere", []):
         i = [l["label"] for l in src["layers"]].index(lab)
         raw = clean_hits(raw, np.ones(raw[0].shape, bool), cl.get("k_everywhere", 4.5), cl.get("quiet", 3.0), only=[i])
-    for g in cl.get("ghosts", []):
-        print(f"taking out a reflection in box {g}", flush=True)
-        raw = [deghost(a, g) for a in raw]
+    for gb in cl.get("ghosts", []):
+        print(f"taking out a reflection in box {gb}", flush=True)
+        raw = [deghost(a, gb) for a in raw]
     if src.get("roman", {}).get("fill_holes"):
         raw = roman_fill_holes(raw, src)
     cover = np.all([np.isfinite(a) for a in raw], axis=0)
