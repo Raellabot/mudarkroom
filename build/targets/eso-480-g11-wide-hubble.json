@@ -28,13 +28,13 @@
       -22.503
     ],
     "size_px": [
-      2400,
-      2400
+      1200,
+      1200
     ],
-    "arcsec_per_pixel": 0.06,
-    "box_aspect": [
-      0.4,
-      0.7
+    "arcsec_per_pixel": 0.128,
+    "box_arcsec": [
+      74,
+      74
     ],
     "hubble": {
       "program": "17128",

@@ -716,6 +716,13 @@ def build(cfg_path, partdir, outdir):
         print(f"keeping {src['focus'].get('name', 'the focus')} near the middle (grid x {fx:.0f}, y {fy:.0f})", flush=True)
     # box_aspect lets a tall or wide subject pick a crop shape outside the near-square default (width over height, min and max)
     y0, y1, x0, x1 = best_box(cover, aspect=tuple(src.get("box_aspect", (0.75, 1.34))), focus=focus, middle=src.get("focus", {}).get("middle", 0.3))
+    if src.get("box_arcsec"):
+        # a fixed crop in arcseconds around the focus or grid center, keeping places a layer doesn't reach as empty (black) sky
+        bw, bh = [int(round(v / src["arcsec_per_pixel"])) for v in src["box_arcsec"]]
+        cx, cy = focus if focus else (shape[1] / 2.0, shape[0] / 2.0)
+        x0, y0 = max(0, int(round(cx - bw / 2.0))), max(0, int(round(cy - bh / 2.0)))
+        x1, y1 = min(shape[1], x0 + bw), min(shape[0], y0 + bh)
+        print(f"keeping a fixed {src['box_arcsec'][0]} x {src['box_arcsec'][1]} arcsec box; {100 * cover[y0:y1, x0:x1].mean():.0f}% of it has every layer", flush=True)
     print(f"every layer covers the box x {x0}-{x1}, y {y0}-{y1} ({(x1 - x0) * src['arcsec_per_pixel'] / 60:.1f} x {(y1 - y0) * src['arcsec_per_pixel'] / 60:.1f} arcmin)", flush=True)
     raw = [a[y0:y1, x0:x1] for a in raw]
     g.wcs.crpix = [g.wcs.crpix[0] - x0, g.wcs.crpix[1] - y0]
