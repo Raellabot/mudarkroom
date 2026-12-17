@@ -1,0 +1,109 @@
+{
+  "id": "eso-480-g11-wide-hubble",
+  "name": "ESO 480-G11 and Supernova 2023ono, Wide Infrared (Hubble)",
+  "blurb": "The whole edge-on spiral galaxy ESO 480-G11 in Eridanus, its dust lane cutting across the disk, with the small point of the Type Ia supernova 2023ono beside its bright center, from Hubble's WFC3 in four infrared filters.",
+  "type": "Galaxy with supernova",
+  "aliases": [
+    "ESO 480-G11",
+    "ESO 480-G011",
+    "SN 2023ono",
+    "2023ono",
+    "SN2023ONO",
+    "supernova",
+    "Type Ia supernova",
+    "edge-on spiral",
+    "Eridanus",
+    "standard candle",
+    "Hubble tension",
+    "exploding star"
+  ],
+  "missions": [
+    "Hubble"
+  ],
+  "story": "Hubble caught supernova 2023ono in September 2023, weeks after it was found. A Type Ia supernova is a white dwarf that explodes, and because these explosions peak at nearly the same brightness, astronomers use them to measure distances and how fast the universe is expanding. Hubble is observing 100 of them in ultraviolet, visible and infrared light to separate the dimming caused by dust in their galaxies from their true colors, and came back to this galaxy in 2026, after the supernova had faded, to photograph the galaxy alone.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      43.6075,
+      -22.503
+    ],
+    "size_px": [
+      2400,
+      2400
+    ],
+    "arcsec_per_pixel": 0.06,
+    "hubble": {
+      "program": "17128",
+      "instrument": "WFC3/IR",
+      "radius_deg": 0.02,
+      "product_match": "^hst_17128_.*_dr[cz]\\.fits$",
+      "trail_pieces": false
+    },
+    "layers": [
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F105W",
+        "filter": "F105W",
+        "center_nm": 1055.2,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F125W",
+        "filter": "F125W",
+        "center_nm": 1248.6,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F140W",
+        "filter": "F140W",
+        "center_nm": 1392.3,
+        "primary_source": "https://mast.stsci.edu"
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F160W",
+        "filter": "F160W",
+        "center_nm": 1536.9,
+        "primary_source": "https://mast.stsci.edu"
+      }
+    ],
+    "credit": "Data: NASA, ESA, STScI (Hubble, program 17128, R. Foley et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
+        "url": "https://mast.stsci.edu"
+      },
+      {
+        "name": "NASA: NASA's Hubble Catches an Exploding Star",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+      },
+      {
+        "name": "Blast: SN 2023ono",
+        "url": "https://blast.scimma.org/transients/2023ono"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-16",
+    "claims": [
+      {
+        "text": "ESO 480-G11 edge-on spiral; Type Ia supernova 2023ono is the small blue dot below the bright center; Type Ia supernovae are standard candles for measuring cosmic expansion; Hubble program 17410 observes 100 supernovae in ultraviolet, visible and infrared to separate galaxy dust from true color; Hubble revisited after the supernova faded for a reference image",
+        "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+      },
+      {
+        "text": "SN 2023ono: Type Ia, made public Aug 4 2023, RA 02:54:25.84 Dec -22:30:09.4, host redshift 0.0289",
+        "source": "https://blast.scimma.org/transients/2023ono"
+      },
+      {
+        "text": "Hubble observed SN2023ONO Sept 29 2023 (program 17128, R. Foley: WFC3/UVIS F300X F336W F555W, WFC3/IR F105W F125W F140W F160W) and again Sept 7 2026 (program 17410); constellation Eridanus from the position",
+        "source": "https://mast.stsci.edu"
+      }
+    ]
+  }
+}
