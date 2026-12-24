@@ -5,7 +5,7 @@ from PIL import Image
 from scipy.ndimage import gaussian_filter
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "mast"))
-import color
+import color, miri
 
 chandra_events = color.chandra_events
 EXPORT_SIDE = int(os.environ.get("EXPORT_SIDE", "1600"))
@@ -180,6 +180,12 @@ def build(cfg, chosen, raw, grid, xr, xinfo, outdir, fin):
             wts[XRAY_ID] = 1.0
         presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": colors, "weights": wts, "stretch": stretch, "softening": color.Q,
                         "black_point": black, "white_point": 100, "saturation": 1.0})
+    if cfg.get("extra_preset"):
+        # a subject's own color mix, by filter name; "first" makes it the one the picture opens with
+        ep = cfg["extra_preset"]
+        by = dict(zip(names, ids))
+        own = {**presets[0], "id": ep["id"], "name": ep["name"], "colors": {by[k]: v for k, v in ep["colors"].items()}, "weights": {by[k]: v for k, v in ep["weights"].items()}}
+        presets.insert(0 if ep.get("first") else len(presets), own)
     first = presets[0]
     for layer in layers:
         layer["default_color"] = first["colors"][layer["id"]]
@@ -280,6 +286,8 @@ def main():
         raw = sky_crop(raw, grid, *fin["sky"])
     if fin and fin.get("upscale"):
         raw = [upscale(a, int(fin["upscale"])) for a in raw]
+    if fin and fin.get("miri"):
+        raw = miri.clean(raw, [r["filters"] for r in chosen], fin["miri"])
     manifest = build(cfg, chosen, raw, grid, xr, xinfo, outdir, fin)
     print(f"done: {len(manifest['layers'])} layers for {cfg['id']}", flush=True)
 

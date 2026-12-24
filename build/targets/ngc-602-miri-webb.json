@@ -1,0 +1,280 @@
+{
+  "id": "ngc-602-miri-webb",
+  "name": "NGC 602, Mid-Infrared (Webb)",
+  "blurb": "The young star cluster NGC 602 in the Small Magellanic Cloud, about 200,000 light-years away, seen by Webb's MIRI camera in five filters from 7.7 to 25.5 microns, where dust glows and the cluster's cavity fills with a warm haze.",
+  "label": "ngc-602-miri-webb",
+  "spec": "JWST|NGC-602|2662|MIRI/IMAGE|ngc-602-miri-webb",
+  "find": [
+    "JWST|2662|NGC-602"
+  ],
+  "type": "Star cluster",
+  "aliases": [
+    "NGC 602",
+    "N90",
+    "Small Magellanic Cloud",
+    "SMC",
+    "Hydrus",
+    "young star cluster",
+    "star-forming region",
+    "protocluster",
+    "dust",
+    "mid-infrared",
+    "MIRI"
+  ],
+  "missions": [
+    "Webb"
+  ],
+  "story": "Ridges and pillars of dust ring a hollow about 100 light-years across, carved by the winds of massive young stars. The first of them lit up 4 to 5 million years ago, and hundreds of younger ones are still wrapped in dust. The soft oval glow right of center may be a protocluster, a knot of cold gas where a new group of stars is gathering. The small smudges scattered around are distant galaxies, far behind it all.",
+  "extra_preset": {
+    "id": "blue-dust",
+    "name": "Blue dust, orange haze",
+    "first": true,
+    "colors": {
+      "F770W": "#5a3cff",
+      "F1000W": "#1f7dff",
+      "F1130W": "#19d6ff",
+      "F1500W": "#ff8a1a",
+      "F2550W": "#ff2a1a"
+    },
+    "weights": {
+      "F770W": 1.2,
+      "F1000W": 1.0,
+      "F1130W": 0.8,
+      "F1500W": 0.8,
+      "F2550W": 0.6
+    }
+  },
+  "finish": {
+    "black": 30,
+    "miri": {
+      "cap": 4,
+      "turn": "cw",
+      "steps": [
+        {
+          "filter": "F1500W",
+          "along": [
+            1080,
+            1400
+          ],
+          "jump": 0.3,
+          "starts": [
+            930,
+            950,
+            1008.5,
+            1049
+          ],
+          "ends": [
+            1014.5,
+            1034.5,
+            1093,
+            1134
+          ]
+        },
+        {
+          "filter": "F1500W",
+          "along": [
+            -200,
+            480
+          ],
+          "jump": -0.14,
+          "axis": 0,
+          "starts": [
+            608,
+            632,
+            646,
+            694
+          ],
+          "ends": [
+            670,
+            694,
+            708,
+            756
+          ]
+        },
+        {
+          "filter": "F1000W",
+          "along": [
+            -200,
+            480
+          ],
+          "jump": -0.08,
+          "axis": 0,
+          "starts": [
+            608,
+            632,
+            646,
+            694
+          ],
+          "ends": [
+            670,
+            694,
+            708,
+            756
+          ]
+        },
+        {
+          "filter": "F2550W",
+          "along": [
+            1080,
+            1400
+          ],
+          "jump": 1.3,
+          "starts": [
+            930,
+            950,
+            1008.5,
+            1049
+          ],
+          "ends": [
+            1014.5,
+            1034.5,
+            1093,
+            1134
+          ]
+        },
+        {
+          "filter": "F2550W",
+          "along": [
+            -200,
+            300
+          ],
+          "jump": -0.4,
+          "axis": 0,
+          "starts": [
+            608,
+            632,
+            646,
+            694
+          ],
+          "ends": [
+            670,
+            694,
+            708,
+            756
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "filters": [
+            "F2550W"
+          ],
+          "pos": 1035,
+          "span": [
+            0,
+            790
+          ],
+          "half": 18,
+          "win": 161
+        },
+        {
+          "filters": [
+            "F2550W"
+          ],
+          "pos": 1035,
+          "span": [
+            890,
+            1300
+          ],
+          "half": 18,
+          "win": 161
+        },
+        {
+          "filters": [
+            "F2550W"
+          ],
+          "pos": 767,
+          "span": [
+            0,
+            790
+          ],
+          "half": 13,
+          "win": 161
+        },
+        {
+          "filters": [
+            "F2550W"
+          ],
+          "pos": 563,
+          "span": [
+            1050,
+            1890
+          ],
+          "half": 13,
+          "win": 161
+        },
+        {
+          "filters": [
+            "F770W",
+            "F1000W",
+            "F1130W",
+            "F1500W"
+          ],
+          "pos": 1035,
+          "span": [
+            880,
+            1300
+          ],
+          "half": 18,
+          "win": 61
+        },
+        {
+          "filters": [
+            "F770W",
+            "F1000W",
+            "F1130W",
+            "F1500W",
+            "F2550W"
+          ],
+          "pos": 837,
+          "span": [
+            1080,
+            1340
+          ],
+          "half": 16,
+          "win": 61,
+          "axis": 0,
+          "limit": "bright",
+          "trust": [
+            1080,
+            1225
+          ]
+        }
+      ],
+      "even": {
+        "F2550W": "F1500W"
+      },
+      "smooth": {
+        "F2550W": 2.2,
+        "F1500W": 0.9
+      },
+      "crop": [
+        45,
+        1306,
+        30,
+        2008
+      ]
+    }
+  },
+  "facts": {
+    "checked": "2026-12-23",
+    "claims": [
+      {
+        "text": "NGC 602 is a star cluster in the Small Magellanic Cloud, about 200,000 light-years away, inside the ionized gas bubble N90, in the constellation Hydrus",
+        "source": "https://esawebb.org/images/potm2612a/"
+      },
+      {
+        "text": "The cavity is about 100 light-years across, carved by winds from massive young stars; the first stars ignited 4 to 5 million years ago (5 million years); hundreds of young stellar objects found, the youngest no more than half a million years old",
+        "source": "https://esawebb.org/images/potm2612a/"
+      },
+      {
+        "text": "The orange elliptical patch right of center is a candidate protocluster of cold gas; small distant galaxies appear around and within the gas",
+        "source": "https://esawebb.org/images/potm2612a/"
+      },
+      {
+        "text": "Webb program 2662 (PI P. Zeidler) observed NGC-602 with MIRI F770W, F1000W, F1130W, F1500W and F2550W on July 20 2023; public since July 21 2024",
+        "source": "https://mast.stsci.edu"
+      }
+    ]
+  }
+}
