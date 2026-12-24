@@ -1,0 +1,27 @@
+name: NGC 602 MIRI probe
+
+# Run by hand: lists Webb MIRI data of NGC 602 in MAST and keeps the combined images on a release for inspection.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install astropy astroquery numpy
+      - run: set -o pipefail; python -u scripts/ngc602/probe.py out 2>&1 | tee probe.log
+      - name: Keep the images on a release
+        if: always()
+        run: |
+          gh release view parts-ngc-602-miri >/dev/null 2>&1 || gh release create parts-ngc-602-miri --title parts-ngc-602-miri --notes "Webb MIRI images of NGC 602, kept for inspection."
+          gh release upload parts-ngc-602-miri probe.log $(find out -type f) --clobber
