@@ -30,7 +30,11 @@
     "arcsec_per_pixel": 0.55,
     "roman": {
       "program": "1049",
-      "fill_holes": true
+      "fill_holes": true,
+      "level_sky": {
+        "order": 4
+      },
+      "sky_mesh": 300
     },
     "layers": [
       {
