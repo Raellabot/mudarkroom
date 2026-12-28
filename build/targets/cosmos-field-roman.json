@@ -37,10 +37,44 @@
       "fill_holes": true,
       "core_rim": 1,
       "round_cores": true,
+      "keep_spikes": [
+        [
+          150.42985,
+          2.29148,
+          330
+        ],
+        [
+          150.03919,
+          2.39646,
+          200
+        ],
+        [
+          149.88497,
+          2.009,
+          200
+        ],
+        [
+          150.26779,
+          2.42106,
+          150
+        ]
+      ],
       "level_sky": {
         "order": 4
       },
-      "sky_mesh": 300
+      "wide_seams": [
+        {
+          "wide": 51,
+          "reach": 40
+        },
+        {
+          "angle": 0.0,
+          "wide": 51,
+          "reach": 25
+        }
+      ],
+      "sky_mesh": 200,
+      "seams": true
     },
     "layers": [
       {
@@ -95,7 +129,7 @@
       },
       "saturation": 1.2,
       "stretch": 0.15,
-      "black_point": 25
+      "black_point": 35
     }
   },
   "facts": {

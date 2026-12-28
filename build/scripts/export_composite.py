@@ -175,7 +175,7 @@ def load_pieces(path):
     return [(int(z[f"o{k}"][0]), int(z[f"o{k}"][1]), z[f"p{k}"].astype(np.float32)) for k in range(n)], json.loads(str(z["ids"])), tuple(int(v) for v in z["shape"]), z
 
 
-def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_rim=30):
+def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_rim=30, spare=()):
     # Hubble pointings were taken at different times with different sky levels; finds one offset per pointing (least squares over every overlap) so the seams vanish, then averages.
     full = []
     for y0, x0, c in pieces:
@@ -235,6 +235,9 @@ def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_
     noise = 1.4826 * np.median(np.abs(out[fin] - np.median(out[fin])))
     odd = (cnt > 1) & (hi - rest > np.maximum(0.5 * np.abs(rest), 5 * noise))
     odd = binary_dilation(odd, iterations=1) & (cnt > 1)
+    for x, y, rad in spare:
+        # a bright star's spikes turn with the telescope from visit to visit, so there they are light and not outliers
+        odd[max(0, int(y - rad)):int(y + rad) + 1, max(0, int(x - rad)):int(x + rad) + 1] = False
     out = np.where(odd, rest, out).astype(np.float32)
     print(f"  left out one pointing's outliers at {odd.mean() * 100:.2f}% of the pixels", flush=True)
     lo = np.nanpercentile(out, 0.5)
@@ -767,12 +770,17 @@ def combine(src, i, partdir):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
         ids = [x for x in ids]
     elif lay["mission"] == "Roman":
-        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")), core_rim=src["roman"].get("core_rim", 30))
+        near = [(*grid_wcs(src)[0].all_world2pix([[ra, dec]], 0)[0], r) for ra, dec, r in src["roman"].get("keep_spikes", [])]
+        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")), core_rim=src["roman"].get("core_rim", 30), spare=near)
         for ra, dec, r in src["roman"].get("star_arcs", []):
             sx, sy = grid_wcs(src)[0].all_world2pix([[ra, dec]], 0)[0]
             a = roman_star_arc(a, float(sx), float(sy), int(r))
         if src["roman"].get("level_sky"):
             a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
+        if src["roman"].get("wide_seams"):
+            # broad stripes, taken out before the sky is evened cell by cell
+            for opt in src["roman"]["wide_seams"]:
+                a = roman_seams(a, **opt)
         if src["roman"].get("sky_mesh"):
             a = roman_sky_mesh(a, src["roman"]["sky_mesh"])
         if "seams" in src["roman"]:
