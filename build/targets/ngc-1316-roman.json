@@ -41,7 +41,14 @@
           960
         ]
       },
-      "seams": 0.0
+      "seams": 0.0,
+      "star_arcs": [
+        [
+          50.99764,
+          -37.17041,
+          60
+        ]
+      ]
     },
     "layers": [
       {
@@ -115,7 +122,9 @@
         "F158": 0.7,
         "F213": 1.0
       },
-      "saturation": 1.25
+      "saturation": 1.2,
+      "stretch": 0.12,
+      "black_point": 10
     },
     "box_aspect": [
       0.7,

@@ -692,6 +692,29 @@ def roman_sky_mesh(a, cell, k=8):
     return (a - map_coordinates(fill, np.meshgrid(yy, xx, indexing="ij"), order=1, mode="nearest")).astype(np.float32)
 
 
+def roman_star_arc(a, x, y, r):
+    # Around the very brightest stars the Roman pipeline leaves part of a ring too dark, at a different distance in each filter (a colored arc once combined); inside radius r, pixels well below the brighter part of the ring at their distance from the star are raised to it.
+    x0, y0 = int(round(x)), int(round(y))
+    near = a[y0 - 15:y0 + 16, x0 - 15:x0 + 16]
+    core = ~np.isfinite(near) | (near >= np.nanpercentile(near, 97))
+    cy, cx = np.argwhere(core).mean(axis=0)
+    y0, x0 = int(round(y0 - 15 + cy)), int(round(x0 - 15 + cx))
+    if min(y0, x0) - r < 0 or y0 + r >= a.shape[0] or x0 + r >= a.shape[1]:
+        return a
+    yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
+    d = np.hypot(yy, xx)
+    sub = a[y0 - r:y0 + r + 1, x0 - r:x0 + r + 1]
+    level = np.array([np.nanpercentile(sub[np.abs(d - k) < 1.5], 70) for k in range(r + 1)])
+    want = np.interp(d, np.arange(r + 1), level)
+    low = binary_opening(np.isfinite(sub) & (d > 4) & (d <= r) & (median_filter(np.nan_to_num(sub), size=3) < 0.93 * want), iterations=1)
+    low = binary_closing(low, iterations=3) & np.isfinite(sub) & (d <= r)
+    w = gaussian_filter(binary_dilation(low, iterations=2).astype(np.float32), 1.2)
+    a = a.copy()
+    a[y0 - r:y0 + r + 1, x0 - r:x0 + r + 1] = np.where(np.isfinite(sub), np.maximum(sub, w * want + (1 - w) * np.nan_to_num(sub)), sub)
+    print(f"  evened out a dark arc around the bright star at grid {x0}, {y0} ({low.sum()} pixels)", flush=True)
+    return a
+
+
 def combine(src, i, partdir):
     lay = src["layers"][i]
     pieces, ids, shape, _ = load_pieces(os.path.join(partdir, f"{i}.npz"))
@@ -712,6 +735,9 @@ def combine(src, i, partdir):
         ids = [x for x in ids]
     elif lay["mission"] == "Roman":
         a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")))
+        for ra, dec, r in src["roman"].get("star_arcs", []):
+            sx, sy = grid_wcs(src)[0].all_world2pix([[ra, dec]], 0)[0]
+            a = roman_star_arc(a, float(sx), float(sy), int(r))
         if src["roman"].get("level_sky"):
             a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
         if src["roman"].get("sky_mesh"):
