@@ -26,10 +26,10 @@
       -37.2
     ],
     "size_px": [
-      4500,
-      3700
+      3440,
+      3760
     ],
-    "arcsec_per_pixel": 0.6,
+    "arcsec_per_pixel": 0.75,
     "roman": {
       "program": "1060",
       "fill_holes": true,
@@ -97,7 +97,12 @@
       "ra": 50.6738,
       "dec": -37.2082,
       "middle": 0.3
-    }
+    },
+    "roll": 33.0,
+    "box_aspect": [
+      0.7,
+      1.4
+    ]
   },
   "facts": {
     "checked": "2026-12-28",

@@ -34,6 +34,9 @@ def grid_wcs(src):
     g.wcs.crval = [ra, dec]
     g.wcs.crpix = [(w + 1) / 2.0, (h + 1) / 2.0]
     g.wcs.cdelt = [-s, s]
+    # a roll in degrees turns the grid to sit square with the camera, so a tilted mosaic keeps its corners; without one, north is up
+    t = np.radians(src.get("roll", 0))
+    g.wcs.pc = [[np.cos(t), -np.sin(t)], [np.sin(t), np.cos(t)]]
     return g, (h, w)
 
 
@@ -846,28 +849,31 @@ def roman_fill_holes(raw, src):
             ring = binary_dilation(hole, iterations=15) & ~hole & fin[i][ys, xs]
             if ring.sum() < 50:
                 continue
-            done = False
+            left = hole.copy()
             for j in sorted(range(len(raw)), key=lambda j: abs(nm[j] - nm[i])):
-                if j == i or fin[j][ys, xs][hole].mean() < 0.98:
+                # a star or galaxy core too bright for this filter often shows most of the way in through another, so each filter in turn fills what it can
+                seen = left & fin[j][ys, xs]
+                if j == i or seen.sum() < 0.2 * hole.sum():
                     continue
                 both = ring & fin[j][ys, xs]
                 if both.sum() < 50:
                     continue
                 aa, bb = np.polyfit(raw[j][ys, xs][both], a[ys, xs][both], 1)
-                patch = raw[j][ys, xs] * aa + bb
-                a[ys, xs][hole & fin[j][ys, xs]] = patch[hole & fin[j][ys, xs]]
-                by_ratio += int(hole.sum())
-                done = True
-                break
-            if not done:
-                f = np.where(fin[i][ys, xs], a[ys, xs], 0.0)
-                w = fin[i][ys, xs].astype(np.float32)
+                a[ys, xs][seen] = (raw[j][ys, xs] * aa + bb)[seen]
+                left &= ~seen
+                by_ratio += int(seen.sum())
+                if not left.any():
+                    break
+            if left.any():
+                now = np.isfinite(a[ys, xs])
+                f = np.where(now, a[ys, xs], 0.0)
+                w = now.astype(np.float32)
                 out = a[ys, xs]
                 for sig in (2, 4, 8, 16, 32, 64):
                     num, den = gaussian_filter(f, sig), gaussian_filter(w, sig)
-                    todo = hole & ~np.isfinite(out) & (den > 0.05)
+                    todo = left & ~np.isfinite(out) & (den > 0.05)
                     out[todo] = num[todo] / den[todo]
-                smooth += int(hole.sum())
+                smooth += int(left.sum())
         print(f"  {src['layers'][i]['label']}: filled {by_ratio} pixels from a neighboring filter and {smooth} saturated pixels from their edge", flush=True)
     return raw
 
