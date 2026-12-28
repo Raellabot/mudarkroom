@@ -22,14 +22,14 @@
   "source": {
     "kind": "composite",
     "center": [
-      58.9,
-      -49.32
+      58.39,
+      -49.18
     ],
     "size_px": [
-      4000,
-      3500
+      3600,
+      2660
     ],
-    "arcsec_per_pixel": 0.55,
+    "arcsec_per_pixel": 0.35,
     "roman": {
       "program": "1062",
       "fill_holes": true,
@@ -104,11 +104,15 @@
       }
     ],
     "focus": {
-      "name": "EDFS-a",
-      "ra": 58.9,
-      "dec": -49.32,
+      "name": "the field",
+      "ra": 58.39,
+      "dec": -49.18,
       "middle": 0.4
-    }
+    },
+    "box_aspect": [
+      0.75,
+      1.6
+    ]
   },
   "facts": {
     "checked": "2026-12-28",
