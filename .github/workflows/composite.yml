@@ -72,7 +72,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -U asdf astropy astroquery fsspec gwcs jsonschema numpy pillow roman_datamodels scipy
-      - run: set -o pipefail; python -u scripts/export_composite.py part "targets/$TARGET.json" parts ${{ matrix.layer }} 2>&1 | tee part-${{ matrix.layer }}.log
+      - name: Download and resample the layer (its log is posted to the parts release every few minutes)
+        run: |
+          set -o pipefail
+          (while sleep 180; do cp part-${{ matrix.layer }}.log progress-${{ matrix.layer }}.log && gh release upload "parts-$TARGET" progress-${{ matrix.layer }}.log --clobber >/dev/null 2>&1; done) &
+          python -u scripts/export_composite.py part "targets/$TARGET.json" parts ${{ matrix.layer }} 2>&1 | tee part-${{ matrix.layer }}.log
+          kill %1 || true
       - name: Keep the pieces
         run: |
           cp part-${{ matrix.layer }}.log parts/
@@ -98,7 +103,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -U asdf astropy astroquery fsspec gwcs jsonschema numpy pillow roman_datamodels scipy
       - name: Gather the layers
-        run: mkdir -p parts out && gh release download "parts-$TARGET" -D parts --clobber && mv parts/*.log out/ && ls -la parts
+        run: mkdir -p parts out && gh release download "parts-$TARGET" -D parts --clobber && rm -f parts/progress-*.log && mv parts/*.log out/ && ls -la parts
       - name: Check the target
         run: python3 scripts/check_target.py "targets/$TARGET.json"
       - name: Export the layers
