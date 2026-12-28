@@ -443,6 +443,8 @@ def roman_get(fs, path):
             os.replace(path + ".part", path)
             return path
         except Exception as e:
+            if getattr(e, "code", None) in (401, 403):
+                raise PermissionError(f"the archive refused {fs}: {e}")
             print(f"  retry {attempt + 1} for {fs}: {e}", flush=True)
             time.sleep(10 * (attempt + 1))
     raise RuntimeError("could not download " + fs)
@@ -494,7 +496,7 @@ def roman_piece(path, g, shape, scale):
 
 
 def roman_band(src, filt, g, shape, scale):
-    pieces, ids, missed = [], [], []
+    pieces, ids, missed, refused = [], [], [], []
     files = roman_files(src, filt, g, shape)
     # two downloads run ahead while a stack is being resampled
     pool, jobs = ThreadPoolExecutor(2), {}
@@ -505,6 +507,14 @@ def roman_band(src, filt, g, shape, scale):
         path = os.path.join(WORK, name)
         try:
             jobs.pop(fs).result()
+        except PermissionError as e:
+            # a refusal is not retried, and three of them end the layer
+            refused.append(fs)
+            print("  refused:", e, flush=True)
+            if len(refused) >= 3:
+                pool.shutdown(cancel_futures=True)
+                raise
+            continue
         except RuntimeError as e:
             missed.append(fs)
             print("  skipped:", e, flush=True)
@@ -717,7 +727,8 @@ def roman_star_arc(a, x, y, r):
 
 def combine(src, i, partdir):
     lay = src["layers"][i]
-    pieces, ids, shape, _ = load_pieces(os.path.join(partdir, f"{i}.npz"))
+    # "part" names the saved piece file when the layer list has changed since the download
+    pieces, ids, shape, _ = load_pieces(os.path.join(partdir, f"{lay.get('part', i)}.npz"))
     print(f"== layer {i}: {lay['label']} from {len(pieces)} pieces", flush=True)
     if lay["mission"] == "HST":
         if src.get("hubble", {}).get("trail_pieces"):
