@@ -946,6 +946,11 @@ def roman_fill_holes(raw, src):
                 rim = binary_dilation(left, iterations=2) & now
                 if rim.any() and hole.sum() < 2000:
                     out[left] = np.maximum(out[left], np.median(out[rim]))
+                    if src["roman"].get("round_cores"):
+                        # every filter was blinded here, so a flat fill would leave a dull disk; the light climbs toward the middle the way a star's does
+                        gy, gx = np.nonzero(left)
+                        r2 = (gy - gy.mean()) ** 2 + (gx - gx.mean()) ** 2
+                        out[left] *= np.clip((left.sum() / np.pi + 1) / (r2 + 1), 1, 40)
                 smooth += int(left.sum())
         print(f"  {src['layers'][i]['label']}: filled {by_ratio} pixels from a neighboring filter and {smooth} saturated pixels from their edge", flush=True)
     return raw

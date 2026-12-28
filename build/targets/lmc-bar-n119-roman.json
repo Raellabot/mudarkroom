@@ -39,6 +39,7 @@
       "radius": 25,
       "fill_holes": true,
       "core_rim": 1,
+      "round_cores": true,
       "exposures": [
         "01002001-010",
         "01002001-001",
@@ -183,8 +184,8 @@
         "F213": 1.0
       },
       "saturation": 1.25,
-      "stretch": 0.12,
-      "black_point": 18
+      "stretch": 0.07,
+      "black_point": 8
     }
   },
   "facts": {
