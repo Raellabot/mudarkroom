@@ -716,7 +716,7 @@ def combine(src, i, partdir):
             a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
         if src["roman"].get("sky_mesh"):
             a = roman_sky_mesh(a, src["roman"]["sky_mesh"])
-        if src["roman"].get("seams") not in (None, False):
+        if "seams" in src["roman"]:
             a = roman_seams(a, None if src["roman"]["seams"] is True else float(src["roman"]["seams"]))
     else:
         a = spitzer_join(pieces, ids, shape, src["spitzer"].get("join", "short"))
