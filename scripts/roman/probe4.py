@@ -11,14 +11,20 @@ OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 FILTERS = ["F062", "F087", "F106", "F129", "F146", "F158", "F184", "F213"]
 COLS = ["dataset_category", "fileSetName", "optical_element", "ra", "dec", "exposure_start_time", "program_title", "s_region", "skycell_name"]
-FIELDS = {"ngc-1316": (["1060"], 50.6738, -37.2082), "abell-3128": (["1061"], 52.68, -52.53), "hltds": (["1062"], 58.90, -49.32), "cosmos": (["1049", "1095"], 150.21, 2.25), "lmc": (["1006", "1008", "1047"], 80.4, -69.6)}
+FIELDS = {"ngc-1316": (["1060"], 50.6738, -37.2082), "abell-3128": (["1061"], 52.68, -52.53), "hltds": (["1062"], 58.90, -49.32), "cosmos": (["1049", "1095"], 150.21, 2.25), "lmc": (["1006", "1008", "1047"], 79.69, -69.3)}
+CONE = {"1006": "79.69 -69.3", "1008": "79.69 -69.3", "1047": "79.69 -69.3"}
 
 
 def rows_of(job):
     prog, f = job
     m, rows, off = MastMissions(mission="roman"), [], 0
+    cone = {"coordinates": CONE[prog], "radius": 18} if prog in CONE else {}
     while True:
-        t = m.query_criteria(program=prog, optical_element=f, productLevel="3, 4", dataset_category="skycell", select_cols=COLS, limit=5000, offset=off)
+        try:
+            t = m.query_criteria(program=prog, optical_element=f, productLevel="3, 4", dataset_category="skycell", select_cols=COLS, limit=5000, offset=off, **cone)
+        except Exception as e:
+            print("QUERY FAILED", prog, f, off, repr(e)[:200], flush=True)
+            return rows
         rows += [{c: (None if np.ma.is_masked(r[c]) else str(r[c])) for c in COLS} for r in t]
         if len(t) < 5000:
             return rows
@@ -54,5 +60,5 @@ for name, (progs, ra0, dec0) in FIELDS.items():
             if f in ("F062", "F158"):
                 for row in d[::3, ::2]:
                     print("   " + "".join("." if v == 0 else (str(v) if v < 10 else "+") for v in row))
-            summary[f"{name}|{p}|{f}"] = rs if len(rs) < 1500 else rs[:1500]
+            summary[f"{name}|{p}|{f}"] = rs
 json.dump(summary, open(os.path.join(OUT, "rows.json"), "w"))
