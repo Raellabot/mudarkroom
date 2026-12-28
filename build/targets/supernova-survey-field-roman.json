@@ -22,12 +22,12 @@
   "source": {
     "kind": "composite",
     "center": [
-      58.39,
-      -49.18
+      58.9932,
+      -49.009
     ],
     "size_px": [
-      3600,
-      2660
+      2920,
+      2680
     ],
     "arcsec_per_pixel": 0.35,
     "roman": {
@@ -105,14 +105,34 @@
     ],
     "focus": {
       "name": "the field",
-      "ra": 58.39,
-      "dec": -49.18,
-      "middle": 0.4
+      "ra": 58.9932,
+      "dec": -49.009,
+      "middle": 0.3
     },
-    "box_aspect": [
-      0.75,
-      1.6
-    ]
+    "extra_preset": {
+      "id": "warm-white",
+      "name": "Warm white",
+      "first": true,
+      "colors": {
+        "F062": "#2050ff",
+        "F087": "#2050ff",
+        "F106": "#30ff40",
+        "F129": "#30ff40",
+        "F158": "#30ff40",
+        "F184": "#ff3018"
+      },
+      "weights": {
+        "F062": 0.63,
+        "F087": 0.0,
+        "F106": 0.0,
+        "F129": 0.7,
+        "F158": 0.0,
+        "F184": 1.0
+      },
+      "saturation": 1.25,
+      "stretch": 0.15,
+      "black_point": 25
+    }
   },
   "facts": {
     "checked": "2026-12-28",
