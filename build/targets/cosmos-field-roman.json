@@ -16,20 +16,24 @@
   "missions": [
     "Roman"
   ],
-  "story": "Hubble, Spitzer, Chandra and many telescopes on the ground have all looked at this field. Roman's pictures come from a test program run between October and December 2026. The points with spikes are stars in our own galaxy, and nearly everything else is a galaxy.",
+  "story": "Hubble, Spitzer, Chandra and many telescopes on the ground have all looked at this field. Roman's pictures come from a test program run on October 24 and November 12, 2026. The points with spikes are stars in our own galaxy, and nearly everything else is a galaxy.",
   "source": {
     "kind": "composite",
     "center": [
-      150.21,
-      2.25
+      150.17,
+      2.21
     ],
     "size_px": [
-      4000,
-      3500
+      3900,
+      3700
     ],
     "arcsec_per_pixel": 0.55,
     "roman": {
       "program": "1049",
+      "dates": [
+        "2026-10-24",
+        "2026-11-12"
+      ],
       "fill_holes": true,
       "level_sky": {
         "order": 4
@@ -71,8 +75,8 @@
     ],
     "focus": {
       "name": "COSMOS",
-      "ra": 150.21,
-      "dec": 2.25,
+      "ra": 150.17,
+      "dec": 2.21,
       "middle": 0.4
     },
     "extra_preset": {
@@ -100,15 +104,11 @@
         "source": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
       },
       {
-        "text": "program 1049 also has F062 and F158 stacks from December 8 2026",
-        "source": "https://mast.stsci.edu/search/ui/#/roman"
-      },
-      {
         "text": "COSMOS studies how galaxies form and evolve; Hubble, Spitzer, Chandra and ground telescopes; 2 square degree field centered RA 150.119 Dec +2.206",
         "source": "https://cosmos.astro.caltech.edu/page/astronomers"
       },
       {
-        "text": "RA 150.2 Dec +2.25 lies in Sextans (astropy get_constellation)",
+        "text": "RA 150.17 Dec +2.21 lies in Sextans (astropy get_constellation)",
         "source": "https://en.wikipedia.org/wiki/COSMOS_field"
       }
     ]
