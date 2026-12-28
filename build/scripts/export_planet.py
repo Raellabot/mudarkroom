@@ -205,6 +205,7 @@ def build(cfg, layers_in, outdir, credits, kind=None):
 
 
 PINK = "#fa1991"
+SILVER = "#fff4e6"
 
 
 # The page's own development steps on one or more layers, for the check pictures: black point, weights and colors, the stretch, the white point.
@@ -251,8 +252,8 @@ def build_frames(cfg, outdir):
         layers.append(layer)
     ids, wts = [l["id"] for l in layers], [l["default_weight"] for l in layers]
     base = {"stretch": fin.get("stretch", 1.0), "softening": color.Q, "black_point": fin.get("black", 1), "white_point": fin.get("white", 100), "saturation": fin.get("saturation", 1.0)}
-    if len(ids) == 1:   # as for the one-layer ALMA subjects: pink, then the middle hue of each palette
-        presets = [{"id": "pink", "name": "Pink", "colors": {ids[0]: PINK}, "weights": {ids[0]: wts[0]}, **base}]
+    if len(ids) == 1:   # a warm black and white first (the page's opening look takes its stretch and white point), then as for the one-layer ALMA subjects: pink and the middle hue of each palette
+        presets = [{"id": "silver", "name": "Silver print", "colors": {ids[0]: SILVER}, "weights": {ids[0]: wts[0]}, **base}, {"id": "pink", "name": "Pink", "colors": {ids[0]: PINK}, "weights": {ids[0]: wts[0]}, **base}]
         hues = lambda p: [color.RANKED[p](3)[1]]
     else:
         true = {"Red": "#ff0000", "Green": "#00ff00", "Violet": "#0000ff"}
@@ -260,6 +261,12 @@ def build_frames(cfg, outdir):
         hues = lambda p: color.RANKED[p](len(ids))
     for pname in PRESET_PALETTES:
         presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: fin.get("weight", 1) for i in ids}, **base})
+    if len(ids) == 1:   # one strong color reaches full brightness sooner than white does, so each tint gets the white point that keeps the bright parts from going flat
+        for p in presets[1:]:
+            c = [int(p["colors"][ids[0]][i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            mean = sum(c) / 3
+            peak = lambda m: np.arcsinh(wts[0] * m * color.Q / base["stretch"]) * 0.1 / np.arcsinh(0.1 * color.Q) / m
+            p["white_point"] = int(min(100, round(base["white_point"] * max(c) * peak(mean) / peak(1.0))))
     for l in layers:
         l["default_color"] = presets[0]["colors"][l["id"]]
     h, w = full_arrays[0].shape
