@@ -31,8 +31,11 @@
     "roman": {
       "program": "1061",
       "fill_holes": true,
-      "level_sky": true,
-      "seams": true
+      "level_sky": {
+        "order": 4
+      },
+      "sky_mesh": 300,
+      "seams": 14.9
     },
     "layers": [
       {

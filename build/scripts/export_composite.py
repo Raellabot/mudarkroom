@@ -578,8 +578,8 @@ def grow_blocks(c, k, shape):
     return map_coordinates(c, np.meshgrid(yy, xx, indexing="ij"), order=1, mode="nearest").astype(np.float32)
 
 
-def roman_seams(a, k=4, wide=25, reach=70, step=10):
-    # The dithered exposures inside a Roman stack sit at slightly different sky levels, which leaves long faint straight seams along the detector edges; finds their angle, then takes out the part of the sky's small-scale unevenness that stays the same along it (and across it).
+def roman_seams(a, angle=None, k=4, wide=25, reach=70, step=10):
+    # The dithered exposures inside a Roman stack sit at slightly different sky levels, which leaves long faint straight seams along the detector edges; finds their angle (unless given one), then takes out the part of the sky's small-scale unevenness that stays the same along it (and across it).
     b = block_median(a, k)
     fin = np.isfinite(b)
     f = np.where(fin, b, np.nanmedian(b))
@@ -591,8 +591,10 @@ def roman_seams(a, k=4, wide=25, reach=70, step=10):
     def strength(t):
         q, n = turn(np.nan_to_num(r), t, 1).sum(0), turn(np.isfinite(r).astype(np.float32), t, 1).sum(0)
         return float((np.where(n > 60, q / np.maximum(n, 1), 0) ** 2).sum())
-    best = max(np.arange(-45, 45, 1.0), key=strength)
-    best = max(np.arange(best - 1, best + 1.01, 0.1), key=strength)
+    best = angle
+    if best is None:
+        best = max(np.arange(-45, 45, 1.0), key=strength)
+        best = max(np.arange(best - 1, best + 1.01, 0.1), key=strength)
     fix = np.zeros(b.shape, np.float32)
     for t in (best, best - 90, best):
         w = turn(np.isfinite(r).astype(np.float32), t, 1)
@@ -613,24 +615,60 @@ def roman_seams(a, k=4, wide=25, reach=70, step=10):
     return a - grow_blocks(fix, k, a.shape)
 
 
-def roman_level_sky(a, g, away, k=16):
-    # Takes out a straight tilt in the sky level, fitted to the quieter sky farther than away[2] arcseconds from the place away[0], away[1] (or everywhere, without one).
+def roman_level_sky(a, g, away=None, order=1, k=16):
+    # Takes out the sky's tilt (order 1) or broad unevenness (higher orders), as a smooth surface fitted to the quieter sky farther than away[2] arcseconds from the place away[0], away[1] (or everywhere, without one).
     b = block_median(a, k)
-    yy, xx = np.mgrid[0:b.shape[0], 0:b.shape[1]]
+    H, W = b.shape
+    Y, X = np.meshgrid(np.linspace(-1, 1, H), np.linspace(-1, 1, W), indexing="ij")
     use = np.isfinite(b)
     if away:
         x0, y0 = g.all_world2pix([[away[0], away[1]]], 0)[0]
-        use &= np.hypot(yy * k - y0, xx * k - x0) * abs(g.wcs.cdelt[0]) * 3600 > away[2]
-    A = np.column_stack([np.ones(use.sum()), yy[use], xx[use]])
-    v, keep = b[use], np.ones(use.sum(), bool)
-    for _ in range(12):
+        use &= np.hypot((Y + 1) / 2 * (H - 1) * k - y0, (X + 1) / 2 * (W - 1) * k - x0) * abs(g.wcs.cdelt[0]) * 3600 > away[2]
+    terms = np.stack([Y ** i * X ** j for i in range(order + 1) for j in range(order + 1 - i)], axis=-1)
+    A, v, keep = terms[use], b[use], np.ones(use.sum(), bool)
+    for _ in range(15):
         p = np.linalg.lstsq(A[keep], v[keep], rcond=None)[0]
         d = v - A @ p
-        s = 1.4826 * np.median(np.abs(d[keep] - np.median(d[keep])))
-        keep = (d < np.median(d[keep]) + 1.5 * s) & (d > np.median(d[keep]) - 3 * s)
-    print(f"  leveled a sky tilt of {abs(p[1]) * b.shape[0] + abs(p[2]) * b.shape[1]:.4g} across the grid ({s:.2g} scatter)", flush=True)
-    Y, X = np.mgrid[0:a.shape[0], 0:a.shape[1]].astype(np.float32)
-    return (a - (p[1] * Y / k + p[2] * X / k)).astype(np.float32)
+        m = np.median(d[keep])
+        s = 1.4826 * np.median(np.abs(d[keep] - m))
+        keep = (d < m + 2 * s) & (d > m - 3 * s)
+    p[0] = 0
+    sky = terms @ p
+    print(f"  leveled a sky unevenness of {np.ptp(sky[np.isfinite(b)]):.4g} (order {order}, {s:.2g} scatter)", flush=True)
+    return (a - grow_blocks(sky, k, a.shape)).astype(np.float32)
+
+
+def roman_sky_mesh(a, cell, k=8):
+    # For fields with nothing larger than a few arcminutes: measures the quiet sky in cells of this many pixels, ignoring stars and galaxies, and takes out what is left of the uneven sky level between them.
+    b = block_median(a, k)
+    H, W = b.shape
+    n = max(4, int(round(cell / k)))
+    ys, xs = np.arange(0, H, n // 2), np.arange(0, W, n // 2)
+    c = np.full((ys.size, xs.size), np.nan, np.float32)
+    for i, y in enumerate(ys):
+        for j, x in enumerate(xs):
+            v = b[max(0, y - n // 2):y + n // 2 + 1, max(0, x - n // 2):x + n // 2 + 1]
+            v = v[np.isfinite(v)]
+            if v.size < n * n // 10:
+                continue
+            for _ in range(6):
+                m = np.median(v)
+                sd = 1.4826 * np.median(np.abs(v - m)) or 1e-9
+                v = v[(v < m + 1.5 * sd) & (v > m - 3 * sd)]
+            c[i, j] = np.median(v)
+    known = np.isfinite(c)
+    f, w = np.where(known, c, 0), known.astype(np.float32)
+    fill = c.copy()
+    for sig in (1, 2, 4, 8, 16, 32):
+        num, den = gaussian_filter(f, sig), gaussian_filter(w, sig)
+        todo = ~np.isfinite(fill) & (den > 0.01)
+        fill[todo] = num[todo] / den[todo]
+    fill = np.nan_to_num(fill, nan=float(np.nanmedian(c)))
+    fill = gaussian_filter(median_filter(fill, size=3), 0.7)
+    fill -= np.median(fill[known])
+    yy, xx = ((np.arange(m) - (k - 1) / 2) / k / (n // 2) for m in a.shape)
+    print(f"  evened out the sky between {cell} pixel cells, by up to {np.abs(fill[known]).max():.3g}", flush=True)
+    return (a - map_coordinates(fill, np.meshgrid(yy, xx, indexing="ij"), order=1, mode="nearest")).astype(np.float32)
 
 
 def combine(src, i, partdir):
@@ -654,9 +692,11 @@ def combine(src, i, partdir):
     elif lay["mission"] == "Roman":
         a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000)
         if src["roman"].get("level_sky"):
-            a = roman_level_sky(a, grid_wcs(src)[0], src["roman"]["level_sky"] if isinstance(src["roman"]["level_sky"], list) else None)
+            a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
+        if src["roman"].get("sky_mesh"):
+            a = roman_sky_mesh(a, src["roman"]["sky_mesh"])
         if src["roman"].get("seams"):
-            a = roman_seams(a)
+            a = roman_seams(a, None if src["roman"]["seams"] is True else float(src["roman"]["seams"]))
     else:
         a = spitzer_join(pieces, ids, shape, src["spitzer"].get("join", "short"))
         ids = [x for x in ids if ("-short" in x) == (src["spitzer"].get("join", "short") == "short")]

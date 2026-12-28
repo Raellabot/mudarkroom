@@ -33,12 +33,15 @@
     "roman": {
       "program": "1060",
       "fill_holes": true,
-      "level_sky": [
-        50.6738,
-        -37.2082,
-        900
-      ],
-      "seams": true
+      "level_sky": {
+        "order": 2,
+        "away": [
+          50.6738,
+          -37.2082,
+          900
+        ]
+      },
+      "seams": 33.0
     },
     "layers": [
       {
