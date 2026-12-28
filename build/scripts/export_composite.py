@@ -208,6 +208,17 @@ def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_
         A[len(rows), :] = 1
         off = lsqr(A.tocsr(), np.array(diffs + [0.0]))[0]
     print(f"  leveled {n} pieces over {len(rows)} overlaps; offsets span {np.ptp(off):.4g}", flush=True)
+    linked = {k for r in rows for k in r}
+    if keep_cores and linked and len(linked) < n:
+        # a scrap of a Roman stack too small to be leveled shows as a bright or dark triangle; it is left out where leveled stacks cover the same spot
+        seen = np.zeros(shape, bool)
+        for k in linked:
+            y0, x0, c = full[k]
+            seen[y0:y0 + c.shape[0], x0:x0 + c.shape[1]] |= np.isfinite(c)
+        for k in set(range(n)) - linked:
+            y0, x0, c = full[k]
+            c[seen[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]] = np.nan
+        print(f"  left out {n - len(linked)} scraps too small to level", flush=True)
     tot = np.zeros(shape, np.float64)
     cnt = np.zeros(shape, np.float32)
     hi = np.full(shape, -np.inf, np.float32)
