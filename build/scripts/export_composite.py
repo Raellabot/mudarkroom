@@ -550,7 +550,8 @@ def part(cfg_path, partdir, i):
     if lay["mission"] == "HST":
         pieces, ids = collect(hubble_files(src, lay["filter"], lay), mast_get, ra, dec, scale, True)
     elif lay["mission"] == "Roman":
-        pieces, ids = roman_band(src, lay["filter"], g, shape, scale)
+        # a layer's own "roman" block (say, another program for that filter) overrides the subject's
+        pieces, ids = roman_band({**src, "roman": {**src["roman"], **lay.get("roman", {})}}, lay["filter"], g, shape, scale)
     else:
         pieces, ids = spitzer_band(src, lay["band"], ra, dec, scale)
     print(f"layer {i}: {len(pieces)} pieces kept", flush=True)
