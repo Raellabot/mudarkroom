@@ -95,7 +95,7 @@ jobs:
       - name: Get the rows of the programs from MAST
         run: |
           mkdir -p out/find
-          if python3 -c "import json,os,sys; s=json.load(open('targets/' + os.environ['TARGET'] + '.json')).get('source'); sys.exit(0 if isinstance(s, dict) and s.get('kind') in ('cassini', 'junocam', 'voyager') else 1)"; then
+          if python3 -c "import json,os,sys; s=json.load(open('targets/' + os.environ['TARGET'] + '.json')).get('source'); sys.exit(0 if isinstance(s, dict) and s.get('kind') in ('cassini', 'frames', 'junocam', 'voyager') else 1)"; then
             echo "planet target: frames are named in its source, nothing to find in MAST"
             exit 0
           fi

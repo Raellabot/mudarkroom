@@ -1,0 +1,71 @@
+{
+  "id": "comet-67p-rosetta",
+  "name": "Comet 67P from Rosetta, August 3, 2014",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's narrow-angle camera from 285 kilometers away, three days before it arrived. One picture through the orange filter, so it is black and white: visible light, centered at 0.65 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Two lumps of ice and dust, leaning on each other in the dark. The larger is about 4.1 kilometers long and the smaller about 2.6 kilometers, and between them is a narrow, smooth neck, where much of the comet's early gas came streaming out.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS NAC",
+    "view": "body",
+    "margin": 0.12,
+    "arcsec_per_pixel": 3.86,
+    "frames": [
+      {
+        "name": "Orange",
+        "format": "zip",
+        "center_nm": 649,
+        "obs_id": "N20140803T131934594ID30F82",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA:N20140803T131934594ID30F82"
+      }
+    ],
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.8,
+    "black": 1,
+    "white": 26
+  },
+  "facts": {
+    "checked": "2026-12-27",
+    "claims": [
+      {
+        "text": "August 3, 2014 narrow-angle camera picture from 285 kilometers; this frame's own label gives 285.1",
+        "source": "https://www.esa.int/ESA_Multimedia/Images/2014/08/Comet_on_3_August_2014"
+      },
+      {
+        "text": "lobes about 4.1 kilometers and 2.6 kilometers long; much of the early water vapor came from the smooth neck",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "arrived August 6, 2014",
+        "source": "https://www.esa.int/Newsroom/Press_Releases/Rosetta_arrives_at_comet_destination"
+      },
+      {
+        "text": "orange filter F22, center 649.2 nm",
+        "source": "https://arxiv.org/pdf/1812.09415"
+      }
+    ]
+  }
+}

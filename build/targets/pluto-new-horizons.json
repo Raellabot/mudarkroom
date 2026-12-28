@@ -1,0 +1,74 @@
+{
+  "id": "pluto-new-horizons",
+  "name": "Pluto from New Horizons, July 13, 2015",
+  "blurb": "Pluto, seen by the New Horizons spacecraft's long-range camera the day before its closest pass. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "heart",
+    "Tombaugh Regio",
+    "Sputnik Planitia",
+    "New Horizons",
+    "LORRI",
+    "Kuiper belt"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "The pale heart at lower right is about 1,600 kilometers across. Its left half is a plain of frozen nitrogen where no crater has been found: the ice keeps turning over, very slowly, and folds its own past back under.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "body",
+    "margin": 0.09,
+    "arcsec_per_pixel": 1.02,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299127143_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150713_029912/lor_0299127143_0x630_sci.fit"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.8,
+    "black": 1,
+    "white": 26
+  },
+  "facts": {
+    "checked": "2026-12-27",
+    "claims": [
+      {
+        "text": "the heart is about 1,600 kilometers across",
+        "source": "https://science.nasa.gov/photojournal/plutos-big-heart-in-color"
+      },
+      {
+        "text": "Sputnik Planitia is the heart's western lobe, mostly nitrogen ice, no craters detected",
+        "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+      },
+      {
+        "text": "the nitrogen ice rises and sinks in cells and renews its surface",
+        "source": "https://source.washu.edu/2016/06/churn-churn-churn-plutos-heart-renews/"
+      },
+      {
+        "text": "closest pass July 14, 2015",
+        "source": "https://en.wikipedia.org/wiki/New_Horizons"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

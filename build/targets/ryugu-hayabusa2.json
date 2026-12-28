@@ -1,0 +1,71 @@
+{
+  "id": "ryugu-hayabusa2",
+  "name": "Ryugu from Hayabusa2, June 25, 2018",
+  "blurb": "Ryugu, a dark asteroid about 900 meters across whose path crosses Earth's, seen by the Japanese spacecraft Hayabusa2 two days before it arrived. One picture through the telescopic camera's v filter, so it is black and white: green light, centered at 0.55 µm.",
+  "type": "Asteroids",
+  "aliases": [
+    "asteroid",
+    "162173 Ryugu",
+    "rubble pile",
+    "Otohime",
+    "Hayabusa2",
+    "JAXA",
+    "near-Earth asteroid"
+  ],
+  "missions": [
+    "Hayabusa2"
+  ],
+  "story": "It looks like one rock and it is a heap of them: boulders, gravel and dust held together by nothing but their own faint pull, with about half the inside left empty. A ridge runs around the middle, and one pale boulder sticks out at the bottom like a foot.",
+  "source": {
+    "kind": "frames",
+    "mission": "Hayabusa2",
+    "instrument": "ONC-T",
+    "view": "body",
+    "margin": 0.12,
+    "upscale": 3,
+    "arcsec_per_pixel": 22.1,
+    "frames": [
+      {
+        "name": "v filter",
+        "format": "tgz",
+        "center_nm": 549,
+        "obs_id": "hyb2_onc_20180625_090012_tvf_l2c",
+        "member": "hyb2_onc_20180625_090012_tvf_l2c.fit",
+        "url": "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/data/v03c/data_calibrated_l2c/20180625_l2c_v03c.tgz"
+      }
+    ],
+    "credit": "Data: JAXA, University of Tokyo, Kochi University, Rikkyo University, Nagoya University, Chiba Institute of Technology, Meiji University, University of Aizu, AIST (Hayabusa2). Developed by RRR + Claude. Not made or endorsed by JAXA or the camera team.",
+    "sources": [
+      {
+        "name": "Hayabusa2 ONC images, JAXA DARTS",
+        "url": "https://data.darts.isas.jaxa.jp/pub/hayabusa2/onc_bundle/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.8,
+    "black": 1,
+    "white": 26
+  },
+  "facts": {
+    "checked": "2026-12-27",
+    "claims": [
+      {
+        "text": "about 900 meters across, near-Earth orbit, equatorial ridge, about 50% empty space, largest boulder Otohime",
+        "source": "https://en.wikipedia.org/wiki/162173_Ryugu"
+      },
+      {
+        "text": "arrived June 27, 2018 at 9:35 a.m. Japan time",
+        "source": "https://global.jaxa.jp/press/2018/06/20180627_hayabusa2.html"
+      },
+      {
+        "text": "very dark, albedo about 0.05",
+        "source": "https://www.hayabusa2.jaxa.jp/topics/20180629je/index_e.html"
+      },
+      {
+        "text": "v filter, effective wavelength 549 nm",
+        "source": "https://arxiv.org/pdf/1810.11065"
+      }
+    ]
+  }
+}

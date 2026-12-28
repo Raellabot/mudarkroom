@@ -1,0 +1,70 @@
+{
+  "id": "mars-twilight-curiosity",
+  "name": "Twilight clouds on Mars from Curiosity, November 21, 2026",
+  "blurb": "The evening sky over Gale Crater on Mars, seen by the Curiosity rover's navigation camera. This is one of the rover's raw pictures, in black and white and already brightened before it was sent out, so how bright the sky really was is not known from it: red light and a little beyond, centered at 0.65 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Mars",
+    "sunset",
+    "twilight",
+    "clouds",
+    "sky",
+    "Gale Crater",
+    "Curiosity",
+    "Navcam",
+    "MSL",
+    "rover"
+  ],
+  "missions": [
+    "Curiosity"
+  ],
+  "story": "The ground has already gone dark. Up here the light is still leaving, and thin clouds ripple through what is left of it. On Mars, clouds high enough can go on shining after sunset, because the Sun has not yet set for them.",
+  "source": {
+    "kind": "frames",
+    "mission": "Curiosity",
+    "instrument": "Navcam (right)",
+    "view": "frame",
+    "spike": 5,
+    "arcsec_per_pixel": 169,
+    "frames": [
+      {
+        "name": "Navcam",
+        "format": "jpeg",
+        "center_nm": 650,
+        "obs_id": "NRB_848578648EDR_F1260000NCAM00598M_",
+        "url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05081/opgs/edr/ncam/NRB_848578648EDR_F1260000NCAM00598M_.JPG"
+      }
+    ],
+    "credit": "Data: NASA/JPL-Caltech (Curiosity). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Curiosity raw images, NASA Mars Science Laboratory",
+        "url": "https://mars.nasa.gov/msl/multimedia/raw-images/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.0,
+    "black": 1,
+    "white": 40,
+    "power": 2,
+    "top_percentile": 99.9
+  },
+  "facts": {
+    "checked": "2026-12-27",
+    "claims": [
+      {
+        "text": "Curiosity landed in Gale Crater",
+        "source": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+      },
+      {
+        "text": "twilight clouds: their ice crystals catch the fading light after sunset and dim once the Sun sinks below their altitude",
+        "source": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-captures-shining-clouds-on-mars/"
+      },
+      {
+        "text": "Navcam: broadband visible filter, effective wavelength 650 nm, band 600 to 800 nm",
+        "source": "https://arxiv.org/pdf/1905.01073"
+      }
+    ]
+  }
+}

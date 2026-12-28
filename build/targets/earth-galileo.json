@@ -1,0 +1,87 @@
+{
+  "id": "earth-galileo",
+  "name": "Earth from Galileo, December 12, 1990",
+  "blurb": "Home, seen by the Galileo spacecraft four days after it swung past on its way to Jupiter. Three raw pictures taken through red, green and violet filters (671, 559 and 404 nanometers), all visible light. Raw pictures are not calibrated, so the colors are approximate.",
+  "type": "Planets",
+  "aliases": [
+    "Earth",
+    "home",
+    "Australia",
+    "Antarctica",
+    "blue marble",
+    "Galileo"
+  ],
+  "missions": [
+    "Galileo"
+  ],
+  "story": "Antarctica is on top, because there is no up out there, only the way the camera was facing. Australia is the rust-colored land below it. Looking back at us as if at a stranger, Galileo found oxygen, methane and radio, and in its sharpest pictures no sign of anyone.",
+  "source": {
+    "kind": "frames",
+    "mission": "Galileo",
+    "instrument": "SSI",
+    "view": "body",
+    "margin": 0.12,
+    "upscale": 2,
+    "arcsec_per_pixel": 2.1,
+    "mask": 0.05,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 404,
+        "obs_id": "C0061473500R",
+        "scale": 20.0,
+        "gain": 8.2447,
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/GO_0xxx/GO_0005/EARTH/C0061473500R.IMG"
+      },
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 559,
+        "obs_id": "C0061473300R",
+        "scale": 158.730159,
+        "gain": 1.0,
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/GO_0xxx/GO_0005/EARTH/C0061473300R.IMG"
+      },
+      {
+        "name": "Red",
+        "format": "vicar",
+        "center_nm": 671,
+        "obs_id": "C0061473100R",
+        "scale": 238.095238,
+        "gain": 0.9231,
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/GO_0xxx/GO_0005/EARTH/C0061473100R.IMG"
+      }
+    ],
+    "credit": "Data: NASA/JPL (Galileo). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Galileo SSI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.8,
+    "black": 1,
+    "white": 40,
+    "saturation": 1.2
+  },
+  "facts": {
+    "checked": "2026-12-27",
+    "claims": [
+      {
+        "text": "closest pass December 8, 1990",
+        "source": "https://www.jpl.nasa.gov/news/galileo-earth-flyby/"
+      },
+      {
+        "text": "found oxygen, methane out of balance and radio signals; sharp pictures of Australia and Antarctica showed no sign of civilization",
+        "source": "https://www.scientificamerican.com/article/how-would-we-know-theres-life-on-earth-this-bold-experiment-found-out/"
+      },
+      {
+        "text": "violet, green and red filter centers 404, 559 and 671 nm",
+        "source": "https://pds.nasa.gov/data/oao-j-oasis-3-rdr-sl9-v1.0/sl9_0001/catalog/gossiins.cat"
+      }
+    ]
+  }
+}
