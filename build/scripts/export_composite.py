@@ -2,6 +2,7 @@
 # usage: export_composite.py part targets/<id>.json PARTDIR LAYER_INDEX   (one layer onto the grid, saved as PARTDIR/<i>.npz)
 #        export_composite.py build targets/<id>.json PARTDIR OUTDIR      (all saved layers into a manifest)
 import gzip, json, os, re, shutil, sys, time, urllib.parse, urllib.request, warnings
+from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 from astropy.io import fits
@@ -495,10 +496,15 @@ def roman_piece(path, g, shape, scale):
 def roman_band(src, filt, g, shape, scale):
     pieces, ids, missed = [], [], []
     files = roman_files(src, filt, g, shape)
+    # two downloads run ahead while a stack is being resampled
+    pool, jobs = ThreadPoolExecutor(2), {}
     for k, (name, fs) in enumerate(files):
+        for n2, f2 in files[k:k + 3]:
+            if f2 not in jobs:
+                jobs[f2] = pool.submit(roman_get, f2, os.path.join(WORK, n2))
         path = os.path.join(WORK, name)
         try:
-            roman_get(fs, path)
+            jobs.pop(fs).result()
         except RuntimeError as e:
             missed.append(fs)
             print("  skipped:", e, flush=True)
