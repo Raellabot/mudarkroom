@@ -386,8 +386,13 @@ def mast_get(uri, path):
 
 def roman_files(src, filt, g, shape):
     # Roman's per-visit stacked images (skycell coadds) in this filter whose footprint touches the grid, from MAST's Roman search; a title or date list keeps one commissioning activity, and one_per_cell keeps one visit per sky cell for a quick preview.
-    from astroquery.mast import MastMissions
     r = src["roman"]
+    if r.get("list") and r.get("sequence"):
+        # the same pointings were taken in every filter, so a list saved from one filter names the others' files without asking the catalog
+        names = [x.strip().format(seq=r["sequence"], filter=filt.lower()) for x in open(os.path.join(HERE, "..", r["list"])) if x.strip()]
+        print(f"{filt}: {len(names)} Roman stacks touch the grid (from the saved list)", flush=True)
+        return [(n + "_coadd.asdf", n) for n in names]
+    from astroquery.mast import MastMissions
     m = MastMissions(mission="roman")
     h, w = shape
     keep, n, off, seen = [], 0, 0, set()

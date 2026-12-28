@@ -35,6 +35,7 @@
     "arcsec_per_pixel": 0.5,
     "roman": {
       "program": "1006",
+      "list": "lists/lmc-bar-n119-roman.txt",
       "radius": 25,
       "fill_holes": true,
       "exposures": [
@@ -56,7 +57,10 @@
         "label": "F062",
         "filter": "F062",
         "center_nm": 634.0,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "002"
+        }
       },
       {
         "mission": "Roman",
@@ -64,7 +68,10 @@
         "label": "F087",
         "filter": "F087",
         "center_nm": 871.9,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "008"
+        }
       },
       {
         "mission": "Roman",
@@ -72,7 +79,10 @@
         "label": "F106",
         "filter": "F106",
         "center_nm": 1059.5,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "003"
+        }
       },
       {
         "mission": "Roman",
@@ -80,7 +90,10 @@
         "label": "F129",
         "filter": "F129",
         "center_nm": 1293.6,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "004"
+        }
       },
       {
         "mission": "Roman",
@@ -88,7 +101,10 @@
         "label": "F146",
         "filter": "F146",
         "center_nm": 1472.4,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "007"
+        }
       },
       {
         "mission": "Roman",
@@ -96,7 +112,10 @@
         "label": "F158",
         "filter": "F158",
         "center_nm": 1579.1,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "005"
+        }
       },
       {
         "mission": "Roman",
@@ -104,7 +123,10 @@
         "label": "F184",
         "filter": "F184",
         "center_nm": 1841.8,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "006"
+        }
       },
       {
         "mission": "Roman",
@@ -112,7 +134,10 @@
         "label": "F213",
         "filter": "F213",
         "center_nm": 2125.5,
-        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "sequence": "001"
+        }
       }
     ],
     "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1006, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
