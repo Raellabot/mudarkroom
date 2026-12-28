@@ -99,6 +99,24 @@
       "middle": 0.3
     },
     "roll": 33.0,
+    "extra_preset": {
+      "id": "warm-white",
+      "name": "Warm white",
+      "first": true,
+      "colors": {
+        "F062": "#2050ff",
+        "F146": "#30ff40",
+        "F158": "#30ff40",
+        "F213": "#ff3018"
+      },
+      "weights": {
+        "F062": 0.63,
+        "F146": 0.0,
+        "F158": 0.7,
+        "F213": 1.0
+      },
+      "saturation": 1.25
+    },
     "box_aspect": [
       0.7,
       1.4

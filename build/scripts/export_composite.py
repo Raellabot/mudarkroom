@@ -174,7 +174,7 @@ def load_pieces(path):
     return [(int(z[f"o{k}"][0]), int(z[f"o{k}"][1]), z[f"p{k}"].astype(np.float32)) for k in range(n)], json.loads(str(z["ids"])), tuple(int(v) for v in z["shape"]), z
 
 
-def level_pieces(pieces, shape, edge=1, min_overlap=400):
+def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False):
     # Hubble pointings were taken at different times with different sky levels; finds one offset per pointing (least squares over every overlap) so the seams vanish, then averages.
     full = []
     for y0, x0, c in pieces:
@@ -226,13 +226,25 @@ def level_pieces(pieces, shape, edge=1, min_overlap=400):
     out = np.where(odd, rest, out).astype(np.float32)
     print(f"  left out one pointing's outliers at {odd.mean() * 100:.2f}% of the pixels", flush=True)
     lo = np.nanpercentile(out, 0.5)
-    return fill_thin_gaps(out - min(lo, 0))
+    return fill_thin_gaps(out - min(lo, 0), keep_cores=keep_cores)
 
 
-def fill_thin_gaps(a, width=21):
+def fill_thin_gaps(a, width=21, keep_cores=False):
     # The gap between the two detectors of a camera, and a few slivers between pointings, leave narrow strips where no pointing looked; those take the level from either side. Wider empty areas stay empty.
     empty = ~np.isfinite(a)
     thin = empty & ~binary_opening(empty, structure=np.ones((width, width), bool))
+    if keep_cores:
+        # small holes with bright light all around are saturated star and galaxy cores, not gaps; they stay empty here, to be filled from another filter
+        lab, n = label(thin)
+        sky = np.nanmedian(a)
+        noise = 1.4826 * np.nanmedian(np.abs(a - sky))
+        for k, sl in enumerate(find_objects(lab), 1):
+            if max(sl[0].stop - sl[0].start, sl[1].stop - sl[1].start) > width + 4:
+                continue
+            big = tuple(slice(max(q.start - 3, 0), q.stop + 3) for q in sl)
+            rim = binary_dilation(lab[big] == k, iterations=2) & ~empty[big]
+            if rim.any() and np.median(a[big][rim]) > sky + 30 * noise:
+                thin[sl][lab[sl] == k] = False
     if not thin.any():
         return a
     f = np.where(empty, 0.0, a)
@@ -693,7 +705,7 @@ def combine(src, i, partdir):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
         ids = [x for x in ids]
     elif lay["mission"] == "Roman":
-        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000)
+        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")))
         if src["roman"].get("level_sky"):
             a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
         if src["roman"].get("sky_mesh"):
@@ -859,6 +871,8 @@ def roman_fill_holes(raw, src):
                 both = ring & fin[j][ys, xs]
                 if both.sum() < 50:
                     continue
+                near = both & binary_dilation(hole, iterations=5)
+                both = near if near.sum() >= 50 else both
                 aa, bb = np.polyfit(raw[j][ys, xs][both], a[ys, xs][both], 1)
                 a[ys, xs][seen] = (raw[j][ys, xs] * aa + bb)[seen]
                 left &= ~seen
@@ -874,6 +888,10 @@ def roman_fill_holes(raw, src):
                     num, den = gaussian_filter(f, sig), gaussian_filter(w, sig)
                     todo = left & ~np.isfinite(out) & (den > 0.05)
                     out[todo] = num[todo] / den[todo]
+                # the very middle of a core is at least as bright as its rim
+                rim = binary_dilation(left, iterations=2) & now
+                if rim.any() and hole.sum() < 2000:
+                    out[left] = np.maximum(out[left], np.median(out[rim]))
                 smooth += int(left.sum())
         print(f"  {src['layers'][i]['label']}: filled {by_ratio} pixels from a neighboring filter and {smooth} saturated pixels from their edge", flush=True)
     return raw

@@ -99,6 +99,26 @@
       "ra": 52.6,
       "dec": -52.54,
       "middle": 0.35
+    },
+    "extra_preset": {
+      "id": "warm-white",
+      "name": "Warm white",
+      "first": true,
+      "colors": {
+        "F062": "#2050ff",
+        "F106": "#30ff40",
+        "F146": "#30ff40",
+        "F158": "#30ff40",
+        "F213": "#ff3018"
+      },
+      "weights": {
+        "F062": 0.63,
+        "F106": 0.0,
+        "F146": 0.0,
+        "F158": 0.7,
+        "F213": 1.0
+      },
+      "saturation": 1.25
     }
   },
   "facts": {
