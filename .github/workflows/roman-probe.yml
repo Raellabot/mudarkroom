@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -U astropy astroquery numpy asdf fsspec roman_datamodels gwcs
+      - run: pip install -U asdf astropy astroquery fsspec gwcs matplotlib numpy roman_datamodels
       - run: python -u scripts/roman/${{ inputs.script }} out 2>&1 | tee probe.log
       - name: Save to the results branch
         if: always()
