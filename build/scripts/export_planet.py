@@ -244,7 +244,7 @@ def build_frames(cfg, outdir):
             "id": lid, "mission": src["mission"], "instrument": src["instrument"], "label": fr["name"], "kind": "optical-ir", "center_nm": fr["center_nm"],
             "file": f"layers/{lid}.f16.gz", "preview_file": f"layers/{lid}.preview.f16.gz",
             "encoding": {"format": "float16-le-gzip", "scale": top, "percentiles": {str(p): round(float(np.percentile(vals, p)), 6) for p in ex.PERCENTILES}},
-            "default_color": "#ffffff", "default_weight": round(top / big, 4), "obs_ids": [fr["obs_id"]], "primary_source": fr.get("link", fr["url"]),
+            "default_color": "#ffffff", "default_weight": round(fin.get("weight", 1) * top / big, 4), "obs_ids": [fr["obs_id"]], "primary_source": fr.get("link", fr["url"]),
         }
         if fr.get("exposure_s"):
             layer["exposure_s"] = fr["exposure_s"]
@@ -252,14 +252,14 @@ def build_frames(cfg, outdir):
     ids, wts = [l["id"] for l in layers], [l["default_weight"] for l in layers]
     base = {"stretch": fin.get("stretch", 1.0), "softening": color.Q, "black_point": fin.get("black", 1), "white_point": fin.get("white", 100), "saturation": fin.get("saturation", 1.0)}
     if len(ids) == 1:   # as for the one-layer ALMA subjects: pink, then the middle hue of each palette
-        presets = [{"id": "pink", "name": "Pink", "colors": {ids[0]: PINK}, "weights": {ids[0]: 1.0}, **base}]
+        presets = [{"id": "pink", "name": "Pink", "colors": {ids[0]: PINK}, "weights": {ids[0]: wts[0]}, **base}]
         hues = lambda p: [color.RANKED[p](3)[1]]
     else:
         true = {"Red": "#ff0000", "Green": "#00ff00", "Violet": "#0000ff"}
         presets = [{"id": "approximate-color", "name": "Approximate color", "colors": {i: true[l["label"]] for i, l in zip(ids, layers)}, "weights": dict(zip(ids, wts)), **base}]
         hues = lambda p: color.RANKED[p](len(ids))
     for pname in PRESET_PALETTES:
-        presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: 1.0 for i in ids}, **base})
+        presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: fin.get("weight", 1) for i in ids}, **base})
     for l in layers:
         l["default_color"] = presets[0]["colors"][l["id"]]
     h, w = full_arrays[0].shape

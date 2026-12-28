@@ -23,7 +23,11 @@
     "margin": 0.12,
     "upscale": 2,
     "arcsec_per_pixel": 2.1,
-    "mask": 0.05,
+    "mask": 0.03,
+    "halo": 25,
+    "sky_sigma": 1,
+    "warp": true,
+    "blemishes": true,
     "frames": [
       {
         "name": "Violet",
@@ -62,9 +66,9 @@
     ]
   },
   "finish": {
-    "stretch": 1.8,
+    "stretch": 2,
     "black": 1,
-    "white": 40,
+    "white": 35,
     "saturation": 1.2
   },
   "facts": {

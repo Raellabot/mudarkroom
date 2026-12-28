@@ -133,21 +133,26 @@ def clean(x, bad, spike=None):
         ring[1, 1] = False
         med = ndimage.median_filter(x, footprint=ring)
         rough = ndimage.median_filter(np.abs(x - med), 15)
-        hot = np.abs(x - med) > spike * (1.4826 * rough + 1e-9)
+        hot = np.abs(x - med) > spike * 1.4826 * rough + 0.015 * np.percentile(x, 99.5)   # the second part keeps smooth, coarsely coded sky from counting as spikes
         x[hot] = med[hot]
         n = int(hot.sum())
     return x, n
 
 
-# The body: everything brighter than a small part of its bright level, largest piece, holes filled.
+# The body: everything brighter than a small part of its bright level, holes filled. Keeps the largest piece and any lit piece near it, because shadow can cut a lumpy body into islands.
 def body(x, frac):
-    s = ndimage.gaussian_filter(x, 1.5)
-    m = s > frac * np.percentile(s, 99.5)
-    lab, n = ndimage.label(m)
+    s = ndimage.gaussian_filter(x, 1.0)
+    lab, n = ndimage.label(s > frac * np.percentile(s, 99.5))
     if n == 0:
         raise ValueError("no body found")
-    keep = 1 + int(np.argmax(ndimage.sum(m, lab, range(1, n + 1))))
-    return ndimage.binary_fill_holes(lab == keep)
+    sizes = ndimage.sum(np.ones_like(s), lab, range(1, n + 1))
+    keep = np.array([1 + int(np.argmax(sizes))])
+    ys, xs = np.where(lab == keep[0])
+    reach = 0.35 * max(np.ptp(ys), np.ptp(xs))
+    for _ in range(4):   # small pieces count when they sit close to what is already kept; lone specks farther out are cosmic rays
+        near = ndimage.minimum(ndimage.distance_transform_edt(~np.isin(lab, keep)), lab, range(1, n + 1))
+        keep = 1 + np.where(((sizes >= 12) & (near <= reach / 6)) | ((sizes >= 200) & (near <= reach)))[0]
+    return ndimage.binary_fill_holes(np.isin(lab, keep))
 
 
 # Shift (with a sub-pixel part) that lines mov up with ref: phase correlation of the edge maps, then a search around it.
@@ -165,6 +170,60 @@ def shift_to(ref, mov, limit=80):
     if 0 < y < 2 * limit and 0 < x < 2 * limit:
         return y - limit + part(sub[y - 1, x], sub[y, x], sub[y + 1, x]), x - limit + part(sub[y, x - 1], sub[y, x], sub[y, x + 1])
     raise ValueError("the frames are too far apart to line up")
+
+
+# Small local shifts that are left after the whole-frame one, because the body turns between exposures: matched tile by tile, smoothed, and taken out with a gentle warp.
+def warp_to(ref, mov, mask, tile=48, step=24, reach=4):
+    def flat(x):
+        s = ndimage.gaussian_filter(x, 0.8)
+        d = s - ndimage.gaussian_filter(x, 8)
+        return d / (np.sqrt(ndimage.gaussian_filter(d * d, 12)) + 1e-9) * mask
+    a, b = flat(ref), flat(mov)
+    ys, xs = range(tile // 2, ref.shape[0] - tile // 2, step), range(tile // 2, ref.shape[1] - tile // 2, step)
+    dy, dx, wt = (np.zeros((len(ys), len(xs))) for _ in range(3))
+    win = np.outer(np.hanning(tile), np.hanning(tile))
+    h = tile // 2
+    for i, y in enumerate(ys):
+        for j, x in enumerate(xs):
+            if mask[y - h:y + h, x - h:x + h].mean() < 0.3:
+                continue
+            p, q = a[y - h:y + h, x - h:x + h] * win, b[y - h:y + h, x - h:x + h] * win
+            c = np.fft.fftshift(np.real(np.fft.ifft2(np.fft.fft2(p) * np.conj(np.fft.fft2(q)))))
+            sub = c[h - reach - 1:h + reach + 2, h - reach - 1:h + reach + 2] / (np.sqrt((p * p).sum() * (q * q).sum()) + 1e-9)
+            v, u = np.unravel_index(np.argmax(sub[1:-1, 1:-1]), (2 * reach + 1, 2 * reach + 1))
+            v, u = v + 1, u + 1
+            part = lambda m, k, n: float(np.clip(0.5 * (m - n) / (m - 2 * k + n - 1e-12), -0.5, 0.5))
+            if sub[v, u] > 0.35:
+                dy[i, j] = v - reach - 1 + part(sub[v - 1, u], sub[v, u], sub[v + 1, u])
+                dx[i, j] = u - reach - 1 + part(sub[v, u - 1], sub[v, u], sub[v, u + 1])
+                wt[i, j] = sub[v, u] ** 2
+    good = wt > 0
+    for d in (dy, dx):   # tiles that disagree with their neighborhood are dropped
+        med = ndimage.generic_filter(np.where(good, d, np.nan), lambda v: np.nanmedian(v) if np.isfinite(v).any() else np.nan, 5, mode="nearest")
+        good &= np.abs(d - np.nan_to_num(med)) < 1.2
+    wt = wt * good
+    field = []
+    for d in (dy, dx):
+        f = ndimage.gaussian_filter(d * wt, 1.2, mode="nearest") / (ndimage.gaussian_filter(wt, 1.2, mode="nearest") + 1e-4)
+        yy, xx = np.mgrid[:ref.shape[0], :ref.shape[1]].astype(np.float32)
+        field.append(ndimage.map_coordinates(f, [(yy - tile // 2) / step, (xx - tile // 2) / step], order=3, mode="nearest"))
+    out = ndimage.map_coordinates(mov, [yy - field[0], xx - field[1]], order=3, mode="constant", cval=0)
+    return out, [round(float(np.abs(f[mask]).mean()), 2) for f in field]
+
+
+# Blemishes in one layer only: a spot that stands out from its surroundings in one filter and in none of the others takes the others' local contrast instead.
+def blemishes(chans, mask, limit=0.12):
+    tops = [np.percentile(x[mask], 99) for x in chans]
+    meds = [ndimage.median_filter(x, 7) for x in chans]
+    rel = [ndimage.gaussian_filter(x - m, 0.5) / (m + 0.08 * t) for x, m, t in zip(chans, meds, tops)]
+    out, n = [], []
+    for i, x in enumerate(chans):
+        others = [r for j, r in enumerate(rel) if j != i]
+        lone = np.logical_and.reduce([np.abs(rel[i] - r) > limit for r in others]) & (np.abs(rel[i]) > 1.5 * np.maximum.reduce([np.abs(r) for r in others])) & (np.abs(others[0] - others[1]) < limit)
+        spot = ndimage.binary_dilation(lone, iterations=1) & mask
+        out.append(np.where(spot, meds[i] + np.mean(others, axis=0) * (meds[i] + 0.08 * tops[i]), x))
+        n.append(int(lone.sum()))
+    return out, n
 
 
 # Returns the layers' arrays, the body mask (None for a whole-frame view) and notes. src["view"] is "body" (crop around it with src["margin"]) or "frame" (keep the whole picture).
@@ -200,6 +259,15 @@ def develop(chans, src, notes):
                     notes["shifts"].append([round(float(v), 2) for v in d])
                     chans[i] = ndimage.shift(x, d, order=3, mode="constant", cval=0)
         mask = body(np.maximum.reduce(chans), frac)
+        if len(chans) > 1 and src.get("warp"):
+            notes["warp"] = []
+            for i in range(len(chans)):
+                if i != ref:
+                    for _ in range(2):
+                        chans[i], left = warp_to(chans[ref], chans[i], mask)
+                        notes["warp"].append(left)
+        if len(chans) == 3 and src.get("blemishes"):
+            chans, notes["blemishes"] = blemishes(chans, mask)
         ys, xs = np.where(mask)
         side = max(np.ptp(ys), np.ptp(xs)) * (1 + 2 * src.get("margin", 0.12))
         cy, cx = (ys.min() + ys.max()) / 2, (xs.min() + xs.max()) / 2
@@ -208,8 +276,8 @@ def develop(chans, src, notes):
         y0, x0 = int(round(cy)) - half_h, int(round(cx)) - half_w
         notes["body_px"] = [int(np.ptp(ys)) + 1, int(np.ptp(xs)) + 1]
         take = lambda a: np.pad(a, max(half_h, half_w))[y0 + max(half_h, half_w):y0 + 2 * half_h + max(half_h, half_w), x0 + max(half_h, half_w):x0 + 2 * half_w + max(half_h, half_w)]
-        near = ndimage.binary_dilation(mask, iterations=src.get("halo", 12))
-        chans = [take(np.where(near, x, 0)) for x in chans]
+        fade = np.clip(1 - ndimage.distance_transform_edt(~mask) / src.get("halo", 12), 0, 1)   # the sky just outside the body fades to black, so no cut edge shows
+        chans = [take(x * fade) for x in chans]
         mask = take(mask)
     k = int(src.get("upscale", 1))
     if k > 1:
