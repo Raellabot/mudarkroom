@@ -432,10 +432,16 @@ def roman_files(src, filt, g, shape):
 def roman_get(fs, path):
     url = ROMAN_DL + urllib.parse.quote(f"{fs}/{fs}_coadd.asdf", safe="")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(4):
+    for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=600) as r, open(path + ".part", "wb") as f:
-                shutil.copyfileobj(r, f, 1 << 22)
+            with urllib.request.urlopen(req, timeout=90) as r, open(path + ".part", "wb") as f:
+                # a download that crawls (under a quarter megabyte a second after two minutes) is dropped and asked for again
+                t0, got = time.time(), 0
+                while chunk := r.read(1 << 20):
+                    f.write(chunk)
+                    got += len(chunk)
+                    if time.time() - t0 > 120 and got / (time.time() - t0) < 250000:
+                        raise RuntimeError("download too slow")
             with open(path + ".part", "rb") as f:
                 head = f.read(20)
             if not head.startswith(b"#ASDF"):
