@@ -36,7 +36,7 @@
       "level_sky": {
         "order": 4
       },
-      "sky_mesh": 300
+      "sky_mesh": 200
     },
     "layers": [
       {
@@ -105,8 +105,8 @@
     ],
     "focus": {
       "name": "the field",
-      "ra": 58.9932,
-      "dec": -49.009,
+      "ra": 58.9757,
+      "dec": -49.0113,
       "middle": 0.3
     },
     "extra_preset": {
@@ -131,8 +131,12 @@
       },
       "saturation": 1.25,
       "stretch": 0.15,
-      "black_point": 25
-    }
+      "black_point": 30
+    },
+    "box_arcsec": [
+      924,
+      880
+    ]
   },
   "facts": {
     "checked": "2026-12-28",
