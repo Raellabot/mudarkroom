@@ -1,5 +1,5 @@
 # Downloads the exact spacecraft frames behind the six Cosmicomicosmos story photos and keeps them as small float arrays plus their labels, to look at before building.
-# usage: probe.py OUTDIR
+# usage: probe.py OUTDIR [quick]  (quick leaves out the search through the Ryugu day bundles)
 import gzip, json, os, re, sys, tarfile, urllib.request, zipfile
 from datetime import datetime, timedelta
 import io
@@ -81,6 +81,8 @@ def main(out):
             keep(out, "earth-" + c, movie.vicar(b), b[:20000].decode("latin1"))
         except Exception as e:
             print("FAILED", c, repr(e)[:300], flush=True)
+    if "quick" in sys.argv[2:]:
+        return
     try:
         ryugu(out)
     except Exception as e:

@@ -3,6 +3,10 @@ name: Story photo frames
 # Run by hand: downloads the exact frames behind the story photos (scripts/story/probe.py); results go to a branch of their own (story-probe-<run id>).
 on:
   workflow_dispatch:
+    inputs:
+      quick:
+        description: "quick leaves out the search through the Ryugu day bundles; empty runs everything"
+        default: ""
 
 permissions:
   contents: write
@@ -18,10 +22,12 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy pillow scipy
       - name: Fetch
+        env:
+          QUICK: ${{ inputs.quick }}
         run: |
           set -o pipefail
           mkdir -p out
-          python -u scripts/story/probe.py out 2>&1 | tee out/run.log
+          python -u scripts/story/probe.py out ${QUICK:+quick} 2>&1 | tee out/run.log
       - name: Push to a branch of its own
         if: always()
         env:
