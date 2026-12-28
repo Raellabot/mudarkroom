@@ -175,7 +175,7 @@ def load_pieces(path):
     return [(int(z[f"o{k}"][0]), int(z[f"o{k}"][1]), z[f"p{k}"].astype(np.float32)) for k in range(n)], json.loads(str(z["ids"])), tuple(int(v) for v in z["shape"]), z
 
 
-def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False):
+def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_rim=30):
     # Hubble pointings were taken at different times with different sky levels; finds one offset per pointing (least squares over every overlap) so the seams vanish, then averages.
     full = []
     for y0, x0, c in pieces:
@@ -227,10 +227,10 @@ def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False):
     out = np.where(odd, rest, out).astype(np.float32)
     print(f"  left out one pointing's outliers at {odd.mean() * 100:.2f}% of the pixels", flush=True)
     lo = np.nanpercentile(out, 0.5)
-    return fill_thin_gaps(out - min(lo, 0), keep_cores=keep_cores)
+    return fill_thin_gaps(out - min(lo, 0), keep_cores=keep_cores, core_rim=core_rim)
 
 
-def fill_thin_gaps(a, width=21, keep_cores=False):
+def fill_thin_gaps(a, width=21, keep_cores=False, core_rim=30):
     # The gap between the two detectors of a camera, and a few slivers between pointings, leave narrow strips where no pointing looked; those take the level from either side. Wider empty areas stay empty.
     empty = ~np.isfinite(a)
     thin = empty & ~binary_opening(empty, structure=np.ones((width, width), bool))
@@ -244,7 +244,7 @@ def fill_thin_gaps(a, width=21, keep_cores=False):
                 continue
             big = tuple(slice(max(q.start - 3, 0), q.stop + 3) for q in sl)
             rim = binary_dilation(lab[big] == k, iterations=2) & ~empty[big]
-            if rim.any() and np.median(a[big][rim]) > sky + 30 * noise:
+            if rim.any() and np.median(a[big][rim]) > sky + core_rim * noise:
                 thin[sl][lab[sl] == k] = False
     if not thin.any():
         return a
@@ -756,7 +756,7 @@ def combine(src, i, partdir):
             a = destreak(a, t["angle"], length=t.get("length", 15), k=t.get("k", 6.0), width=t.get("width", 9), grow=t.get("grow", 1))
         ids = [x for x in ids]
     elif lay["mission"] == "Roman":
-        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")))
+        a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000, keep_cores=bool(src["roman"].get("fill_holes")), core_rim=src["roman"].get("core_rim", 30))
         for ra, dec, r in src["roman"].get("star_arcs", []):
             sx, sy = grid_wcs(src)[0].all_world2pix([[ra, dec]], 0)[0]
             a = roman_star_arc(a, float(sx), float(sy), int(r))
