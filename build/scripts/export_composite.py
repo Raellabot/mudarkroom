@@ -698,7 +698,7 @@ def combine(src, i, partdir):
             a = roman_level_sky(a, grid_wcs(src)[0], **src["roman"]["level_sky"])
         if src["roman"].get("sky_mesh"):
             a = roman_sky_mesh(a, src["roman"]["sky_mesh"])
-        if src["roman"].get("seams"):
+        if src["roman"].get("seams") not in (None, False):
             a = roman_seams(a, None if src["roman"]["seams"] is True else float(src["roman"]["seams"]))
     else:
         a = spitzer_join(pieces, ids, shape, src["spitzer"].get("join", "short"))
@@ -821,8 +821,9 @@ def finish_manifest(cfg, outdir):
         p["id"], p["name"] = ep["id"], ep["name"]
         p["colors"] = {by_label[k]: v for k, v in ep["colors"].items()}
         p["weights"] = {lid: ep.get("weights", {}).get(lab, m["presets"][0]["weights"][lid]) for lab, lid in by_label.items()}
-        if "black_point" in ep:
-            p["black_point"] = ep["black_point"]
+        for k in ("black_point", "saturation", "stretch", "white_point"):
+            if k in ep:
+                p[k] = ep[k]
         m["presets"].insert(0, p) if ep.get("first") else m["presets"].append(p)
     with open(mpath, "w") as f:
         json.dump(m, f, indent=1)
