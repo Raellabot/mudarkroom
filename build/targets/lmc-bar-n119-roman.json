@@ -1,0 +1,145 @@
+{
+  "id": "lmc-bar-n119-roman",
+  "name": "Large Magellanic Cloud bar with N119 (Roman)",
+  "blurb": "Part of the crowded bar of the Large Magellanic Cloud, a small neighbor galaxy about 163,000 light-years away, with the S-shaped nebula N119, in eight filters from the Roman Space Telescope's commissioning.",
+  "type": "Star field",
+  "aliases": [
+    "Large Magellanic Cloud",
+    "LMC",
+    "LMC bar",
+    "N119",
+    "LHA 120-N 119",
+    "NGC 1916",
+    "Dorado",
+    "nebula",
+    "star cluster",
+    "satellite galaxy",
+    "first images",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Nearly every point here is a star in another galaxy. The S-shaped cloud is N119, where new stars are forming, and the tight knot of stars south of it is the cluster NGC 1916. Roman came here on November 9 and 10, 2026, to check its camera, and the same pictures went into one of NASA's first Roman images.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      79.85,
+      -69.3
+    ],
+    "size_px": [
+      3360,
+      3120
+    ],
+    "arcsec_per_pixel": 0.5,
+    "roman": {
+      "program": "1006",
+      "radius": 25,
+      "fill_holes": true,
+      "exposures": [
+        "01002001-010",
+        "01002001-001",
+        "01002001-012",
+        "01002001-020",
+        "01002001-021",
+        "01001001-013",
+        "01002001-011",
+        "01002001-029",
+        "01001001-001"
+      ]
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F087",
+        "filter": "F087",
+        "center_nm": 871.9,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F129",
+        "filter": "F129",
+        "center_nm": 1293.6,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F146",
+        "filter": "F146",
+        "center_nm": 1472.4,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F184",
+        "filter": "F184",
+        "center_nm": 1841.8,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F213",
+        "filter": "F213",
+        "center_nm": 2125.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning program 1006, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "name": "NASA: Large Magellanic Cloud (Roman)",
+        "url": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/"
+      }
+    ],
+    "focus": {
+      "name": "LMC bar",
+      "ra": 79.85,
+      "dec": -69.3,
+      "middle": 0.3
+    }
+  },
+  "facts": {
+    "checked": "2026-12-28",
+    "claims": [
+      {
+        "text": "163,000 light-years; dwarf satellite galaxy of the Milky Way; dense bar of stars; program 1006, November 9-10 2026, taken for calibration; N119 is an S-shaped star-forming emission nebula with the star cluster NGC 1916 near it; Dorado",
+        "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/"
+      }
+    ]
+  }
+}

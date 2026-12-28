@@ -375,8 +375,10 @@ def roman_files(src, filt, g, shape):
     m = MastMissions(mission="roman")
     h, w = shape
     keep, n, off, seen = [], 0, 0, set()
+    # a program with very many stacks is searched only around the subject (radius in arcminutes), since MAST refuses to page far into a long list
+    near = {"coordinates": f"{src['center'][0]} {src['center'][1]}", "radius": r["radius"]} if r.get("radius") else {}
     while True:
-        t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["dataset_category", "fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off)
+        t = m.query_criteria(program=r["program"], optical_element=filt, productLevel="3, 4", select_cols=["dataset_category", "fileSetName", "ra", "dec", "exposure_start_time", "program_title", "s_region"], limit=5000, offset=off, **near)
         for row in t:
             if str(row["dataset_category"]) != "skycell":
                 continue
@@ -385,6 +387,11 @@ def roman_files(src, filt, g, shape):
                 continue
             if r.get("dates") and str(row["exposure_start_time"])[:10] not in r["dates"]:
                 continue
+            if r.get("exposures"):
+                # chosen dither positions, as visit-exposure ("01002001-010"); the digits between them number the filter
+                e = re.search(r"_v(\d{8})\d{3}(\d{3})_", str(row["fileSetName"]))
+                if not e or f"{e.group(1)}-{e.group(2)}" not in r["exposures"]:
+                    continue
             v = [float(x) for x in re.findall(r"-?\d+\.\d+", str(row["s_region"]))]
             ras, decs = np.array(v[0::2]), np.array(v[1::2])
             if not ras.size:
