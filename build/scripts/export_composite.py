@@ -558,6 +558,74 @@ def part(cfg_path, partdir, i):
     save_pieces(os.path.join(partdir, f"{i}.npz"), pieces, ids, shape)
 
 
+def block_median(a, k):
+    h, w = a.shape[0] // k, a.shape[1] // k
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        return np.nanmedian(a[:h * k, :w * k].reshape(h, k, w, k).transpose(0, 2, 1, 3).reshape(h, w, -1), axis=2)
+
+
+def grow_blocks(c, k, shape):
+    # A block grid back to full size, smoothly, with the last rows and columns repeated where the blocks don't reach.
+    yy, xx = (np.arange(shape[0]) - (k - 1) / 2) / k, (np.arange(shape[1]) - (k - 1) / 2) / k
+    return map_coordinates(c, np.meshgrid(yy, xx, indexing="ij"), order=1, mode="nearest").astype(np.float32)
+
+
+def roman_seams(a, k=4, wide=25, reach=70, step=10):
+    # The dithered exposures inside a Roman stack sit at slightly different sky levels, which leaves long faint straight seams along the detector edges; finds their angle, then takes out the part of the sky's small-scale unevenness that stays the same along it (and across it).
+    b = block_median(a, k)
+    fin = np.isfinite(b)
+    f = np.where(fin, b, np.nanmedian(b))
+    r = f - median_filter(f, size=wide)
+    s = 1.4826 * np.median(np.abs(r[fin]))
+    r = np.where(fin & (np.abs(r) < 4 * s), r, np.nan)
+    turn = lambda q, t, order: rotate(q, t, order=order, reshape=True, cval=0)
+
+    def strength(t):
+        q, n = turn(np.nan_to_num(r), t, 1).sum(0), turn(np.isfinite(r).astype(np.float32), t, 1).sum(0)
+        return float((np.where(n > 60, q / np.maximum(n, 1), 0) ** 2).sum())
+    best = max(np.arange(-45, 45, 1.0), key=strength)
+    best = max(np.arange(best - 1, best + 1.01, 0.1), key=strength)
+    fix = np.zeros(b.shape, np.float32)
+    for t in (best, best - 90, best):
+        w = turn(np.isfinite(r).astype(np.float32), t, 1)
+        q = np.where(w > 0.9, turn(np.nan_to_num(r - fix), t, 1), np.nan)
+        rows = np.arange(0, q.shape[0], step)
+        c = np.zeros((rows.size, q.shape[1]), np.float32)
+        for j, y in enumerate(rows):
+            v = q[max(0, y - reach):y + reach + 1]
+            n = np.isfinite(v).sum(0)
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                c[j] = np.where(n >= 25, np.nan_to_num(np.nanmedian(v, axis=0)), 0)
+        full = map_coordinates(c, np.meshgrid(np.arange(q.shape[0]) / step, np.arange(q.shape[1]), indexing="ij"), order=1, mode="nearest")
+        back = turn(full, -t, 1)
+        dy, dx = (back.shape[0] - b.shape[0]) // 2, (back.shape[1] - b.shape[1]) // 2
+        fix += back[dy:dy + b.shape[0], dx:dx + b.shape[1]]
+    print(f"  seams at {best:.1f} degrees: took out up to {np.percentile(np.abs(fix[fin]), 99.5) / s:.1f} times the sky's own unevenness", flush=True)
+    return a - grow_blocks(fix, k, a.shape)
+
+
+def roman_level_sky(a, g, away, k=16):
+    # Takes out a straight tilt in the sky level, fitted to the quieter sky farther than away[2] arcseconds from the place away[0], away[1] (or everywhere, without one).
+    b = block_median(a, k)
+    yy, xx = np.mgrid[0:b.shape[0], 0:b.shape[1]]
+    use = np.isfinite(b)
+    if away:
+        x0, y0 = g.all_world2pix([[away[0], away[1]]], 0)[0]
+        use &= np.hypot(yy * k - y0, xx * k - x0) * abs(g.wcs.cdelt[0]) * 3600 > away[2]
+    A = np.column_stack([np.ones(use.sum()), yy[use], xx[use]])
+    v, keep = b[use], np.ones(use.sum(), bool)
+    for _ in range(12):
+        p = np.linalg.lstsq(A[keep], v[keep], rcond=None)[0]
+        d = v - A @ p
+        s = 1.4826 * np.median(np.abs(d[keep] - np.median(d[keep])))
+        keep = (d < np.median(d[keep]) + 1.5 * s) & (d > np.median(d[keep]) - 3 * s)
+    print(f"  leveled a sky tilt of {abs(p[1]) * b.shape[0] + abs(p[2]) * b.shape[1]:.4g} across the grid ({s:.2g} scatter)", flush=True)
+    Y, X = np.mgrid[0:a.shape[0], 0:a.shape[1]].astype(np.float32)
+    return (a - (p[1] * Y / k + p[2] * X / k)).astype(np.float32)
+
+
 def combine(src, i, partdir):
     lay = src["layers"][i]
     pieces, ids, shape, _ = load_pieces(os.path.join(partdir, f"{i}.npz"))
@@ -578,6 +646,10 @@ def combine(src, i, partdir):
         ids = [x for x in ids]
     elif lay["mission"] == "Roman":
         a = level_pieces(pieces, shape, edge=src["roman"].get("edge", 2), min_overlap=2000)
+        if src["roman"].get("level_sky"):
+            a = roman_level_sky(a, grid_wcs(src)[0], src["roman"]["level_sky"] if isinstance(src["roman"]["level_sky"], list) else None)
+        if src["roman"].get("seams"):
+            a = roman_seams(a)
     else:
         a = spitzer_join(pieces, ids, shape, src["spitzer"].get("join", "short"))
         ids = [x for x in ids if ("-short" in x) == (src["spitzer"].get("join", "short") == "short")]

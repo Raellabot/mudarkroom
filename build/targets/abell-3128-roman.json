@@ -30,7 +30,9 @@
     "arcsec_per_pixel": 0.6,
     "roman": {
       "program": "1061",
-      "fill_holes": true
+      "fill_holes": true,
+      "level_sky": true,
+      "seams": true
     },
     "layers": [
       {
