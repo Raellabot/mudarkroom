@@ -1,0 +1,111 @@
+{
+  "id": "cosmos-field-roman",
+  "name": "COSMOS field (Roman)",
+  "blurb": "Part of the COSMOS field in Sextans, a patch of sky that many telescopes have studied to learn how galaxies grow, in three filters from the Roman Space Telescope's commissioning.",
+  "type": "Deep field",
+  "aliases": [
+    "COSMOS",
+    "Cosmic Evolution Survey",
+    "Sextans",
+    "galaxies",
+    "deep field",
+    "survey field",
+    "Roman",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "missions": [
+    "Roman"
+  ],
+  "story": "Hubble, Spitzer, Chandra and many telescopes on the ground have all looked at this field. Roman's pictures come from two test programs run between October and December 2026. The points with spikes are stars in our own galaxy, and nearly everything else is a galaxy.",
+  "source": {
+    "kind": "composite",
+    "center": [
+      150.21,
+      2.25
+    ],
+    "size_px": [
+      4000,
+      3500
+    ],
+    "arcsec_per_pixel": 0.55,
+    "roman": {
+      "program": "1049",
+      "fill_holes": true
+    },
+    "layers": [
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F062",
+        "filter": "F062",
+        "center_nm": 634.0,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F106",
+        "filter": "F106",
+        "center_nm": 1059.5,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman",
+        "roman": {
+          "program": "1095"
+        }
+      },
+      {
+        "mission": "Roman",
+        "instrument": "WFI",
+        "label": "F158",
+        "filter": "F158",
+        "center_nm": 1579.1,
+        "primary_source": "https://mast.stsci.edu/search/ui/#/roman"
+      }
+    ],
+    "credit": "Data: NASA, STScI (Nancy Grace Roman Space Telescope, commissioning programs 1049 and 1095, from MAST). Developed by RRR + Claude. Not made or endorsed by NASA or STScI.",
+    "sources": [
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Roman)",
+        "url": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "name": "STScI Roman News Hub: Image Mosaics Datasets",
+        "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      },
+      {
+        "name": "COSMOS: Cosmic Evolution Survey",
+        "url": "https://cosmos.astro.caltech.edu/page/astronomers"
+      }
+    ],
+    "focus": {
+      "name": "COSMOS",
+      "ra": 150.21,
+      "dec": 2.25,
+      "middle": 0.4
+    }
+  },
+  "facts": {
+    "checked": "2026-12-28",
+    "claims": [
+      {
+        "text": "COSMOS field, program 1049, F062 and F158, October 24 and November 12 2026",
+        "source": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/image-mosaics-datasets"
+      },
+      {
+        "text": "program 1049 also has F062 and F158 stacks from December 8 2026",
+        "source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "text": "program 1095, F106 and F158, December 7 2026",
+        "source": "https://mast.stsci.edu/search/ui/#/roman"
+      },
+      {
+        "text": "COSMOS studies how galaxies form and evolve; Hubble, Spitzer, Chandra and ground telescopes; 2 square degree field centered RA 150.119 Dec +2.206",
+        "source": "https://cosmos.astro.caltech.edu/page/astronomers"
+      },
+      {
+        "text": "RA 150.2 Dec +2.25 lies in Sextans (astropy get_constellation)",
+        "source": "https://en.wikipedia.org/wiki/COSMOS_field"
+      }
+    ]
+  }
+}
