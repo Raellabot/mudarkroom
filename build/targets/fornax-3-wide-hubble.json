@@ -23,15 +23,15 @@
       -34.2572
     ],
     "size_px": [
-      3000,
-      3000
+      4200,
+      4200
     ],
     "arcsec_per_pixel": 0.04,
     "focus": {
       "name": "Fornax 3",
       "ra": 39.9508,
       "dec": -34.2572,
-      "middle": 0.1
+      "middle": 0.5
     },
     "hubble": {
       "program": "13295",
@@ -57,9 +57,17 @@
             "hst_13295_03": [
               18.8,
               2.47
+            ],
+            "hst_18123_15": [
+              -4.3,
+              -3.95
             ]
-          }
-        }
+          },
+          "backup": [
+            "hst_18123_15"
+          ]
+        },
+        "blur": 1.2
       },
       {
         "mission": "HST",
@@ -72,14 +80,10 @@
           "program": [
             "5917",
             "8095",
-            "11218",
-            "11714"
+            "11218"
           ],
-          "instrument": [
-            "WFPC2/PC",
-            "WFC3/UVIS"
-          ],
-          "product_match": "^hst_(5917|8095|11218|11714)_.*_(wfpc2_pc|wfc3_uvis)_f555w_.*_dr[zc]\\.fits$",
+          "instrument": "WFPC2/PC",
+          "product_match": "^hst_(5917|8095|11218)_.*_wfpc2_pc_f555w_.*_drz\\.fits$",
           "nudge": {
             "hst_5917": [
               -0.44,
@@ -88,6 +92,99 @@
             "hst_8095": [
               -0.44,
               -0.32
+            ]
+          },
+          "backup": [
+            "hst_11218"
+          ],
+          "level_box": {
+            "hst_8095": [
+              1670,
+              4200,
+              -100,
+              2422,
+              5.4e-05
+            ],
+            "hst_5917": [
+              1681,
+              4200,
+              -100,
+              2420,
+              0.000182
+            ]
+          },
+          "drop_box": {
+            "hst_8095": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
+            ],
+            "hst_5917": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFPC2",
+        "label": "F814W",
+        "filter": "F814W",
+        "center_nm": 801.2,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "5917",
+          "instrument": "WFPC2/PC",
+          "product_match": "^hst_.*_wfpc2_pc_f814w_.*_drz\\.fits$",
+          "nudge": {
+            "hst_": [
+              -0.66,
+              -0.12
+            ]
+          },
+          "level_box": {
+            "hst_5917": [
+              1681,
+              4200,
+              -100,
+              2421,
+              0.00013
+            ]
+          },
+          "drop_box": {
+            "hst_5917": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
             ]
           }
         }
@@ -103,7 +200,8 @@
           "program": "13691",
           "instrument": "WFC3/IR",
           "product_match": "^hst_13691_.*_wfc3_ir_f160w_.*_drz\\.fits$"
-        }
+        },
+        "helper": true
       }
     ],
     "credit": "Data: NASA, ESA, STScI (Hubble, programs 13295, S. Larsen et al., 18123, A. Milone et al., 5917, R. Zinn et al., and 8095, R. Ibata et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
@@ -121,7 +219,28 @@
         "url": "https://esahubble.org/news/heic1425/"
       }
     ],
-    "edge_trim": 24
+    "edge_trim": 16,
+    "roll": -11.3,
+    "pan_fill": [
+      {
+        "layer": "F814W",
+        "from": "F160W",
+        "sharp": [
+          "F555W",
+          "F343N"
+        ],
+        "sigma": 2.2
+      }
+    ],
+    "mix_fill": [
+      {
+        "layer": "F555W",
+        "from": [
+          "F343N",
+          "F814W"
+        ]
+      }
+    ]
   },
   "facts": {
     "checked": "2026-12-31",

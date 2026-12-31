@@ -7,7 +7,7 @@ import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 from astropy.io import fits
 from astropy.wcs import WCS, FITSFixedWarning
-from scipy.ndimage import binary_closing, binary_dilation, binary_erosion, binary_opening, binary_propagation, find_objects, gaussian_filter, label, map_coordinates, maximum_filter, median_filter, minimum_filter, percentile_filter, rotate, uniform_filter
+from scipy.ndimage import binary_closing, binary_dilation, binary_erosion, binary_opening, binary_propagation, distance_transform_edt, find_objects, gaussian_filter, label, map_coordinates, maximum_filter, median_filter, minimum_filter, percentile_filter, rotate, uniform_filter
 from scipy.sparse import lil_matrix
 from scipy.sparse.linalg import lsqr
 
@@ -766,6 +766,93 @@ def chip_level(piece, box, soft=3):
     return y0, x0, (c - box[4] * gaussian_filter(inside.astype(np.float32), soft)).astype(np.float32)
 
 
+def drop_boxes(piece, boxes):
+    # leaves out grid boxes (x0, x1, y0, y1) of one picture, like strips that only a single short exposure reached
+    y0, x0, c = piece
+    for b in boxes or []:
+        c = c.copy()
+        c[max(b[2] - y0, 0):max(b[3] - y0, 0), max(b[0] - x0, 0):max(b[1] - x0, 0)] = np.nan
+    return y0, x0, c
+
+
+def blur_known(a, sigma):
+    # a gentle blur that ignores empty pixels, to give a sharper filter's stars the same width as the others' (unequal widths leave rings of color around bright stars)
+    fin = np.isfinite(a)
+    v = gaussian_filter(np.where(fin, a, 0), sigma) / np.maximum(gaussian_filter(fin.astype(np.float32), sigma), 1e-3)
+    return np.where(fin, v, np.nan).astype(np.float32)
+
+
+def match_light(b, a, ref=None, wide=6):
+    # Scale and level that turn picture b into picture a's units, from smoothed starlight where both have data.
+    both = np.isfinite(a) & np.isfinite(b)
+    sa, sb = blur_known(np.where(both, a, np.nan), wide)[both][::7], blur_known(np.where(both, b, np.nan), wide)[both][::7]
+    lo, hi = np.percentile(sa, [60, 99.8])
+    use = (sa > lo) & (sa < hi)
+    gain = float(np.median((sa[use] - np.percentile(sa, 30)) / np.maximum(sb[use] - np.percentile(sb, 30), 1e-9)))
+    for _ in range(6):
+        off = float(np.median(sa - gain * sb))
+        r = sa - gain * sb - off
+        keep = use & (np.abs(r) < 3 * 1.4826 * np.median(np.abs(r[use])))
+        gain = float(np.sum((sa[keep] - off) * sb[keep]) / np.sum(sb[keep] ** 2)) if keep.sum() > 100 else gain
+    return gain, float(np.median(sa - gain * sb))
+
+
+def feather(a, b, soft=8):
+    # a where it has data, b elsewhere, eased over a few pixels at the seam
+    w = np.clip(distance_transform_edt(np.isfinite(a)) / soft, 0, 1)
+    w = np.where(np.isfinite(b), w, np.isfinite(a).astype(float))
+    out = w * np.nan_to_num(a) + (1 - w) * np.nan_to_num(b)
+    return np.where(np.isfinite(a) | np.isfinite(b), out, np.nan).astype(np.float32)
+
+
+def join_backup(a, piece, shape):
+    # A shallower picture in the same filter, used only where the deeper ones have no data.
+    y0, x0, c = piece
+    b = np.full(shape, np.nan, np.float32)
+    b[y0:y0 + c.shape[0], x0:x0 + c.shape[1]] = c
+    b = np.where(binary_erosion(np.isfinite(b), iterations=3), b, np.nan)
+    gain, off = match_light(b, a)
+    print(f"  backup picture scaled by {gain:.3g} fills {(np.isfinite(b) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid", flush=True)
+    return feather(a, gain * b + off)
+
+
+def pan_fill(raw, src):
+    # Fills one filter's missing corner from a helper filter that saw it: the helper gives each star's light, and a sharper filter there gives the fine detail (its own picture divided by itself blurred to the helper's sharpness).
+    lab = [l["label"] for l in src["layers"]]
+    for f in src.get("pan_fill", []):
+        i, h = lab.index(f["layer"]), lab.index(f["from"])
+        a, b = raw[i], raw[h]
+        gain, off = match_light(b, a)
+        b = gain * b + off
+        det = np.ones_like(b)
+        for s in f["sharp"]:
+            c = raw[lab.index(s)]
+            low = blur_known(c, f["sigma"])
+            sky = np.nanpercentile(low, 30)
+            noise = 1.4826 * np.nanmedian(np.abs(c - low))
+            q = (np.clip(c - sky, 0, None) + f.get("floor", 4) * noise) / (np.clip(low - sky, 0, None) + f.get("floor", 4) * noise)
+            det = np.where(np.isfinite(det) & (det != 1), det, q)
+        sb = np.nanpercentile(b, 30)
+        est = np.where(np.isfinite(det), sb + (b - sb) * det, np.nan)
+        print(f"{f['layer']}: {(np.isfinite(est) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid filled from {f['from']} (scale {gain:.3g})", flush=True)
+        raw[i] = feather(a, est)
+    for f in src.get("mix_fill", []):
+        # a patch that no picture in this filter reached is estimated from the two filters on either side of it, fitted where all three have data
+        i, j, k = lab.index(f["layer"]), *[lab.index(x) for x in f["from"]]
+        a, b, c = raw[i], raw[j], raw[k]
+        m = np.isfinite(a) & np.isfinite(b) & np.isfinite(c)
+        A = np.stack([b[m][::5], c[m][::5], np.ones(m.sum())[::5]], axis=1)
+        v, keep = a[m][::5], np.ones(A.shape[0], bool)
+        for _ in range(8):
+            p = np.linalg.lstsq(A[keep], v[keep], rcond=None)[0]
+            r = np.abs(v - A @ p)
+            keep = r < np.percentile(r, 99)
+        est = p[0] * b + p[1] * c + p[2]
+        print(f"{f['layer']}: {(np.isfinite(est) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid estimated from {f['from'][0]} and {f['from'][1]}", flush=True)
+        raw[i] = feather(a, est)
+    return raw
+
+
 def combine(src, i, partdir):
     lay = src["layers"][i]
     # "part" names the saved piece file when the layer list has changed since the download
@@ -774,9 +861,18 @@ def combine(src, i, partdir):
     if lay["mission"] == "HST":
         lb = (lay.get("hubble") or {}).get("level_box") or {}
         pieces = [chip_level(p, next((v for k, v in lb.items() if n.startswith(k)), None)) for p, n in zip(pieces, ids)]
+        db = (lay.get("hubble") or {}).get("drop_box") or {}
+        pieces = [drop_boxes(p, next((v for k, v in db.items() if n.startswith(k)), None)) for p, n in zip(pieces, ids)]
+        bk = tuple((lay.get("hubble") or {}).get("backup") or [])
+        spare = [p for p, n in zip(pieces, ids) if bk and n.startswith(bk)]
+        pieces = [p for p, n in zip(pieces, ids) if not (bk and n.startswith(bk))]
         if src.get("hubble", {}).get("trail_pieces"):
             pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
         a = level_pieces(pieces, shape)
+        for p in spare:
+            a = join_backup(a, p, shape)
+        if lay.get("blur"):
+            a = blur_known(a, lay["blur"])
         rs = (lay.get("hubble") or {}).get("round_stars") or src.get("hubble", {}).get("round_stars")
         if rs:
             g, _ = grid_wcs(src)
@@ -1004,6 +1100,13 @@ def build(cfg_path, partdir, outdir):
         c = lay["center_nm"]
         chosen.append({"obs_collection": lay["mission"], "filters": lay["label"], "instrument_name": lay["instrument"], "em_min": c, "em_max": c,
                        "obs_id": ids[0] if ids else lay["label"], "tiles": [{"obs_id": t} for t in ids], "t_exptime": None})
+    if src.get("pan_fill") or src.get("mix_fill"):
+        raw = pan_fill(raw, src)
+    keep = [i for i, l in enumerate(src["layers"]) if not l.get("helper")]
+    if len(keep) < len(raw):
+        # a helper layer only fills others in; it is not a layer of the finished subject
+        raw, chosen = [raw[i] for i in keep], [chosen[i] for i in keep]
+        src["layers"] = [src["layers"][i] for i in keep]
     cl = src.get("clean") or {}
     if cl.get("gap_band"):
         band = gap_band(raw)
