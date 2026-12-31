@@ -180,7 +180,7 @@ def load_pieces(path):
     return [(int(z[f"o{k}"][0]), int(z[f"o{k}"][1]), z[f"p{k}"].astype(np.float32)) for k in range(n)], json.loads(str(z["ids"])), tuple(int(v) for v in z["shape"]), z
 
 
-def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_rim=30, spare=()):
+def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_rim=30, spare=(), weights=None):
     # Hubble pointings were taken at different times with different sky levels; finds one offset per pointing (least squares over every overlap) so the seams vanish, then averages.
     full = []
     for y0, x0, c in pieces:
@@ -243,6 +243,15 @@ def level_pieces(pieces, shape, edge=1, min_overlap=400, keep_cores=False, core_
     for x, y, rad in spare:
         # a bright star's spikes turn with the telescope from visit to visit, so there they are light and not outliers
         odd[max(0, int(y - rad)):int(y + rad) + 1, max(0, int(x - rad)):int(x + rad) + 1] = False
+    if weights:
+        # deeper pictures count for more, now that the outliers are known
+        num, den = np.zeros(shape, np.float64), np.zeros(shape, np.float32)
+        for (y0, x0, c), o, q in zip(full, off, weights):
+            m = np.isfinite(c)
+            sl = (slice(y0, y0 + c.shape[0]), slice(x0, x0 + c.shape[1]))
+            num[sl][m] += q * (c[m] - o)
+            den[sl][m] += q
+        out = np.where(den > 0, num / np.maximum(den, 1e-9), np.nan)
     out = np.where(odd, rest, out).astype(np.float32)
     print(f"  left out one pointing's outliers at {odd.mean() * 100:.2f}% of the pixels", flush=True)
     lo = np.nanpercentile(out, 0.5)
@@ -771,6 +780,12 @@ def drop_boxes(piece, boxes):
     y0, x0, c = piece
     for b in boxes or []:
         c = c.copy()
+        if isinstance(b[0], list):
+            from PIL import Image, ImageDraw
+            im = Image.new("1", (c.shape[1], c.shape[0]))
+            ImageDraw.Draw(im).polygon([(x - x0, y - y0) for x, y in b], fill=1)
+            c[np.array(im)] = np.nan
+            continue
         c[max(b[2] - y0, 0):max(b[3] - y0, 0), max(b[0] - x0, 0):max(b[1] - x0, 0)] = np.nan
     return y0, x0, c
 
@@ -782,10 +797,29 @@ def blur_known(a, sigma):
     return np.where(fin, v, np.nan).astype(np.float32)
 
 
-def match_light(b, a, ref=None, wide=6):
+def quiet_sky(a, k=64, smooth=3.0, lo=1.5, hi=3.5):
+    # Between the stars, where light sits within the noise, the picture is smoothed more; stars keep their sharpness. The noise is measured block by block, since shallower corners are noisier.
+    fin = np.isfinite(a)
+    f = np.where(fin, a, 0)
+    d = np.where(fin, a - blur_known(a, 2.0), np.nan)
+    nb = block_median(np.abs(d), k) * 1.4826
+    nb = median_filter(np.where(np.isfinite(nb), nb, np.nanmedian(nb)), size=3)
+    noise = np.maximum(grow_blocks(nb, k, a.shape), 1e-12)
+    b = blur_known(a, smooth)
+    sky = grow_blocks(median_filter(np.nan_to_num(block_median(a, k), nan=float(np.nanmedian(a))), size=3), k, a.shape)
+    near = blur_known(a, 1.2)
+    w = np.clip((maximum_filter(np.nan_to_num((near - np.minimum(sky, b)) / noise), size=3) - lo) / (hi - lo), 0, 1)
+    w = gaussian_filter(w.astype(np.float32), 0.8)
+    return np.where(fin, w * f + (1 - w) * np.nan_to_num(b), np.nan).astype(np.float32)
+
+
+def match_light(b, a, gain=None, wide=6):
     # Scale and level that turn picture b into picture a's units, from smoothed starlight where both have data.
     both = np.isfinite(a) & np.isfinite(b)
     sa, sb = blur_known(np.where(both, a, np.nan), wide)[both][::7], blur_known(np.where(both, b, np.nan), wide)[both][::7]
+    if gain is not None:
+        low = sa < np.percentile(sa, 50)
+        return gain, float(np.median((sa - gain * sb)[low]))
     lo, hi = np.percentile(sa, [60, 99.8])
     use = (sa > lo) & (sa < hi)
     gain = float(np.median((sa[use] - np.percentile(sa, 30)) / np.maximum(sb[use] - np.percentile(sb, 30), 1e-9)))
@@ -811,7 +845,7 @@ def join_backup(a, piece, shape):
     b = np.full(shape, np.nan, np.float32)
     b[y0:y0 + c.shape[0], x0:x0 + c.shape[1]] = c
     b = np.where(binary_erosion(np.isfinite(b), iterations=3), b, np.nan)
-    gain, off = match_light(b, a)
+    gain, off = match_light(b, a, 1.0)
     print(f"  backup picture scaled by {gain:.3g} fills {(np.isfinite(b) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid", flush=True)
     return feather(a, gain * b + off)
 
@@ -822,7 +856,7 @@ def pan_fill(raw, src):
     for f in src.get("pan_fill", []):
         i, h = lab.index(f["layer"]), lab.index(f["from"])
         a, b = raw[i], raw[h]
-        gain, off = match_light(b, a)
+        gain, off = match_light(b, a, f.get("gain"))
         b = gain * b + off
         det = np.ones_like(b)
         for s in f["sharp"]:
@@ -863,12 +897,16 @@ def combine(src, i, partdir):
         pieces = [chip_level(p, next((v for k, v in lb.items() if n.startswith(k)), None)) for p, n in zip(pieces, ids)]
         db = (lay.get("hubble") or {}).get("drop_box") or {}
         pieces = [drop_boxes(p, next((v for k, v in db.items() if n.startswith(k)), None)) for p, n in zip(pieces, ids)]
+        gn = (lay.get("hubble") or {}).get("gain") or {}
+        pieces = [(p[0], p[1], p[2] * next((v for k, v in gn.items() if n.startswith(k)), 1)) for p, n in zip(pieces, ids)]
+        wt = (lay.get("hubble") or {}).get("weight") or {}
         bk = tuple((lay.get("hubble") or {}).get("backup") or [])
-        spare = [p for p, n in zip(pieces, ids) if bk and n.startswith(bk)]
+        spare = [p for b in bk for p, n in zip(pieces, ids) if n.startswith(b)]
+        wt = [next((v for k, v in wt.items() if n.startswith(k)), 1) for n in ids if not (bk and n.startswith(bk))] if wt else None
         pieces = [p for p, n in zip(pieces, ids) if not (bk and n.startswith(bk))]
         if src.get("hubble", {}).get("trail_pieces"):
             pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
-        a = level_pieces(pieces, shape)
+        a = level_pieces(pieces, shape, weights=wt)
         for p in spare:
             a = join_backup(a, p, shape)
         if lay.get("blur"):
@@ -1100,6 +1138,9 @@ def build(cfg_path, partdir, outdir):
         c = lay["center_nm"]
         chosen.append({"obs_collection": lay["mission"], "filters": lay["label"], "instrument_name": lay["instrument"], "em_min": c, "em_max": c,
                        "obs_id": ids[0] if ids else lay["label"], "tiles": [{"obs_id": t} for t in ids], "t_exptime": None})
+    for i, l in enumerate(src["layers"]):
+        if l.get("quiet_sky"):
+            raw[i] = quiet_sky(raw[i], **l["quiet_sky"])
     if src.get("pan_fill") or src.get("mix_fill"):
         raw = pan_fill(raw, src)
     keep = [i for i, l in enumerate(src["layers"]) if not l.get("helper")]
