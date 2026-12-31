@@ -41,10 +41,11 @@ def grid_wcs(src):
     return g, (h, w)
 
 
-def sky_of_grid(g, shape):
+def sky_of_grid(g, shape, nudge=(0, 0)):
+    # nudge moves a picture by that many grid pixels (x, y), for one whose stars sit off from the other filters' stars
     h, w = shape
     yy, xx = np.mgrid[0:h, 0:w]
-    return g.pixel_to_world_values(xx.astype(np.float64), yy.astype(np.float64))
+    return g.pixel_to_world_values(xx.astype(np.float64) - nudge[0], yy.astype(np.float64) - nudge[1])
 
 
 def block_reduce(data, k, zero_empty):
@@ -146,12 +147,16 @@ def crop_piece(a):
     return int(y0), int(x0), a[y0:y1, x0:x1].astype(np.float32)
 
 
-def collect(items, getter, ra, dec, scale, zero_empty):
+def collect(items, getter, ra, dec, scale, zero_empty, nudge=None, sky=None):
     pieces, ids = [], []
     for name, ref in items:
         path = os.path.join(WORK, name)
         getter(ref, path)
-        a = resample(path, ra, dec, scale, zero_empty)
+        by = next((v for k, v in (nudge or {}).items() if name.startswith(k)), None)
+        r, d = sky(by) if by else (ra, dec)
+        if by:
+            print(f"  {name}: moved by {by[0]}, {by[1]} grid pixels to line its stars up", flush=True)
+        a = resample(path, r, d, scale, zero_empty)
         os.remove(path)
         c = None if a is None else crop_piece(a)
         if c is not None:
@@ -611,7 +616,7 @@ def part(cfg_path, partdir, i):
     scale = src["arcsec_per_pixel"]
     print(f"== layer {i}: {lay['mission']} {lay['label']} onto a {shape[1]}x{shape[0]} grid at {scale}\"", flush=True)
     if lay["mission"] == "HST":
-        pieces, ids = collect(hubble_files(src, lay["filter"], lay), mast_get, ra, dec, scale, True)
+        pieces, ids = collect(hubble_files(src, lay["filter"], lay), mast_get, ra, dec, scale, True, (lay.get("hubble") or {}).get("nudge"), lambda n: sky_of_grid(g, shape, n))
     elif lay["mission"] == "Roman":
         # a layer's own "roman" block (say, another program for that filter) overrides the subject's
         pieces, ids = roman_band({**src, "roman": {**src["roman"], **lay.get("roman", {})}}, lay["filter"], g, shape, scale)

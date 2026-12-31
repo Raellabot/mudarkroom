@@ -3,31 +3,155 @@
   "name": "Fornax 3, NGC 1049 (Hubble)",
   "blurb": "Globular cluster Fornax 3, also called NGC 1049, inside the Fornax Dwarf, a small galaxy about 460,000 light-years away that orbits our own, from Hubble's WFC3 and WFPC2.",
   "type": "Globular cluster",
-  "aliases": ["Fornax 3", "NGC 1049", "Hodge 3", "Fornax Dwarf", "Fornax dSph", "globular cluster", "Fornax", "Lady Lady & Girly Girl"],
-  "missions": ["Hubble"],
-  "story": "John Herschel spotted this ball of stars in 1835, more than a century before anyone noticed the galaxy around it: Harlow Shapley found the faint Fornax Dwarf in 1938. The scattered stars around the cluster belong mostly to that galaxy. Hubble showed that Fornax 3 mixes two generations of stars, with more than half of them rich in nitrogen, just like the globular clusters of the Milky Way.",
+  "aliases": [
+    "Fornax 3",
+    "NGC 1049",
+    "Hodge 3",
+    "Fornax Dwarf",
+    "Fornax dSph",
+    "globular cluster",
+    "Fornax"
+  ],
+  "missions": [
+    "Hubble"
+  ],
+  "story": "John Herschel spotted this ball of stars in 1835, more than a century before anyone noticed the faint galaxy it lives in: Harlow Shapley found the Fornax Dwarf in 1938. Astronomers using Hubble estimate that about 60 percent of the cluster's stars belong to a second generation, rich in nitrogen, much like the globular clusters of the Milky Way.",
   "source": {
     "kind": "composite",
-    "center": [39.955, -34.253],
-    "size_px": [3200, 3200],
+    "center": [
+      39.955,
+      -34.253
+    ],
+    "size_px": [
+      3200,
+      3200
+    ],
     "arcsec_per_pixel": 0.04,
     "roll": -11.3,
-    "focus": {"name": "Fornax 3", "ra": 39.9508, "dec": -34.2572, "middle": 0.5},
-    "hubble": {"program": "13295", "instrument": "WFC3/UVIS", "radius_deg": 0.03},
+    "focus": {
+      "name": "Fornax 3",
+      "ra": 39.9508,
+      "dec": -34.2572,
+      "middle": 0.5
+    },
+    "hubble": {
+      "program": "13295",
+      "instrument": "WFC3/UVIS",
+      "radius_deg": 0.03
+    },
     "layers": [
-      {"mission": "HST", "instrument": "WFC3/UVIS", "label": "F343N", "filter": "F343N", "center_nm": 343.5, "primary_source": "https://mast.stsci.edu",
-       "hubble": {"program": ["13295", "18123"], "instrument": "WFC3/UVIS", "product_match": "^hst_(13295_(03|53)|18123_07)_wfc3_uvis_f343n_.*_drc\\.fits$"}},
-      {"mission": "HST", "instrument": "WFPC2", "label": "F555W", "filter": "F555W", "center_nm": 543.9, "primary_source": "https://mast.stsci.edu",
-       "hubble": {"program": ["5917", "8095"], "instrument": "WFPC2/PC", "product_match": "^hst_.*_wfpc2_pc_f555w_.*_drz\\.fits$"}},
-      {"mission": "HST", "instrument": "WFPC2", "label": "F814W", "filter": "F814W", "center_nm": 801.2, "primary_source": "https://mast.stsci.edu",
-       "hubble": {"program": "5917", "instrument": "WFPC2/PC", "product_match": "^hst_.*_wfpc2_pc_f814w_.*_drz\\.fits$"}},
-      {"mission": "HST", "instrument": "WFC3/IR", "label": "F160W", "filter": "F160W", "center_nm": 1536.9, "primary_source": "https://mast.stsci.edu",
-       "hubble": {"program": "13691", "instrument": "WFC3/IR", "product_match": "^hst_13691_.*_wfc3_ir_f160w_.*_drz\\.fits$"}}
+      {
+        "mission": "HST",
+        "instrument": "WFC3/UVIS",
+        "label": "F343N",
+        "filter": "F343N",
+        "center_nm": 343.5,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": [
+            "13295",
+            "18123"
+          ],
+          "instrument": "WFC3/UVIS",
+          "product_match": "^hst_(13295_(03|53)|18123_07)_wfc3_uvis_f343n_.*_drc\\.fits$",
+          "nudge": {
+            "hst_13295_03": [
+              18.8,
+              2.47
+            ]
+          }
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFPC2",
+        "label": "F555W",
+        "filter": "F555W",
+        "center_nm": 543.9,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": [
+            "5917",
+            "8095"
+          ],
+          "instrument": "WFPC2/PC",
+          "product_match": "^hst_.*_wfpc2_pc_f555w_.*_drz\\.fits$",
+          "nudge": {
+            "hst_": [
+              -0.44,
+              -0.32
+            ]
+          }
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFPC2",
+        "label": "F814W",
+        "filter": "F814W",
+        "center_nm": 801.2,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "5917",
+          "instrument": "WFPC2/PC",
+          "product_match": "^hst_.*_wfpc2_pc_f814w_.*_drz\\.fits$",
+          "nudge": {
+            "hst_": [
+              -0.66,
+              -0.12
+            ]
+          }
+        }
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F160W",
+        "filter": "F160W",
+        "center_nm": 1536.9,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "13691",
+          "instrument": "WFC3/IR",
+          "product_match": "^hst_13691_.*_wfc3_ir_f160w_.*_drz\\.fits$"
+        }
+      }
     ],
     "credit": "Data: NASA, ESA, STScI (Hubble, programs 13295, S. Larsen et al., 18123, A. Milone et al., 5917, R. Zinn et al., 8095, R. Ibata et al., and 13691, W. Freedman et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
     "sources": [
-      {"name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)", "url": "https://mast.stsci.edu"},
-      {"name": "ESA/Hubble: Globular cluster Fornax 3", "url": "https://esahubble.org/images/heic1425e/"}
+      {
+        "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
+        "url": "https://mast.stsci.edu"
+      },
+      {
+        "name": "ESA/Hubble: Globular cluster Fornax 3",
+        "url": "https://esahubble.org/images/heic1425e/"
+      },
+      {
+        "name": "ESA/Hubble: Hubble deepens the mystery of globular cluster formation",
+        "url": "https://esahubble.org/news/heic1425/"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-31",
+    "claims": [
+      {
+        "text": "about 460,000 light-years; 143 kiloparsecs",
+        "source": "https://arxiv.org/abs/2204.09699"
+      },
+      {
+        "text": "small galaxy held in orbit around the Milky Way; Fornax 3 is about 40 percent first-generation and 60 percent second-generation stars, the second richer in nitrogen; like Milky Way clusters",
+        "source": "https://esahubble.org/news/heic1425/"
+      },
+      {
+        "text": "Fornax 3 is NGC 1049, also Hodge 3; found by John Herschel in 1835; Harlow Shapley found the galaxy in 1938",
+        "source": "https://spider.seds.org/spider/LG/Add/for_dw_n1049.html"
+      },
+      {
+        "text": "found by John Herschel on October 19, 1835",
+        "source": "https://en.wikipedia.org/wiki/NGC_1049"
+      }
     ]
   }
 }
