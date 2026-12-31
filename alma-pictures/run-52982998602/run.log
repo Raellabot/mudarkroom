@@ -1,0 +1,57 @@
+[     1s] dsharp: 20 disks: ['AS205', 'AS209', 'DoAr25', 'DoAr33', 'Elias20', 'Elias24', 'Elias27', 'GWLup', 'HD142666', 'HD143006', 'HD163296', 'HTLup', 'IMLup', 'MYLup', 'RULup', 'SR4', 'Sz114', 'Sz129', 'WSB52', 'WaOph6']
+[     4s] AS205: peak 387 sigma, crop 745x745 px at 3.0 mas/px, 233.7 GHz (header line 233.7 GHz)
+[     7s] AS209: peak 98 sigma, crop 1010x1010 px at 3.0 mas/px, 239.0 GHz (header line 231.2 GHz)
+[    11s] DoAr25: peak 105 sigma, crop 980x980 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    13s] DoAr33: peak 113 sigma, crop 400x400 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    16s] Elias20: peak 169 sigma, crop 467x467 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    24s] Elias24: peak 241 sigma, crop 851x851 px at 3.0 mas/px, 231.9 GHz (header line 231.2 GHz)
+[    29s] Elias27: peak 334 sigma, crop 1286x1286 px at 3.0 mas/px, 231.9 GHz (header line 231.2 GHz)
+[    32s] GWLup: peak 225 sigma, crop 1340x1340 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    34s] HD142666: peak 99 sigma, crop 427x427 px at 3.0 mas/px, 231.9 GHz (header line 231.2 GHz)
+[    38s] HD143006: peak 63 sigma, crop 493x493 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    41s] HD163296: peak 190 sigma, crop 1264x1264 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    47s] HTLup: peak 587 sigma, crop 400x400 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    51s] IMLup: peak 522 sigma, crop 1165x1165 px at 3.0 mas/px, 239.0 GHz (header line 231.4 GHz)
+[    54s] MYLup: peak 114 sigma, crop 515x515 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    57s] RULup: peak 168 sigma, crop 408x408 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    60s] SR4: peak 136 sigma, crop 400x400 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    63s] Sz114: peak 179 sigma, crop 400x400 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    66s] Sz129: peak 62 sigma, crop 464x464 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    69s] WSB52: peak 168 sigma, crop 400x400 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    72s] WaOph6: peak 509 sigma, crop 844x844 px at 3.0 mas/px, 239.0 GHz (header line 230.5 GHz)
+[    72s] done: 20 pictures
+[     0s] exoalma: 15 disks: ['AA Tau', 'CQ Tau', 'DM Tau', 'HD 135344B', 'HD 143006', 'HD 34282', 'J1604-2130', 'J1615-3255', 'J1842-3532', 'J1852-3700', 'LkCa 15', 'MWC 758', 'PDS 66', 'SY Cha', 'V4046 Sgr']
+[     0s] AA-Tau: redrawn from the saved crop, 331.6 GHz
+[     0s] CQ-Tau: redrawn from the saved crop, 331.6 GHz
+[     0s] DM-Tau: redrawn from the saved crop, 331.6 GHz
+[     0s] HD-135344B: redrawn from the saved crop, 331.6 GHz
+[     0s] HD-143006: redrawn from the saved crop, 331.6 GHz
+[     0s] HD-34282: redrawn from the saved crop, 331.6 GHz
+[     0s] J1604-2130: redrawn from the saved crop, 331.6 GHz
+[     0s] J1615-3255: redrawn from the saved crop, 331.6 GHz
+[     0s] J1842-3532: redrawn from the saved crop, 331.6 GHz
+[     0s] J1852-3700: redrawn from the saved crop, 331.6 GHz
+[     0s] LkCa-15: redrawn from the saved crop, 331.6 GHz
+[     0s] MWC-758: redrawn from the saved crop, 331.6 GHz
+[     0s] PDS-66: redrawn from the saved crop, 331.6 GHz
+[     0s] SY-Cha: redrawn from the saved crop, 331.6 GHz
+[     0s] V4046-Sgr: redrawn from the saved crop, 331.6 GHz
+[     0s] done: 15 pictures
+[     0s] gmaur: 2 disks: ['GM Aur band 6', 'GM Aur band 4']
+[    19s] GM-Aur-band-6: peak 95 sigma, crop 1043x1043 px at 3.0 mas/px, 260.7 GHz (header line 269.0 GHz)
+[    31s] GM-Aur-band-4: peak 42 sigma, crop 877x877 px at 3.0 mas/px, 145.0 GHz (header line 138.0 GHz)
+[    31s] done: 2 pictures
+[     0s] hltau: 4 disks: ['HL Tau band 3', 'HL Tau band 4', 'HL Tau band 6', 'HL Tau band 7']
+[     8s] HL Tau band 3: HLTau_Band3_ReferenceImages/HLTau_B3.contms_ap_big.image.pbcor.fits (256 MB)
+[    17s] HL-Tau-band-3-HLTau-B3-contms-ap-big-image-pbcor: peak 182 sigma, crop 255x255 px at 10.0 mas/px, 101.9 GHz (header line 101.9 GHz)
+[    22s] HL Tau band 4: HLTau_Band4_ReferenceImages/HLTau_B4_continuum_pcal3.image.pbcor.fits (17 MB)
+[    22s] HL Tau band 4: HLTau_Band4_ReferenceImages/HLTau_B4_continuum_pcal1.image.pbcor.fits (17 MB)
+[    22s] HL Tau band 4: HLTau_Band4_ReferenceImages/HLTau_B4_continuum_pcal2.image.pbcor.fits (17 MB)
+[    22s] HL Tau band 4: HLTau_Band4_ReferenceImages/HLTau_B4_continuum.image.pbcor.fits (17 MB)
+[    22s] HL Tau band 4: HLTau_Band4_ReferenceImages/HLTau_B4_continuum_pcal3_apcal.image.pbcor.fits (17 MB)
+[    22s] HL-Tau-band-4-HLTau-B4-continuum-pcal3-apcal-image-pbcor: peak 320 sigma, crop 400x400 px at 7.0 mas/px, 140.0 GHz (header line 336.5 GHz)
+[    24s] HL Tau band 6: HLTau_Band6_ReferenceImages/HLTau_B6cont_mscale_ap.image.fits (10 MB)
+[    24s] HL-Tau-band-6-HLTau-B6cont-mscale-ap-image: peak 610 sigma, crop 473x473 px at 5.0 mas/px, 233.0 GHz (header line 90.5 GHz)
+[    26s] HL Tau band 7: HLTau_Band7_ReferenceImages/HLTau_B7cont_mscale_ap.image.pbcor.fits (17 MB)
+[    26s] HL-Tau-band-7-HLTau-B7cont-mscale-ap-image-pbcor: peak 469 sigma, crop 670x670 px at 3.5 mas/px, 343.5 GHz (header line 343.5 GHz)
+[    26s] done: 4 pictures

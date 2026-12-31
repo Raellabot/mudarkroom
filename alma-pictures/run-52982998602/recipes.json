@@ -1,0 +1,848 @@
+[
+ {
+  "name": "AS205",
+  "program": "dsharp",
+  "file": "AS205.fits",
+  "sigma_jy_beam": 1.5885762224752395e-05,
+  "peak_over_sigma": 387.104248046875,
+  "crop_px": [
+   745,
+   745
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.037974596023547996,
+   "bmin_arcsec": 0.0246682241559036,
+   "bpa_deg": -84.63175201416,
+   "object": "V866 Sco",
+   "frequency_hz": 233682797479.2,
+   "header_rest_hz": 233682797479.2,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "AS209",
+  "program": "dsharp",
+  "file": "AS209.fits",
+  "sigma_jy_beam": 1.70452550823029e-05,
+  "peak_over_sigma": 98.44011688232422,
+  "crop_px": [
+   1010,
+   1010
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.038216292858108,
+   "bmin_arcsec": 0.036224924027904,
+   "bpa_deg": 62.98761749268,
+   "object": "as_209",
+   "frequency_hz": 238984138086.8,
+   "header_rest_hz": 231220686000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "DoAr25",
+  "program": "dsharp",
+  "file": "DoAr25.fits",
+  "sigma_jy_beam": 1.2871687852384639e-05,
+  "peak_over_sigma": 104.80815887451172,
+  "crop_px": [
+   980,
+   980
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.040560532361279995,
+   "bmin_arcsec": 0.021662892773748,
+   "bpa_deg": 70.447265625,
+   "object": "DoAr_25",
+   "frequency_hz": 238983937909.4,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "DoAr33",
+  "program": "dsharp",
+  "file": "DoAr33.fits",
+  "sigma_jy_beam": 1.6690040284447603e-05,
+  "peak_over_sigma": 113.32905578613281,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.036760959774252,
+   "bmin_arcsec": 0.024472158402204,
+   "bpa_deg": 75.11975097656,
+   "object": "DoAr_33",
+   "frequency_hz": 238983831306.8,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "Elias20",
+  "program": "dsharp",
+  "file": "Elias20.fits",
+  "sigma_jy_beam": 1.532604922504106e-05,
+  "peak_over_sigma": 169.08323669433594,
+  "crop_px": [
+   467,
+   467
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.031557384878396405,
+   "bmin_arcsec": 0.023259941488504802,
+   "bpa_deg": 76.26580047607,
+   "object": "Elias_20",
+   "frequency_hz": 238983921785.3,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "Elias24",
+  "program": "dsharp",
+  "file": "Elias24.fits",
+  "sigma_jy_beam": 1.9239839904548715e-05,
+  "peak_over_sigma": 240.72732543945312,
+  "crop_px": [
+   851,
+   851
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.036753524094816005,
+   "bmin_arcsec": 0.0342671573162088,
+   "bpa_deg": 81.61357879639,
+   "object": "Elias_24",
+   "frequency_hz": 231943014843.0,
+   "header_rest_hz": 231200000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "Elias27",
+  "program": "dsharp",
+  "file": "Elias27.fits",
+  "sigma_jy_beam": 1.4468542410395456e-05,
+  "peak_over_sigma": 334.47296142578125,
+  "crop_px": [
+   1286,
+   1286
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.048696409910916005,
+   "bmin_arcsec": 0.047458536922944,
+   "bpa_deg": 47.19633865356,
+   "object": "Elia_2-27",
+   "frequency_hz": 231943054486.5,
+   "header_rest_hz": 231200000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "GWLup",
+  "program": "dsharp",
+  "file": "GWLup.fits",
+  "sigma_jy_beam": 1.4920839175829315e-05,
+  "peak_over_sigma": 224.7650604248047,
+  "crop_px": [
+   1340,
+   1340
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.04450495541094,
+   "bmin_arcsec": 0.0427388548851,
+   "bpa_deg": 0.5454711914062,
+   "object": "GW_Lup",
+   "frequency_hz": 238984151077.4,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD142666",
+  "program": "dsharp",
+  "file": "HD142666.fits",
+  "sigma_jy_beam": 1.2969499313476263e-05,
+  "peak_over_sigma": 98.8064956665039,
+  "crop_px": [
+   427,
+   427
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.0310530588030828,
+   "bmin_arcsec": 0.022180821746587198,
+   "bpa_deg": 62.64360046387,
+   "object": "HD_142666",
+   "frequency_hz": 231943926873.5,
+   "header_rest_hz": 231200000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD143006",
+  "program": "dsharp",
+  "file": "HD143006.fits",
+  "sigma_jy_beam": 1.0710073170412215e-05,
+  "peak_over_sigma": 62.86933898925781,
+  "crop_px": [
+   493,
+   493
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.053123883903036004,
+   "bmin_arcsec": 0.036233063787204,
+   "bpa_deg": 84.02376556396,
+   "object": "HD143006",
+   "frequency_hz": 238984984351.3,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD163296",
+  "program": "dsharp",
+  "file": "HD163296.fits",
+  "sigma_jy_beam": 2.2482229565503074e-05,
+  "peak_over_sigma": 189.6846160888672,
+  "crop_px": [
+   1264,
+   1264
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.04780117049814,
+   "bmin_arcsec": 0.038347933441392,
+   "bpa_deg": 81.72735595703,
+   "object": "HD_163296",
+   "frequency_hz": 238983141759.7,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HTLup",
+  "program": "dsharp",
+  "file": "HTLup.fits",
+  "sigma_jy_beam": 1.4066081783130356e-05,
+  "peak_over_sigma": 586.8482666015625,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.038042947649951996,
+   "bmin_arcsec": 0.0330870300531372,
+   "bpa_deg": 61.46000671387,
+   "object": "HT_Lup",
+   "frequency_hz": 238984170527.2,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "IMLup",
+  "program": "dsharp",
+  "file": "IMLup.fits",
+  "sigma_jy_beam": 1.3613121596608835e-05,
+  "peak_over_sigma": 522.0176391601562,
+  "crop_px": [
+   1165,
+   1165
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.044049590826048,
+   "bmin_arcsec": 0.043493259698136,
+   "bpa_deg": -64.94508361816,
+   "object": "im_lup",
+   "frequency_hz": 238984178160.7,
+   "header_rest_hz": 231410270000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "MYLup",
+  "program": "dsharp",
+  "file": "MYLup.fits",
+  "sigma_jy_beam": 1.5688678967126177e-05,
+  "peak_over_sigma": 113.72205352783203,
+  "crop_px": [
+   515,
+   515
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.04364801570772,
+   "bmin_arcsec": 0.043140880763532,
+   "bpa_deg": -58.15976715088,
+   "object": "MY_Lup",
+   "frequency_hz": 238984112270.8,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "RULup",
+  "program": "dsharp",
+  "file": "RULup.fits",
+  "sigma_jy_beam": 2.046901894464099e-05,
+  "peak_over_sigma": 168.43263244628906,
+  "crop_px": [
+   408,
+   408
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.0247355308383696,
+   "bmin_arcsec": 0.0243574194610116,
+   "bpa_deg": -51.00969696045,
+   "object": "RU_Lup",
+   "frequency_hz": 238983926078.9,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "SR4",
+  "program": "dsharp",
+  "file": "SR4.fits",
+  "sigma_jy_beam": 2.5013728472185903e-05,
+  "peak_over_sigma": 135.8804473876953,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.03444890677929,
+   "bmin_arcsec": 0.034017704427243604,
+   "bpa_deg": 10.11346435547,
+   "object": "SR_4",
+   "frequency_hz": 238983969289.5,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "Sz114",
+  "program": "dsharp",
+  "file": "Sz114.fits",
+  "sigma_jy_beam": 1.88205658676452e-05,
+  "peak_over_sigma": 178.74900817871094,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.06659089773894,
+   "bmin_arcsec": 0.028354816138744802,
+   "bpa_deg": -88.04023742676,
+   "object": "Sz_114",
+   "frequency_hz": 238983431901.9,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "Sz129",
+  "program": "dsharp",
+  "file": "Sz129.fits",
+  "sigma_jy_beam": 1.535330342630914e-05,
+  "peak_over_sigma": 62.25406265258789,
+  "crop_px": [
+   464,
+   464
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.043808173388244,
+   "bmin_arcsec": 0.0313089266419416,
+   "bpa_deg": -86.1890411377,
+   "object": "Sz_129",
+   "frequency_hz": 238984184786.4,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "WSB52",
+  "program": "dsharp",
+  "file": "WSB52.fits",
+  "sigma_jy_beam": 1.5507025643455562e-05,
+  "peak_over_sigma": 167.6394805908203,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.0330773070454596,
+   "bmin_arcsec": 0.026863139122725598,
+   "bpa_deg": 74.1050491333,
+   "object": "WSB_52",
+   "frequency_hz": 238983892671.1,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "WaOph6",
+  "program": "dsharp",
+  "file": "WaOph6.fits",
+  "sigma_jy_beam": 1.7044997534685535e-05,
+  "peak_over_sigma": 508.8974914550781,
+  "crop_px": [
+   844,
+   844
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.058428306132551996,
+   "bmin_arcsec": 0.053625315427775995,
+   "bpa_deg": 84.2801361084,
+   "object": "Wa_Oph_6",
+   "frequency_hz": 238985982831.2,
+   "header_rest_hz": 230538000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "AA Tau",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/AA-Tau.npz",
+  "sigma_jy_beam": 2.155180576155544e-05,
+  "peak_over_sigma": 158.77159118652344,
+  "crop_px": [
+   375,
+   375
+  ],
+  "info": {
+   "pixel_arcsec": 0.009999999997739999,
+   "bmaj_arcsec": 0.09502037614584,
+   "bmin_arcsec": 0.075042635202396,
+   "bpa_deg": -20.19578361511,
+   "object": "AA_Tau",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "CQ Tau",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/CQ-Tau.npz",
+  "sigma_jy_beam": 2.5457033994098308e-05,
+  "peak_over_sigma": 541.6299438476562,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.015000000006924,
+   "bmaj_arcsec": 0.111232399940496,
+   "bmin_arcsec": 0.07749233394861599,
+   "bpa_deg": -29.23001098633,
+   "object": "CQ_Tau",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "DM Tau",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/DM-Tau.npz",
+  "sigma_jy_beam": 1.9279444255698763e-05,
+  "peak_over_sigma": 242.83074951171875,
+  "crop_px": [
+   478,
+   478
+  ],
+  "info": {
+   "pixel_arcsec": 0.0100000000000008,
+   "bmaj_arcsec": 0.092205055058004,
+   "bmin_arcsec": 0.077390320599072,
+   "bpa_deg": -14.73953819275,
+   "object": "DM_Tau",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD 135344B",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/HD-135344B.npz",
+  "sigma_jy_beam": 2.3093054305718397e-05,
+  "peak_over_sigma": 717.797607421875,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.16336795687675199,
+   "bmin_arcsec": 0.12964583933352,
+   "bpa_deg": -77.52468109131,
+   "object": "HD_135344B",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD 143006",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/HD-143006.npz",
+  "sigma_jy_beam": 2.490681250055786e-05,
+  "peak_over_sigma": 269.5294189453125,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.015000000006924,
+   "bmaj_arcsec": 0.142781943082824,
+   "bmin_arcsec": 0.10331339389084801,
+   "bpa_deg": -75.8985748291,
+   "object": "HD_143006",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HD 34282",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/HD-34282.npz",
+  "sigma_jy_beam": 1.8541097037632423e-05,
+  "peak_over_sigma": 329.7726135253906,
+  "crop_px": [
+   385,
+   385
+  ],
+  "info": {
+   "pixel_arcsec": 0.009999999997739999,
+   "bmaj_arcsec": 0.087117046117776,
+   "bmin_arcsec": 0.069613285362732,
+   "bpa_deg": -81.91342163086,
+   "object": "HD34282",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "J1604-2130",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/J1604-2130.npz",
+  "sigma_jy_beam": 1.9202914857669384e-05,
+  "peak_over_sigma": 260.7064514160156,
+  "crop_px": [
+   258,
+   258
+  ],
+  "info": {
+   "pixel_arcsec": 0.015000000006924,
+   "bmaj_arcsec": 0.14303576946257998,
+   "bmin_arcsec": 0.117007717490208,
+   "bpa_deg": -83.49554443359,
+   "object": "RXJ1604.3-2130",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "J1615-3255",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/J1615-3255.npz",
+  "sigma_jy_beam": 1.566234573456313e-05,
+  "peak_over_sigma": 1146.7398681640625,
+  "crop_px": [
+   347,
+   347
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.182337328791612,
+   "bmin_arcsec": 0.157122045755388,
+   "bpa_deg": -85.42817687988,
+   "object": "RXJ1615.3-3255",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "J1842-3532",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/J1842-3532.npz",
+  "sigma_jy_beam": 2.3232281041782698e-05,
+  "peak_over_sigma": 298.7164001464844,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.143778204917892,
+   "bmin_arcsec": 0.113923341035856,
+   "bpa_deg": 83.32727050781,
+   "object": "RXJ1842.9-3532",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "J1852-3700",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/J1852-3700.npz",
+  "sigma_jy_beam": 2.0028930745320393e-05,
+  "peak_over_sigma": 406.72247314453125,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.147509872913376,
+   "bmin_arcsec": 0.112917892634856,
+   "bpa_deg": 77.3493347168,
+   "object": "RXJ1852.3-3700",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "LkCa 15",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/LkCa-15.npz",
+  "sigma_jy_beam": 1.6833428234895108e-05,
+  "peak_over_sigma": 278.5511779785156,
+  "crop_px": [
+   407,
+   407
+  ],
+  "info": {
+   "pixel_arcsec": 0.0100000000000008,
+   "bmaj_arcsec": 0.10272213071586,
+   "bmin_arcsec": 0.078351520001904,
+   "bpa_deg": -29.53339576721,
+   "object": "LkCa15",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "MWC 758",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/MWC-758.npz",
+  "sigma_jy_beam": 3.0884570907801385e-05,
+  "peak_over_sigma": 360.7241516113281,
+  "crop_px": [
+   397,
+   397
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.15468703210353602,
+   "bmin_arcsec": 0.105534762144084,
+   "bpa_deg": -49.62554931641,
+   "object": "MWC758",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "PDS 66",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/PDS-66.npz",
+  "sigma_jy_beam": 2.5801686642807905e-05,
+  "peak_over_sigma": 1242.2152099609375,
+  "crop_px": [
+   240,
+   240
+  ],
+  "info": {
+   "pixel_arcsec": 0.015000000006924,
+   "bmaj_arcsec": 0.13952571153642,
+   "bmin_arcsec": 0.11034020036458801,
+   "bpa_deg": 5.413116455078,
+   "object": "PDS_66",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "SY Cha",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/SY-Cha.npz",
+  "sigma_jy_beam": 3.073104286268062e-05,
+  "peak_over_sigma": 90.62008666992188,
+  "crop_px": [
+   305,
+   305
+  ],
+  "info": {
+   "pixel_arcsec": 0.0150000000000012,
+   "bmaj_arcsec": 0.129570618271824,
+   "bmin_arcsec": 0.096978016197684,
+   "bpa_deg": -12.78563308716,
+   "object": "SY_Cha",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "V4046 Sgr",
+  "program": "exoalma",
+  "file": "run-40326046564/samples/V4046-Sgr.npz",
+  "sigma_jy_beam": 1.5863068369253595e-05,
+  "peak_over_sigma": 741.2474975585938,
+  "crop_px": [
+   466,
+   466
+  ],
+  "info": {
+   "pixel_arcsec": 0.0100000000000008,
+   "bmaj_arcsec": 0.13672757148742798,
+   "bmin_arcsec": 0.119159482419504,
+   "bpa_deg": -79.90096282959,
+   "object": "V4046_Sgr",
+   "frequency_hz": 331570000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "GM Aur band 6",
+  "program": "gmaur",
+  "file": "GM_Aur_band_6.fits",
+  "sigma_jy_beam": 9.921204818419937e-06,
+  "peak_over_sigma": 95.0377426147461,
+  "crop_px": [
+   1043,
+   1043
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.045433912426236,
+   "bmin_arcsec": 0.02543739043176,
+   "bpa_deg": 2.207336425781,
+   "object": "GM_Aurigae",
+   "frequency_hz": 260745000000.0,
+   "header_rest_hz": 269000000000.0,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "GM Aur band 4",
+  "program": "gmaur",
+  "file": "GM_Aur_band_4.fits",
+  "sigma_jy_beam": 1.1564392327636596e-05,
+  "peak_over_sigma": 42.326290130615234,
+  "crop_px": [
+   877,
+   877
+  ],
+  "info": {
+   "pixel_arcsec": 0.00299999999999988,
+   "bmaj_arcsec": 0.057253025472156,
+   "bmin_arcsec": 0.0344617962837228,
+   "bpa_deg": -13.19680786133,
+   "object": "GM_Aurigae",
+   "frequency_hz": 144988000000.0,
+   "header_rest_hz": 138000000000.1,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HL Tau band 3",
+  "program": "hltau",
+  "file": "HL_Tau_band_3__HLTau_B3.contms_ap_big.image.pbcor.fits",
+  "sigma_jy_beam": 2.2745613130973652e-05,
+  "peak_over_sigma": 181.73435974121094,
+  "crop_px": [
+   255,
+   255
+  ],
+  "info": {
+   "pixel_arcsec": 0.0100000000000008,
+   "bmaj_arcsec": 0.0852821096778,
+   "bmin_arcsec": 0.061085641384116,
+   "bpa_deg": -178.5559234619,
+   "object": "HL Tau",
+   "frequency_hz": 101862803803.5,
+   "header_rest_hz": 101859396468.1,
+   "bunit": "JY/BEAM"
+  }
+ },
+ {
+  "name": "HL Tau band 4",
+  "program": "hltau",
+  "file": "HL_Tau_band_4__HLTau_B4_continuum_pcal3_apcal.image.pbcor.fits",
+  "sigma_jy_beam": 1.3034645376501429e-05,
+  "peak_over_sigma": 320.40777587890625,
+  "crop_px": [
+   400,
+   400
+  ],
+  "info": {
+   "pixel_arcsec": 0.006999999999998401,
+   "bmaj_arcsec": 0.04947676509618,
+   "bmin_arcsec": 0.04071198403836,
+   "bpa_deg": 7.90380859375,
+   "object": "HL Tau",
+   "frequency_hz": 139996926101.5,
+   "header_rest_hz": 336500000000.1,
+   "bunit": "Jy/beam"
+  }
+ },
+ {
+  "name": "HL Tau band 6",
+  "program": "hltau",
+  "file": "HL_Tau_band_6__HLTau_B6cont_mscale_ap.image.fits",
+  "sigma_jy_beam": 1.0636279035952611e-05,
+  "peak_over_sigma": 609.5215454101562,
+  "crop_px": [
+   473,
+   473
+  ],
+  "info": {
+   "pixel_arcsec": 0.0050000000000004,
+   "bmaj_arcsec": 0.0350553467869776,
+   "bmin_arcsec": 0.0218132119625796,
+   "bpa_deg": 10.99779891968,
+   "object": "HL_Tau",
+   "frequency_hz": 233001308774.8,
+   "header_rest_hz": 90500000000.1,
+   "bunit": "JY/BEAM"
+  }
+ },
+ {
+  "name": "HL Tau band 7",
+  "program": "hltau",
+  "file": "HL_Tau_band_7__HLTau_B7cont_mscale_ap.image.pbcor.fits",
+  "sigma_jy_beam": 2.4646284881964675e-05,
+  "peak_over_sigma": 468.9811706542969,
+  "crop_px": [
+   670,
+   670
+  ],
+  "info": {
+   "pixel_arcsec": 0.00349999999999992,
+   "bmaj_arcsec": 0.029923409223558,
+   "bmin_arcsec": 0.0189783796668048,
+   "bpa_deg": -175.6832885742,
+   "object": "HL_Tau",
+   "frequency_hz": 343496555067.3,
+   "header_rest_hz": 343492052877.3,
+   "bunit": "JY/BEAM"
+  }
+ }
+]
