@@ -1,0 +1,24 @@
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+253 HST, JWST, HLA and HLSP rows within 3.6 arcmin
+HLA prog 11218 WFPC2/PC level 3 n 3 offset 12-12" pi BOND target ['NGC1049'] mjd ['54728'] rights {'PUBLIC'} filters(s) {'F502N': 1000, 'F555W': 200, 'DETECTION': 1200}
+HLA prog 11218 WFPC2/WFC level 3 n 3 offset 56-56" pi BOND target ['NGC1049'] mjd ['54728'] rights {'PUBLIC'} filters(s) {'F502N': 1000, 'F555W': 200, 'DETECTION': 1200}
+HLA prog 11714 WFC3/UVIS level 3 n 3 offset 5-9" pi Bond target ['NGC1049'] mjd ['55228'] rights {'PUBLIC'} filters(s) {'F502N': 600, 'F555W': 120, 'DETECTION': 720}
+HLA prog 13295 WFC3/UVIS level 3 n 2 offset 73-73" pi Larsen target ['FORNAX-3'] mjd ['56782'] rights {'PUBLIC'} filters(s) {'F343N': 2780, 'DETECTION': 2780}
+HLA prog 13691 ACS/WFC level 3 n 6 offset 312-366" pi Freedman target ['FORNAX-FIELD1'] mjd ['56913', '56914'] rights {'PUBLIC'} filters(s) {'F606W': 240, 'DETECTION': 240, 'F814W': 240}
+HLA prog 13691 WFC3/IR level 3 n 4 offset 24-51" pi Freedman target ['FORNAX-FIELD1'] mjd ['56913', '56914'] rights {'PUBLIC'} filters(s) {'F160W': 4794, 'DETECTION': 4794}
+HLA prog 5917 WFPC2/PC level 3 n 3 offset 4-4" pi ZINN target ['NGC1049'] mjd ['50238'] rights {'PUBLIC'} filters(s) {'F555W': 5518, 'F814W': 7720, 'DETECTION': 13238}
+HLA prog 5917 WFPC2/WFC level 3 n 3 offset 19-19" pi ZINN target ['NGC1049'] mjd ['50238'] rights {'PUBLIC'} filters(s) {'F555W': 5518, 'F814W': 7720, 'DETECTION': 13238}
+HLA prog 8095 WFPC2/PC level 3 n 2 offset 7-7" pi IBATA target ['NGC1049'] mjd ['51697'] rights {'PUBLIC'} filters(s) {'F555W': 3400, 'DETECTION': 3400}
+HLA prog 8095 WFPC2/WFC level 3 n 2 offset 28-28" pi IBATA target ['NGC1049'] mjd ['51697'] rights {'PUBLIC'} filters(s) {'F555W': 3400, 'DETECTION': 3400}
+HLSP prog -- Photometer level 4 n 8 offset 727-1563" pi Benjamin Montet target ['postcard-s0003-2-2-cal-1294-1186', 'postcard-s0003-2-2-cal-1294-1240', 'postcard-s0003-2-2-cal-1392-1186'] mjd ['58381', '58410'] rights {'PUBLIC'} filters(s) {'TESS': 14400}
+HLSP prog 13691 WFC3/IR level 4 n 2 offset 8-8" pi Rogier Windhorst target ['sv-1320', 'sv-1321'] mjd ['56913', '56914'] rights {'PUBLIC'} filters(s) {'F160W': 4794}
+HLSP prog N/A Photometer level 3 n 6 offset 4720-22688" pi Michael Fausnaugh target ['TICA FFI'] mjd ['59115', '60933', '61178', '61204'] rights {'PUBLIC'} filters(s) {'TESS': 1267}
+HST prog -- WFC3/IR level 3 n 2 offset 8-8" pi -- target ['FORNAX-FIELD1'] mjd ['56913'] rights {'PUBLIC'} filters(s) {'F160W': 9588}
+HST prog -- WFC3/UVIS level 3 n 3 offset 2-3" pi -- target ['FORNAX-3', 'NGC1049'] mjd ['55228', '56661'] rights {'PUBLIC'} filters(s) {'F343N': 14278, 'F502N': 600, 'F555W': 120}
+HST prog 11218 WFPC2/PC level 3 n 7 offset 3-26" pi Bond, Howard E. target ['NGC1049'] mjd ['54728'] rights {'PUBLIC'} filters(s) {'F502N': 2000, 'F555W': 400, 'detection': 1200}
+HST prog 11714 WFC3/UVIS level 3 n 5 offset 3-63" pi Bond, Howard target ['NGC1049'] mjd ['55228'] rights {'PUBLIC'} filters(s) {'F502N': 1200, 'F555W': 240, 'detection': 720}
+HST prog 13295 WFC3/UVIS level 3 n 6 offset 2-42" pi Larsen, Soeren target ['FORNAX-3'] mjd ['56661', '56782'] rights {'PUBLIC'} filters(s) {'F343N': 28556, 'detection': 14278}
+HST prog 13691 WFC3/IR level 3 n 8 offset 8-8" pi Freedman, Wendy target ['FORNAX-FIELD1'] mjd ['56913', '56914'] rights {'PUBLIC'} filters(s) {'F160W': 9588, 'detection': 4794}
+HST prog 18123 WFC3/UVIS level 3 n 50 offset 0-7" pi Milone, Antonino target ['NAME-FORNAX-H3'] mjd ['61218', '61221', '61223', '61224'] rights {'PUBLIC', 'EXCLUSIVE_ACCESS'} filters(s) {'F336W': 29614, 'F438W': 4668, 'F814W': 1506, 'detection': 29000, 'F343N': 22212}
+HST prog 5917 WFPC2/PC level 3 n 33 offset 6-26" pi Zinn, Robert J. target ['NGC1049'] mjd ['50238', '50239'] rights {'PUBLIC'} filters(s) {'F555W': 11036, 'F814W': 15440, 'detection': 13238}
+HST prog 8095 WFPC2/PC level 3 n 10 offset 6-26" pi Ibata, Rodrigo target ['NGC1049'] mjd ['51697'] rights {'PUBLIC'} filters(s) {'F555W': 6800, 'detection': 3400}
