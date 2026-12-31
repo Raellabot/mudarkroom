@@ -93,7 +93,7 @@ def resample(path, ra, dec, out_scale, zero_empty):
 
 def fetch(url, path):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=300) as r, open(path + ".part", "wb") as f:
                 shutil.copyfileobj(r, f, 1 << 22)
