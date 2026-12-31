@@ -38,6 +38,7 @@ PRETTY = {"AS205": "AS 205", "AS209": "AS 209", "DoAr25": "DoAr 25", "DoAr33": "
           "Sz114": "Sz 114", "Sz129": "Sz 129", "WSB52": "WSB 52", "WaOph6": "Wa Oph 6"}
 # Systems with companions far from the main disk: the crop follows the main disk only.
 MAIN_ONLY = {"HTLup", "HL Tau band 3"}
+MIN_HALF = {"HL Tau band 4": 200}   # smallest half width of the crop in pixels, where it is not 120
 
 
 def log(msg):
@@ -142,7 +143,7 @@ def noise_of(a):
 
 
 # A square box around everything clearly above the noise, with a margin.
-def crop_box(a, sigma, pix, beam_px, main_only=False):
+def crop_box(a, sigma, pix, beam_px, main_only=False, min_half=120):
     s = gaussian_filter(a, max(1.0, beam_px / 2.0))
     ss = noise_of(s)
     mask = s > 5.0 * ss
@@ -158,7 +159,7 @@ def crop_box(a, sigma, pix, beam_px, main_only=False):
     xlo, xhi = np.percentile(xs, [0.5, 99.5])
     cy, cx = (ylo + yhi) / 2.0, (xlo + xhi) / 2.0
     half = max(yhi - ylo, xhi - xlo) / 2.0 * 1.25 + 40
-    half = max(half, 120, 0.6 / pix)   # at least 0.6 arcsec each side
+    half = max(half, min_half, round(0.6 / pix, 3))   # at least 0.6 arcsec each side
     y0, x0 = int(max(0, cy - half)), int(max(0, cx - half))
     y1, x1 = int(min(a.shape[0], cy + half)), int(min(a.shape[1], cx + half))
     side = min(y1 - y0, x1 - x0)
@@ -273,7 +274,7 @@ def main():
                 a, info = load(path, name)
                 sigma = noise_of(a)
                 beam_px = max(info["bmaj_arcsec"] / info["pixel_arcsec"], 3.0)
-                y0, y1, x0, x1 = crop_box(a, sigma, info["pixel_arcsec"], beam_px, name in MAIN_ONLY)
+                y0, y1, x0, x1 = crop_box(a, sigma, info["pixel_arcsec"], beam_px, name in MAIN_ONLY, MIN_HALF.get(name, 120))
                 crop = a[y0:y1, x0:x1]
                 small = crop
                 if min(crop.shape) > 1000:   # keep the saved copy small enough for the results branch
