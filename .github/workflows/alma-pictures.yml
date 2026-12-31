@@ -1,15 +1,18 @@
 name: ALMA disk pictures
 
-# Run by hand: downloads the DSHARP continuum images from the ALMA archive and makes one-color (pink) pictures of the disks; also saves the cropped data for tuning (results go to the `results` branch).
+# Run by hand: downloads continuum images of disks (or takes saved exoALMA crops) and makes one-color (pink) pictures of the disks; also saves the cropped data for tuning (results go to the `results` branch).
 on:
   workflow_dispatch:
     inputs:
       program:
-        description: "dsharp, exoalma, gmaur or hltau"
+        description: "dsharp, exoalma, gmaur or hltau; several with spaces between them make one folder"
         default: "dsharp"
       names:
         description: "Space-separated names, underscores for spaces (HTLup, AA_Tau, ...); empty = all of the program"
         default: ""
+      exoalma_from:
+        description: "Results folder whose saved exoALMA crops are redrawn; empty = download from Harvard Dataverse"
+        default: "run-40326046564"
       black_sigma:
         description: "Noise levels taken as black"
         default: "1.0"
@@ -34,7 +37,8 @@ jobs:
     env:
       CONTACT_INFO: ${{ secrets.CONTACT_INFO }}
       NAMES: ${{ inputs.names }}
-      PROGRAM: ${{ inputs.program }}
+      PROGRAMS: ${{ inputs.program }}
+      EXOALMA_FROM: ${{ inputs.exoalma_from }}
       BLACK_SIGMA: ${{ inputs.black_sigma }}
       SOFT_SIGMA: ${{ inputs.soft_sigma }}
       WHITEN: ${{ inputs.whiten }}
@@ -49,7 +53,17 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p out
-          python -u scripts/alma/disk_picture.py out $PROGRAM $NAMES 2>&1 | tee out/run.log
+          fail=0
+          for p in $PROGRAMS; do
+            saved=""
+            if [ "$p" = exoalma ] && [ -n "$EXOALMA_FROM" ]; then
+              git fetch -q --depth 1 origin results
+              mkdir -p saved && git archive FETCH_HEAD "alma-pictures/$EXOALMA_FROM" | tar -x -C saved
+              saved="saved/alma-pictures/$EXOALMA_FROM"
+            fi
+            SAVED_DIR="$saved" python -u scripts/alma/disk_picture.py out "$p" $NAMES 2>&1 | tee -a out/run.log || fail=1
+          done
+          exit $fail
       - name: Save to the results branch
         if: always()
         run: |

@@ -1,5 +1,5 @@
-# Pictures of protoplanetary disks from the DSHARP continuum images in the ALMA archive, in one color (pink); usage: disk_picture.py OUTDIR [NAME ...]  (no names = all)
-import io, json, os, re, sys, tarfile, time, urllib.request
+# Pictures of protoplanetary disks from the DSHARP continuum images in the ALMA archive, in one color (pink); usage: disk_picture.py OUTDIR [PROGRAM] [NAME ...]  (no names = all)
+import io, json, os, re, sys, tarfile, time, urllib.parse, urllib.request
 import numpy as np
 from astropy.io import fits
 from PIL import Image, ImageDraw, ImageFont
@@ -16,10 +16,14 @@ HLTAU = {"HL Tau band 3": "HLTauBand3/HLTau_Band3_ReferenceImages.tgz", "HL Tau 
          "HL Tau band 7": "HLTauBand7/HLTau_Band7_ReferenceImages.tgz"}
 CREDITS = {
     "dsharp": "DSHARP large program image (Andrews et al. 2018, ApJL 869, L41), ALMA (ESO/NAOJ/NRAO)",
-    "exoalma": "exoALMA large program image (exoALMA I and II papers; data CC0 on Harvard Dataverse, doi:10.7910/DVN/6HWZWA), ALMA (ESO/NAOJ/NRAO)",
-    "gmaur": "Data from 'A multi-frequency ALMA characterization of substructures in the GM Aur protoplanetary disk' (Zenodo doi:10.5281/zenodo.3628656, CC BY 4.0), ALMA (ESO/NAOJ/NRAO)",
+    "exoalma": "exoALMA large program image (Teague et al. 2025, Loomis et al. 2025; data CC0 on Harvard Dataverse, doi:10.7910/DVN/6HWZWA), ALMA (ESO/NAOJ/NRAO)",
+    "gmaur": "Huang et al. 2020, data from 'A multi-frequency ALMA characterization of substructures in the GM Aur protoplanetary disk' (Zenodo doi:10.5281/zenodo.3628656, CC BY 4.0), ALMA (ESO/NAOJ/NRAO)",
     "hltau": "ADS/JAO.ALMA#2011.0.00015.SV, ALMA Partnership et al. 2015 (ApJL, HL Tau long baseline campaign), ALMA (ESO/NAOJ/NRAO)",
 }
+# Mean continuum frequencies for images whose header gives a line instead (exoALMA: Curone et al. 2025; GM Aur: the header's own frequency axis).
+FREQ = {**{n: 331.57e9 for n in EXOALMA}, "GM Aur band 6": 260.745e9, "GM Aur band 4": 144.988e9}
+SAVED = os.environ.get("SAVED_DIR", "")   # a results folder whose saved crops are redrawn instead of downloading
+FAILS = {}   # failed requests by host
 UA = os.environ.get("CONTACT_INFO") or "CONTACT-INFO"
 PINK = np.array([0xFA, 0x19, 0x91]) / 255.0   # her favorite pink, #fa1991
 WORK = os.environ.get("WORK_DIR", "work")
@@ -40,16 +44,17 @@ def log(msg):
     print(f"[{time.time() - T0:6.0f}s] {msg}", flush=True)
 
 
-# Reads a URL with up to 4 tries; returns the bytes.
+# Reads a URL and returns the bytes; a host that failed three times in one run is not asked again.
 def get_bytes(url, timeout=300):
-    last = None
-    for attempt in range(1, 5):
+    host, last = urllib.parse.urlparse(url).netloc, "stopped after three failed requests"
+    while FAILS.get(host, 0) < 3:
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(5 * attempt)
+            FAILS[host] = FAILS.get(host, 0) + 1
+            time.sleep(5 * FAILS[host])
     raise RuntimeError(f"{url}: {str(last)[:160]}")
 
 
@@ -104,14 +109,25 @@ def load(path, name):
         data = data[:, ::-1]   # east to the left
     data = data[::-1]   # first row at the bottom in FITS; north up on screen
     freq = 0.0
-    for key in ("RESTFRQ", "CRVAL3", "CRVAL4"):
+    for key in ("CRVAL3", "CRVAL4", "RESTFRQ"):   # the frequency axis first: RESTFRQ is often just a spectral line near the band
         v = float(head.get(key, 0) or 0)
         if v > 1e9:
             freq = v
             break
     info = {"pixel_arcsec": pix, "bmaj_arcsec": float(head.get("BMAJ", 0) or 0) * 3600.0, "bmin_arcsec": float(head.get("BMIN", 0) or 0) * 3600.0, "bpa_deg": float(head.get("BPA", 0) or 0),
-            "object": str(head.get("OBJECT", name)), "frequency_hz": freq, "bunit": str(head.get("BUNIT", ""))}
+            "object": str(head.get("OBJECT", name)), "frequency_hz": FREQ.get(name, freq), "header_rest_hz": float(head.get("RESTFRQ", 0) or 0), "bunit": str(head.get("BUNIT", ""))}
     return np.nan_to_num(data), info
+
+
+# The saved crops of an earlier run as (stem, crop, info, noise), with the pixel size and frequency put right.
+def load_saved(names):
+    for name in names:
+        stem = re.sub(r"[^A-Za-z0-9+]+", "-", name).strip("-")
+        z = np.load(os.path.join(SAVED, "samples", f"{stem}.npz"))
+        info = json.loads(str(z["info"]))
+        info["pixel_arcsec"] *= int(z["binned"])
+        info["frequency_hz"] = FREQ.get(name, info["frequency_hz"])
+        yield name, stem, z["data"], info, float(z["sigma"])
 
 
 # Noise level from the outer ring of the image, where there is no disk; robust against stray bright pixels.
@@ -179,6 +195,15 @@ def font(size):
         return ImageFont.load_default()
 
 
+# The beam as a white ellipse on a square mask: full widths in pixels, long axis turned east of north.
+def beam_mask(major, minor, angle):
+    n, over = int(np.ceil(major)) + 4, 8
+    big = Image.new("L", (n * over, n * over), 0)
+    c, x, y = n * over / 2.0, major * over / 2.0, minor * over / 2.0
+    ImageDraw.Draw(big).ellipse([c - x, c - y, c + x, c + y], fill=255)
+    return big.rotate(angle - 90, resample=Image.BICUBIC).resize((n, n), Image.LANCZOS)   # the ellipse starts with its long axis horizontal
+
+
 # The picture with the beam in the lower left, a scale bar in the lower right and a title and credit bar.
 def make_picture(a, info, name, sigma):
     t = stretch(a, sigma)
@@ -188,16 +213,11 @@ def make_picture(a, info, name, sigma):
     if k > 1:
         img = img.resize((int(w * k), int(h * k)), Image.LANCZOS)
         w, h = img.size
-    scale = k * info["pixel_arcsec"]
+    scale = info["pixel_arcsec"] / k   # arcsec per pixel of the finished picture
     d = ImageDraw.Draw(img)
     pad = max(18, w // 30)
-    bmaj, bmin = info["bmaj_arcsec"] / scale, info["bmin_arcsec"] / scale
-    if bmaj > 0:
-        ell = Image.new("L", (int(bmaj * 2 + 6), int(bmaj * 2 + 6)), 0)
-        e = ImageDraw.Draw(ell)
-        c = ell.size[0] / 2.0
-        e.ellipse([c - bmaj, c - bmin, c + bmaj, c + bmin], fill=255)
-        ell = ell.rotate(info["bpa_deg"] - 90, resample=Image.BICUBIC)   # BPA is east of north; the drawn ellipse starts with its long axis horizontal
+    if info["bmaj_arcsec"] > 0:
+        ell = beam_mask(info["bmaj_arcsec"] / scale, info["bmin_arcsec"] / scale, info["bpa_deg"])
         img.paste((255, 255, 255), (pad, h - pad - ell.size[1]), ell)
     bar = nice_bar(w * scale)
     bx1, by = w - pad, h - pad
@@ -237,7 +257,15 @@ def main():
     os.makedirs(os.path.join(out, "samples"), exist_ok=True)
     names = [a.replace("_", " ") if PROGRAM != "dsharp" else a for a in args] or all_names(PROGRAM)
     log(f"{PROGRAM}: {len(names)} disks: {names}")
-    recipes = []
+    listing = os.path.join(out, "recipes.json")
+    recipes = json.load(open(listing)) if os.path.exists(listing) else []   # several programs can share one folder
+    before = len(recipes)
+    if SAVED:
+        for name, stem, crop, info, sigma in load_saved(names):
+            make_picture(crop, info, PRETTY.get(name, name), sigma).save(os.path.join(out, f"{stem}-pink.jpg"), quality=92)
+            recipes.append({"name": name, "program": PROGRAM, "file": f"{os.path.basename(SAVED)}/samples/{stem}.npz", "sigma_jy_beam": sigma, "peak_over_sigma": float(crop.max() / sigma), "crop_px": [crop.shape[1], crop.shape[0]], "info": info})
+            log(f"{stem}: redrawn from the saved crop, {info['frequency_hz'] / 1e9:.1f} GHz")
+        names = []
     for name in names:
         try:
             for path in fetch(PROGRAM, name):
@@ -254,13 +282,13 @@ def main():
                 np.savez_compressed(os.path.join(out, "samples", f"{stem}.npz"), data=small.astype(np.float32), binned=int(small is not crop) + 1, sigma=sigma, info=json.dumps(info))
                 make_picture(crop, info, PRETTY.get(name, name), sigma).save(os.path.join(out, f"{stem}-pink.jpg"), quality=92)
                 recipes.append({"name": name, "program": PROGRAM, "file": os.path.basename(path), "sigma_jy_beam": sigma, "peak_over_sigma": float(crop.max() / sigma), "crop_px": [x1 - x0, y1 - y0], "info": info})
-                log(f"{stem}: peak {crop.max() / sigma:.0f} sigma, crop {x1 - x0}x{y1 - y0} px at {info['pixel_arcsec'] * 1000:.1f} mas/px")
+                log(f"{stem}: peak {crop.max() / sigma:.0f} sigma, crop {x1 - x0}x{y1 - y0} px at {info['pixel_arcsec'] * 1000:.1f} mas/px, {info['frequency_hz'] / 1e9:.1f} GHz (header line {info['header_rest_hz'] / 1e9:.1f} GHz)")
                 os.remove(path)
         except Exception as e:  # noqa: BLE001
             log(f"{name} failed: {e}")
-    json.dump(recipes, open(os.path.join(out, "recipes.json"), "w"), indent=1)
-    log(f"done: {len(recipes)} pictures")
-    if not recipes:
+    json.dump(recipes, open(listing, "w"), indent=1)
+    log(f"done: {len(recipes) - before} pictures")
+    if len(recipes) == before:
         sys.exit(1)
 
 
