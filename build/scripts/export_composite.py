@@ -755,12 +755,25 @@ def roman_star_arc(a, x, y, r):
     return a
 
 
+def chip_level(piece, box, soft=3):
+    # WFPC2's small sharp chip sits at a slightly different sky level than its three wide chips; takes the measured step off inside its box (grid x0, x1, y0, y1, step), eased in over a few pixels.
+    if not box:
+        return piece
+    y0, x0, c = piece
+    yy, xx = np.mgrid[y0:y0 + c.shape[0], x0:x0 + c.shape[1]]
+    inside = (xx >= box[0]) & (xx < box[1]) & (yy >= box[2]) & (yy < box[3])
+    print(f"  took a sky step of {box[4]:.3g} off the sharp chip", flush=True)
+    return y0, x0, (c - box[4] * gaussian_filter(inside.astype(np.float32), soft)).astype(np.float32)
+
+
 def combine(src, i, partdir):
     lay = src["layers"][i]
     # "part" names the saved piece file when the layer list has changed since the download
     pieces, ids, shape, _ = load_pieces(os.path.join(partdir, f"{lay.get('part', i)}.npz"))
     print(f"== layer {i}: {lay['label']} from {len(pieces)} pieces", flush=True)
     if lay["mission"] == "HST":
+        lb = (lay.get("hubble") or {}).get("level_box") or {}
+        pieces = [chip_level(p, next((v for k, v in lb.items() if n.startswith(k)), None)) for p, n in zip(pieces, ids)]
         if src.get("hubble", {}).get("trail_pieces"):
             pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
         a = level_pieces(pieces, shape)
@@ -1019,6 +1032,9 @@ def build(cfg_path, partdir, outdir):
     if src.get("roman", {}).get("fill_holes"):
         raw = roman_fill_holes(raw, src)
     cover = np.all([np.isfinite(a) for a in raw], axis=0)
+    if src.get("edge_trim"):
+        # keeps the crop this many pixels clear of the noisy outermost rows of any picture
+        cover &= binary_erosion(binary_closing(cover, iterations=12, border_value=0) | cover, iterations=src["edge_trim"])
     focus = None
     if src.get("focus"):
         fx, fy = g.all_world2pix([[src["focus"]["ra"], src["focus"]["dec"]]], 0)[0]
