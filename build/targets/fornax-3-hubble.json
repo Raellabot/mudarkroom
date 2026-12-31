@@ -15,24 +15,22 @@
   "missions": [
     "Hubble"
   ],
-  "story": "John Herschel spotted this ball of stars in 1835, more than a century before anyone noticed the faint galaxy it lives in: Harlow Shapley found the Fornax Dwarf in 1938. Astronomers using Hubble estimate that about 60 percent of the cluster's stars belong to a second generation, rich in nitrogen, much like the globular clusters of the Milky Way.",
+  "story": "John Herschel spotted this ball of stars in 1835, more than a century before anyone noticed the faint galaxy it lives in: Harlow Shapley found the Fornax Dwarf in 1938. Astronomers using Hubble estimate that about 60 percent of the cluster's stars belong to a second generation, rich in nitrogen, much like the globular clusters of the Milky Way. In the lower right corner, where Hubble's green and near-infrared pictures stop, the colors are worked out from its ultraviolet and infrared ones.",
   "source": {
     "kind": "composite",
     "center": [
-      39.955,
-      -34.253
+      39.9508,
+      -34.2572
     ],
     "size_px": [
-      3200,
-      3200
+      4200,
+      4200
     ],
     "arcsec_per_pixel": 0.04,
-    "roll": -11.3,
     "focus": {
       "name": "Fornax 3",
       "ra": 39.9508,
-      "dec": -34.2572,
-      "middle": 0.44
+      "dec": -34.2572
     },
     "hubble": {
       "program": "13295",
@@ -53,13 +51,33 @@
             "18123"
           ],
           "instrument": "WFC3/UVIS",
-          "product_match": "^hst_(13295_(03|53)|18123_07)_wfc3_uvis_f343n_.*_drc\\.fits$",
+          "product_match": "^hst_(13295_(03|53)|18123_(07|15))_wfc3_uvis_f343n_.*_drc\\.fits$",
           "nudge": {
             "hst_13295_03": [
               18.8,
               2.47
+            ],
+            "hst_18123_15": [
+              -4.3,
+              -3.95
             ]
+          },
+          "backup": [
+            "hst_18123_15"
+          ],
+          "gain": {
+            "hst_13295_53": 0.78,
+            "hst_18123_07": 0.8,
+            "hst_18123_15": 0.72
+          },
+          "weight": {
+            "hst_13295_03": 4
           }
+        },
+        "blur": 1.2,
+        "quiet_sky": {
+          "lo": 4,
+          "hi": 7
         }
       },
       {
@@ -75,30 +93,68 @@
             "8095"
           ],
           "instrument": "WFPC2/PC",
-          "product_match": "^hst_.*_wfpc2_pc_f555w_.*_drz\\.fits$",
+          "product_match": "^hst_(5917|8095)_.*_wfpc2_pc_f555w_.*_drz\\.fits$",
           "nudge": {
-            "hst_": [
+            "hst_5917": [
+              -0.44,
+              -0.32
+            ],
+            "hst_8095": [
               -0.44,
               -0.32
             ]
           },
           "level_box": {
             "hst_8095": [
-              1550,
-              3300,
+              1670,
+              4200,
               -100,
-              1612,
-              5.4e-05
+              2422,
+              2.9e-05
             ],
             "hst_5917": [
-              1561,
-              3300,
+              1681,
+              4200,
               -100,
-              1610,
-              0.000182
+              2420,
+              7.8e-05
             ]
+          },
+          "drop_box": {
+            "hst_8095": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
+            ],
+            "hst_5917": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
+            ]
+          },
+          "gain": {
+            "hst_8095": 1.067
           }
-        }
+        },
+        "quiet_sky": {}
       },
       {
         "mission": "HST",
@@ -119,17 +175,48 @@
           },
           "level_box": {
             "hst_5917": [
-              1561,
-              3300,
+              1681,
+              4200,
               -100,
-              1611,
-              0.00013
+              2421,
+              6.6e-05
+            ]
+          },
+          "drop_box": {
+            "hst_5917": [
+              [
+                1685,
+                1815,
+                -100,
+                1580
+              ],
+              [
+                2515,
+                4200,
+                2330,
+                2425
+              ]
             ]
           }
-        }
+        },
+        "quiet_sky": {}
+      },
+      {
+        "mission": "HST",
+        "instrument": "WFC3/IR",
+        "label": "F160W",
+        "filter": "F160W",
+        "center_nm": 1536.9,
+        "primary_source": "https://mast.stsci.edu",
+        "hubble": {
+          "program": "13691",
+          "instrument": "WFC3/IR",
+          "product_match": "^hst_13691_.*_wfc3_ir_f160w_.*_drz\\.fits$"
+        },
+        "helper": true
       }
     ],
-    "credit": "Data: NASA, ESA, STScI (Hubble, programs 13295, S. Larsen et al., 18123, A. Milone et al., 5917, R. Zinn et al., and 8095, R. Ibata et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
+    "credit": "Data: NASA, ESA, STScI (Hubble, programs 13295, S. Larsen et al., 18123, A. Milone et al., 5917, R. Zinn et al., 8095, R. Ibata et al., and 13691, W. Freedman et al.). Developed by RRR + Claude. Not made or endorsed by NASA, ESA or STScI.",
     "sources": [
       {
         "name": "MAST, the Mikulski Archive for Space Telescopes (Hubble)",
@@ -144,7 +231,57 @@
         "url": "https://esahubble.org/news/heic1425/"
       }
     ],
-    "edge_trim": 24,
+    "roll": -11.3,
+    "pan_fill": [
+      {
+        "layer": "F814W",
+        "from": "F160W",
+        "sharp": [
+          "F555W",
+          "F343N"
+        ],
+        "sigma": 2.2,
+        "gain": 0.0021
+      }
+    ],
+    "mix_fill": [
+      {
+        "layer": "F555W",
+        "from": [
+          "F343N",
+          "F814W"
+        ]
+      }
+    ],
+    "lone_hits": [
+      {
+        "layer": "F343N",
+        "against": [
+          "F555W",
+          "F814W",
+          "F160W"
+        ],
+        "k": 4,
+        "quiet": 3,
+        "excess": 4
+      }
+    ],
+    "even_zones": [
+      {
+        "layer": "F814W",
+        "against": "F160W"
+      },
+      {
+        "layer": "F555W",
+        "against": "F160W"
+      }
+    ],
+    "frame": [
+      16,
+      3230,
+      976,
+      4184
+    ],
     "extra_preset": {
       "id": "blue-white",
       "name": "Blue-white",
@@ -155,12 +292,13 @@
         "F814W": "#ff1a1a"
       },
       "weights": {
-        "F343N": 0.9,
+        "F343N": 0.95,
         "F555W": 0.8,
-        "F814W": 1.1
+        "F814W": 1.0
       },
-      "black_point": 50,
-      "stretch": 0.03,
+      "black_point": 45,
+      "white_point": 55,
+      "stretch": 0.45,
       "saturation": 1.1
     }
   },

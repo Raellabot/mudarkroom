@@ -797,7 +797,7 @@ def blur_known(a, sigma):
     return np.where(fin, v, np.nan).astype(np.float32)
 
 
-def quiet_sky(a, k=64, smooth=3.0, lo=1.5, hi=3.5):
+def quiet_sky(a, k=64, smooth=4.0, lo=3.0, hi=5.5):
     # Between the stars, where light sits within the noise, the picture is smoothed more; stars keep their sharpness. The noise is measured block by block, since shallower corners are noisier.
     fin = np.isfinite(a)
     f = np.where(fin, a, 0)
@@ -809,7 +809,17 @@ def quiet_sky(a, k=64, smooth=3.0, lo=1.5, hi=3.5):
     sky = grow_blocks(median_filter(np.nan_to_num(block_median(a, k), nan=float(np.nanmedian(a))), size=3), k, a.shape)
     near = blur_known(a, 1.2)
     w = np.clip((maximum_filter(np.nan_to_num((near - np.minimum(sky, b)) / noise), size=3) - lo) / (hi - lo), 0, 1)
-    w = gaussian_filter(w.astype(np.float32), 0.8)
+    # the smoothed sky leaves the stars out, or their light would spill into a faint ring around each one
+    star = maximum_filter(w, size=5) > 0.02
+    b2 = np.where(star | ~fin, np.nan, a)
+    for sig in (smooth, 2 * smooth, 4 * smooth):
+        cover = gaussian_filter((~star & fin).astype(np.float32), sig)
+        with np.errstate(all="ignore"):
+            v = gaussian_filter(np.where(star | ~fin, 0, a), sig) / np.maximum(cover, 1e-6)
+        fill = ~np.isfinite(b2) if sig > smooth else np.ones(a.shape, bool)
+        b2 = np.where(fill, np.where(cover > 0.05, v, np.nan), b2)
+    b = np.where(np.isfinite(b2), b2, b)
+    w = gaussian_filter(maximum_filter(w, size=3).astype(np.float32), 1.0)
     return np.where(fin, w * f + (1 - w) * np.nan_to_num(b), np.nan).astype(np.float32)
 
 
@@ -839,50 +849,124 @@ def feather(a, b, soft=8):
     return np.where(np.isfinite(a) | np.isfinite(b), out, np.nan).astype(np.float32)
 
 
-def join_backup(a, piece, shape):
+ZONES = {}
+
+
+def join_backup(a, piece, shape, zone=None):
     # A shallower picture in the same filter, used only where the deeper ones have no data.
     y0, x0, c = piece
     b = np.full(shape, np.nan, np.float32)
     b[y0:y0 + c.shape[0], x0:x0 + c.shape[1]] = c
-    b = np.where(binary_erosion(np.isfinite(b), iterations=3), b, np.nan)
+    b = np.where(binary_erosion(np.isfinite(b), iterations=6), b, np.nan)
+    a = np.where(binary_erosion(np.isfinite(a), iterations=20, border_value=1), a, np.nan)
+    if zone is not None:
+        zone[~np.isfinite(a) & np.isfinite(b)] = zone.max() + 1
     gain, off = match_light(b, a, 1.0)
     print(f"  backup picture scaled by {gain:.3g} fills {(np.isfinite(b) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid", flush=True)
     return feather(a, gain * b + off)
 
 
-def pan_fill(raw, src):
-    # Fills one filter's missing corner from a helper filter that saw it: the helper gives each star's light, and a sharper filter there gives the fine detail (its own picture divided by itself blurred to the helper's sharpness).
+def even_zones(a, ref, zone, k=50):
+    # Each source picture (and each camera chip) carries its own sky level; compares the light between the stars with one unbroken reference picture, block by block, and takes out the difference inside each zone separately so no seam is smeared.
+    lo = lambda q: np.nanpercentile(q[:q.shape[0] // k * k, :q.shape[1] // k * k].reshape(q.shape[0] // k, k, q.shape[1] // k, k).transpose(0, 2, 1, 3).reshape(q.shape[0] // k, q.shape[1] // k, -1), 35, axis=2)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        r = lo(ref)
+        blocks = [lo(np.where(zone == z, a, np.nan)) for z in range(zone.max() + 1)]
+        full = [np.isfinite(np.where(zone == z, a, np.nan))[:a.shape[0] // k * k, :a.shape[1] // k * k].reshape(a.shape[0] // k, k, a.shape[1] // k, k).mean(axis=(1, 3)) for z in range(zone.max() + 1)]
+    b0 = np.where(full[0] > 0.9, blocks[0], np.nan)
+    m = np.isfinite(b0) & np.isfinite(r)
+    use = np.ones(m.sum(), bool)
+    for _ in range(8):
+        p = np.polyfit(r[m][use], b0[m][use], 1)
+        d = b0[m] - np.polyval(p, r[m])
+        use = np.abs(d) < 3 * 1.4826 * np.median(np.abs(d[use]))
+    out = a.copy()
+    for z, (b, f) in enumerate(zip(blocks, full)):
+        d = np.where((f > 0.3) & np.isfinite(r), b - np.polyval(p, r), np.nan)
+        if not np.isfinite(d).any():
+            continue
+        med = float(np.nanmedian(d))
+        spread = 1.4826 * float(np.nanmedian(np.abs(d - med))) + 1e-12
+        d = np.where(np.abs(d - med) < 4 * spread, d, np.nan)
+        sm = blur_known(d, 2.5)
+        have = np.isfinite(sm)
+        near = distance_transform_edt(~have, return_distances=False, return_indices=True)
+        sm = sm[tuple(near)]
+        sel = zone == z
+        out[sel] -= grow_blocks(sm, k, a.shape)[sel]
+        print(f"  zone {z}: sky off by {med:.3g}, evened out", flush=True)
+    return out
+
+
+def fill_layers(raw, src):
+    # Joins a wide field from pictures that don't all reach the same corners; each step is named in the subject's config.
     lab = [l["label"] for l in src["layers"]]
+    for f in src.get("lone_hits", []):
+        # cosmic-ray hits: sharp spikes in one filter with nothing there in the filters it is checked against
+        i = lab.index(f["layer"])
+        o = [lab.index(x) for x in f["against"]]
+        a = raw[i]
+        z = lambda q, n: (np.nan_to_num(q) - median_filter(np.nan_to_num(q), size=5)) / n
+        nz = [1.4826 * np.nanmedian(np.abs(raw[j] - blur_known(raw[j], 2))) for j in o]
+        quiet = np.all([maximum_filter(gaussian_filter(z(raw[j], n), 0.7), size=3) < f.get("quiet", 3) for j, n in zip(o, nz)], axis=0) & np.isfinite(raw[o[-1]])
+        k = 64
+        nb = block_median(np.abs(a - blur_known(a, 2)), k) * 1.4826
+        nb = median_filter(np.where(np.isfinite(nb), nb, np.nanmedian(nb)), size=5)
+        spike = z(a, np.maximum(grow_blocks(nb, k, a.shape), 1e-12)) > f.get("k", 4)
+        # nor can a real star be far brighter in this filter, next to the first one it is checked against, than the bluest stars are
+        v = raw[o[0]] - np.nanpercentile(raw[o[0]], 30)
+        near = maximum_filter(np.nan_to_num(gaussian_filter(np.nan_to_num(v), 0.8)), size=5)
+        u = np.nan_to_num(a) - np.nanpercentile(a, 30)
+        stars = np.isfinite(v) & (near > np.percentile(near, 99)) & np.isfinite(a)
+        top = float(np.percentile(u[stars] / near[stars], 99.5))
+        hit = spike & (quiet | (np.isfinite(raw[o[0]]) & (u > f.get("excess", 1.5) * top * near)))
+        hit = binary_dilation(hit, iterations=2) & np.isfinite(a)
+        raw[i] = np.where(hit, np.nan_to_num(blur_known(np.where(hit, np.nan, a), 3)), a).astype(np.float32)
+        print(f"{f['layer']}: took out cosmic-ray hits at {hit.mean() * 100:.2f}% of the pixels", flush=True)
+    for l in src["layers"]:
+        if l.get("blur"):
+            raw[lab.index(l["label"])] = blur_known(raw[lab.index(l["label"])], l["blur"])
+    for f in src.get("even_zones", []):
+        i = lab.index(f["layer"])
+        print(f"{f['layer']}: evening out the sky against {f['against']}", flush=True)
+        raw[i] = even_zones(raw[i], raw[lab.index(f["against"])], ZONES[f["layer"]])
+    for l in src["layers"]:
+        if l.get("quiet_sky") is not None:
+            raw[lab.index(l["label"])] = quiet_sky(raw[lab.index(l["label"])], **l["quiet_sky"])
+    base = {}
     for f in src.get("pan_fill", []):
+        # one filter's missing corner, from a helper filter that saw it: the helper gives each star's light, and a sharper filter there gives the fine detail (its own picture divided by itself blurred to the helper's sharpness)
         i, h = lab.index(f["layer"]), lab.index(f["from"])
-        a, b = raw[i], raw[h]
+        a = np.where(binary_erosion(np.isfinite(raw[i]), iterations=20, border_value=1), raw[i], np.nan)
+        b = raw[h]
         gain, off = match_light(b, a, f.get("gain"))
         b = gain * b + off
-        det = np.ones_like(b)
+        det = np.full(b.shape, np.nan, np.float32)
         for s in f["sharp"]:
             c = raw[lab.index(s)]
+            c = np.where(binary_erosion(np.isfinite(c), iterations=20, border_value=1), c, np.nan)
             low = blur_known(c, f["sigma"])
             sky = np.nanpercentile(low, 30)
-            noise = 1.4826 * np.nanmedian(np.abs(c - low))
-            q = (np.clip(c - sky, 0, None) + f.get("floor", 4) * noise) / (np.clip(low - sky, 0, None) + f.get("floor", 4) * noise)
-            det = np.where(np.isfinite(det) & (det != 1), det, q)
+            soft = f.get("floor", 4) * 1.4826 * np.nanmedian(np.abs(c - low))
+            q = (np.clip(c - sky, 0, None) + soft) / (np.clip(low - sky, 0, None) + soft)
+            det = np.where(np.isfinite(det), det, q)
         sb = np.nanpercentile(b, 30)
-        est = np.where(np.isfinite(det), sb + (b - sb) * det, np.nan)
+        est = np.where(np.isfinite(b), sb + (b - sb) * np.nan_to_num(det, nan=1.0), np.nan)
         print(f"{f['layer']}: {(np.isfinite(est) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid filled from {f['from']} (scale {gain:.3g})", flush=True)
         raw[i] = feather(a, est)
     for f in src.get("mix_fill", []):
-        # a patch that no picture in this filter reached is estimated from the two filters on either side of it, fitted where all three have data
+        # a patch that no picture in this filter reached, estimated from the filters on either side of it, fitted on stars where all three have data
         i, j, k = lab.index(f["layer"]), *[lab.index(x) for x in f["from"]]
-        a, b, c = raw[i], raw[j], raw[k]
-        m = np.isfinite(a) & np.isfinite(b) & np.isfinite(c)
-        A = np.stack([b[m][::5], c[m][::5], np.ones(m.sum())[::5]], axis=1)
-        v, keep = a[m][::5], np.ones(A.shape[0], bool)
-        for _ in range(8):
-            p = np.linalg.lstsq(A[keep], v[keep], rcond=None)[0]
-            r = np.abs(v - A @ p)
-            keep = r < np.percentile(r, 99)
-        est = p[0] * b + p[1] * c + p[2]
-        print(f"{f['layer']}: {(np.isfinite(est) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid estimated from {f['from'][0]} and {f['from'][1]}", flush=True)
+        a = np.where(binary_erosion(np.isfinite(raw[i]), iterations=20, border_value=1), raw[i], np.nan)
+        sky = [np.nanpercentile(raw[q], 30) for q in (i, j, k)]
+        v, b, c = [blur_known(q, 1.5) - t for q, t in zip((a, raw[j], raw[k]), sky)]
+        m = np.isfinite(v) & np.isfinite(b) & np.isfinite(c)
+        m &= v > np.nanpercentile(v, 95)
+        w = 1 / np.sqrt(v[m])
+        p = np.linalg.lstsq(np.stack([b[m] * w, c[m] * w], axis=1), v[m] * w, rcond=None)[0]
+        est = np.maximum(p[0], 0) * (raw[j] - sky[1]) + np.maximum(p[1], 0) * (raw[k] - sky[2]) + sky[0]
+        print(f"{f['layer']}: {(np.isfinite(est) & ~np.isfinite(a)).mean() * 100:.1f}% of the grid estimated as {p[0]:.3g} x {f['from'][0]} + {p[1]:.3g} x {f['from'][1]}", flush=True)
         raw[i] = feather(a, est)
     return raw
 
@@ -907,10 +991,12 @@ def combine(src, i, partdir):
         if src.get("hubble", {}).get("trail_pieces"):
             pieces = destreak_pieces(pieces, ids, (lay.get("hubble") or {}).get("trail_angle"))
         a = level_pieces(pieces, shape, weights=wt)
+        zone = np.zeros(shape, np.uint8)
+        for b in list(lb.values())[:1]:
+            zone[max(b[2], 0):b[3], max(b[0], 0):b[1]] = 1
         for p in spare:
-            a = join_backup(a, p, shape)
-        if lay.get("blur"):
-            a = blur_known(a, lay["blur"])
+            a = join_backup(a, p, shape, zone)
+        ZONES[lay["label"]] = zone
         rs = (lay.get("hubble") or {}).get("round_stars") or src.get("hubble", {}).get("round_stars")
         if rs:
             g, _ = grid_wcs(src)
@@ -1138,11 +1224,10 @@ def build(cfg_path, partdir, outdir):
         c = lay["center_nm"]
         chosen.append({"obs_collection": lay["mission"], "filters": lay["label"], "instrument_name": lay["instrument"], "em_min": c, "em_max": c,
                        "obs_id": ids[0] if ids else lay["label"], "tiles": [{"obs_id": t} for t in ids], "t_exptime": None})
-    for i, l in enumerate(src["layers"]):
-        if l.get("quiet_sky"):
-            raw[i] = quiet_sky(raw[i], **l["quiet_sky"])
+    if os.environ.get("SAVE_RAW"):
+        np.savez(os.environ["SAVE_RAW"], *raw, **{"z_" + k: v for k, v in ZONES.items()})
     if src.get("pan_fill") or src.get("mix_fill"):
-        raw = pan_fill(raw, src)
+        raw = fill_layers(raw, src)
     keep = [i for i, l in enumerate(src["layers"]) if not l.get("helper")]
     if len(keep) < len(raw):
         # a helper layer only fills others in; it is not a layer of the finished subject
@@ -1186,6 +1271,9 @@ def build(cfg_path, partdir, outdir):
         print(f"keeping {src['focus'].get('name', 'the focus')} near the middle (grid x {fx:.0f}, y {fy:.0f})", flush=True)
     # box_aspect lets a tall or wide subject pick a crop shape outside the near-square default (width over height, min and max)
     y0, y1, x0, x1 = best_box(cover, aspect=tuple(src.get("box_aspect", (0.75, 1.34))), focus=focus, middle=src.get("focus", {}).get("middle", 0.3))
+    if src.get("frame"):
+        # a frame chosen by eye, in grid pixels
+        x0, x1, y0, y1 = src["frame"]
     if src.get("box_arcsec"):
         # a fixed crop in arcseconds around the focus or grid center, keeping places a layer doesn't reach as empty (black) sky
         bw, bh = [int(round(v / src["arcsec_per_pixel"])) for v in src["box_arcsec"]]
