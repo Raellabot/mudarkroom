@@ -2,7 +2,6 @@
 # usage: originals.py OUT_DIR RELEASE SOURCE THREADS [NUMBER ...]
 import concurrent.futures as cf, csv, io, json, os, re, subprocess, sys, tarfile, threading, time, urllib.error, urllib.request, zipfile
 import numpy as np
-from PIL import Image
 sys.path.insert(0, "build/scripts/planets")
 import frames
 
@@ -23,6 +22,29 @@ def fetch(url):
             time.sleep(8 * (i + 1))
 
 
+# Every picture in a FITS file, axes as stored.
+def hdus(b):
+    pos, out = 0, []
+    while pos < len(b):
+        h, n = {}, 0
+        while True:
+            c = b[pos + n * 80:pos + n * 80 + 80].decode("latin1")
+            n += 1
+            if c[:8].strip() == "END":
+                break
+            if c[8:10] == "= ":
+                h[c[:8].strip()] = c[10:].split("/")[0].strip().strip("'").strip()
+        pos += -(-n * 80 // 2880) * 2880
+        dims = [int(h[f"NAXIS{i}"]) for i in range(1, int(h.get("NAXIS", 0)) + 1)]
+        size = int(np.prod(dims)) if dims else 0
+        if size:
+            dt = np.dtype({8: "u1", 16: ">i2", 32: ">i4", -32: ">f4", -64: ">f8"}[int(h["BITPIX"])])
+            x = np.frombuffer(b, dtype=dt, count=size, offset=pos).reshape(dims[::-1])
+            out.append(x.astype(np.float32) * float(h.get("BSCALE", 1)) + float(h.get("BZERO", 0)))
+        pos += -(-size * abs(int(h["BITPIX"])) // 8 // 2880) * 2880
+    return out
+
+
 # The picture, its label and the names of the files that came with it; rows are kept in the file's own order.
 def parse(src, b):
     if src == "voyager":
@@ -35,8 +57,11 @@ def parse(src, b):
     data = z.read(img)
     text = z.read(lbl).decode("latin1") if lbl else data[:200000].decode("latin1")
     text = text[:text.find("\nEND\r") + 5] if "\nEND\r" in text else text[:60000]
-    if img.upper().endswith(("PNG", "TIF")):
-        x = np.asarray(Image.open(io.BytesIO(data)))
+    if src == "vmc":   # color layers first, then the camera's own 8-bit picture, where 255 is overexposed; the last layer kept here is that one
+        color, raw = hdus(data)[:2]
+        color = color if color.shape[0] == 3 else np.moveaxis(color, int(np.argmin(color.shape)), 0)
+        raw = np.squeeze(raw)
+        x = np.concatenate([color, raw[None]]).astype(np.float32)
     else:
         x = frames.pds3(data, text if lbl else None)
     return x, ~np.isfinite(x), text, names
@@ -61,7 +86,12 @@ def one(row):
         return row, None, repr(e)[:300]
 
 
-def main(out, release, src, threads, *only):
+def main(out, release, srcs, threads, *only):
+    for src in srcs.split(","):   # one camera after the other
+        collect(out, release, src, threads, *only)
+
+
+def collect(out, release, src, threads, *only):
     start = next((int(a[1:]) for a in only if a.startswith("+")), 0)   # +4 starts at the fifth pack
     only = [a for a in only if not a.startswith("+")]
     os.makedirs(out, exist_ok=True)
