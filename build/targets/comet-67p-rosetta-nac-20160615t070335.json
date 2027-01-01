@@ -1,0 +1,89 @@
+{
+  "id": "comet-67p-rosetta-nac-20160615t070335",
+  "name": "The Surface of Comet 67P from Rosetta, June 15, 2016, 07:03 UTC",
+  "blurb": "The surface of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's narrow-angle camera from about 27 kilometers above the surface. One picture through the orange filter, so it is black and white: visible light, centered at 0.65 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 27 kilometers above its surface, 307 days after the comet came closest to the Sun. Each pixel covers about 52 centimeters of ground. The comet was 480 million kilometers from the Sun. Near the Sun, the comet gave off up to 300 kilograms of water vapor and up to 1,000 kilograms of dust every second.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 3.909,
+    "frames": [
+      {
+        "name": "Orange",
+        "format": "zip",
+        "center_nm": 649.2,
+        "exposure_s": 0.095,
+        "flip": true,
+        "cache": "v0449",
+        "obs_id": "N20160615T070208753ID30F22",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT2-67PCHURYUMOV-M30-V4.0:DATA:N20160615T070208753ID30F22.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 27 kilometers above the surface (this frame's own label: 27.5 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT2-67PCHURYUMOV-M30-V4.0:DATA:N20160615T070208753ID30F22.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 52 centimeters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT2-67PCHURYUMOV-M30-V4.0:DATA:N20160615T070208753ID30F22.IMG"
+      },
+      {
+        "text": "480 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT2-67PCHURYUMOV-M30-V4.0:DATA:N20160615T070208753ID30F22.IMG"
+      },
+      {
+        "text": "Near the Sun, the comet gave off up to 300 kilograms of water vapor and up to 1,000 kilograms of dust every second.",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "filter F22, center 649.2 nm",
+        "source": "https://arxiv.org/pdf/1812.09415"
+      }
+    ]
+  }
+}
