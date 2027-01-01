@@ -1,0 +1,91 @@
+{
+  "id": "comet-67p-rosetta-wac-20140905t023021",
+  "name": "Comet 67P from Rosetta, September 5, 2014, 02:30 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's wide-angle camera from about 44 kilometers away. One picture through the orange filter, so it is black and white: visible light, centered at 0.61 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 44 kilometers away, 342 days before the comet came closest to the Sun. Each pixel covers about 4.1 meters at the middle of the comet. The comet was 512 million kilometers from the Sun. The comet goes around the Sun once every 6.5 years.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 19.896,
+    "frames": [
+      {
+        "name": "Orange",
+        "format": "zip",
+        "center_nm": 612.6,
+        "exposure_s": 0.408,
+        "flip": false,
+        "cache": "v0263",
+        "obs_id": "W20140905T022912717ID30F18",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07-V4.0:DATA:W20140905T022912717ID30F18.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 180,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 44 kilometers from the center of the comet (this frame's own label: 44.4 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07-V4.0:DATA:W20140905T022912717ID30F18.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 4.1 meters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07-V4.0:DATA:W20140905T022912717ID30F18.IMG"
+      },
+      {
+        "text": "512 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07-V4.0:DATA:W20140905T022912717ID30F18.IMG"
+      },
+      {
+        "text": "The comet goes around the Sun once every 6.5 years.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "filter F18, center 612.6 nm",
+        "source": "https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/OSIWAC/RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07B-V1.0/DOCUMENT/OSIRIS_SSR/TABLES/TABLE06.ASC"
+      }
+    ]
+  }
+}

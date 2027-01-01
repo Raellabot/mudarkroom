@@ -1,0 +1,91 @@
+{
+  "id": "comet-67p-rosetta-wac-20150111t001240",
+  "name": "Comet 67P from Rosetta, January 11, 2015, 00:12 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's wide-angle camera from about 27 kilometers above the surface. One picture through the orange filter, so it is black and white: visible light, centered at 0.61 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 27 kilometers above its surface, 214 days before the comet came closest to the Sun. Each pixel covers about 2.6 meters of ground. The comet was 385 million kilometers from the Sun. The comet only looks bright here: it is as dark as charcoal and reflects about 4 to 6 percent of the light that falls on it.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 19.896,
+    "frames": [
+      {
+        "name": "Orange",
+        "format": "zip",
+        "center_nm": 612.6,
+        "exposure_s": 1.08,
+        "flip": false,
+        "cache": "v0352",
+        "obs_id": "W20150111T001127855ID30F18",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-ESC1-67PCHURYUMOV-M11-V4.0:DATA:W20150111T001127855ID30F18.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 180,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 4.8,
+    "black": 1,
+    "white": 17
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 27 kilometers above the surface (this frame's own label: 27.0 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-ESC1-67PCHURYUMOV-M11-V4.0:DATA:W20150111T001127855ID30F18.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 2.6 meters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-ESC1-67PCHURYUMOV-M11-V4.0:DATA:W20150111T001127855ID30F18.IMG"
+      },
+      {
+        "text": "385 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSIWAC-3-ESC1-67PCHURYUMOV-M11-V4.0:DATA:W20150111T001127855ID30F18.IMG"
+      },
+      {
+        "text": "The comet only looks bright here: it is as dark as charcoal and reflects about 4 to 6 percent of the light that falls on it.",
+        "source": "https://blogs.esa.int/rosetta/2014/10/17/navcams-shades-of-grey/"
+      },
+      {
+        "text": "filter F18, center 612.6 nm",
+        "source": "https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/OSIWAC/RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07B-V1.0/DOCUMENT/OSIRIS_SSR/TABLES/TABLE06.ASC"
+      }
+    ]
+  }
+}

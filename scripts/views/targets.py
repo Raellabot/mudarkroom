@@ -51,6 +51,10 @@ SEEN = {1: ("Crescent Jupiter", "Only a thin crescent is in sunlight; the rest i
         583: ("The Long Cloud of Arsia Mons, Mars", "The white streak is the cloud that forms at the volcano Arsia Mons and trails away to the west. At its largest it is about 1,800 kilometers long.")}
 JETS = "Jets of gas and dust stream off the comet into the sunlight. The comet itself is overexposed so that they show."
 SEEN.update({n: ("Comet 67P and Its Jets", JETS) for n in (557, 558, 559, 560, 561, 562, 563, 564)})
+SEEN.update({n: ("Comet 67P and Its Jets", JETS) for n in (245, 247, 250, 252, 253, 255)})
+SEEN.update({n: ("Comet 67P and Its Jets", "Jets of gas and dust stream off the comet into the sunlight.") for n in (246, 248, 249, 251, 254)})
+SEEN.update({n: ("Comet 67P and Its Jets", "Faint jets of gas and dust rise from the sunlit side.") for n in (354, 380, 383, 384, 386)})
+SEEN[244] = ("Comet 67P Among the Stars", "The comet is the overexposed glow near the center, in front of a field of stars, as Rosetta closed in on it.")
 SEEN[565] = ("Comet 67P Among the Stars", "The comet is the overexposed spot near the center, in front of a crowd of stars, as Rosetta closed in on it.")
 EXTRA = {47: "pele", 49: "pele", 50: "pele", 54: "loki", 62: "loki", 80: "haemus", 228: "dark", 229: "dark", 230: "dark", 583: "arsia"}
 EXTRAS = {"pele": {"text": "the large heart-shaped feature is the region where Pele's plume falls to the surface", "source": NASA + "io-pele-plume/"}, "loki": {"text": "Loki Patera, a U-shaped dark lava lake about 200 kilometers across", "source": NASA + "io-volcano-loki-and-loki-patera/"},
@@ -168,7 +172,7 @@ def comet(n, r, L, F, turn):
         light = f"One picture {what}, so it is black and white: {kind}, centered at {nm / 1000:.2f} µm."
         claims.append({"text": f"filter F{L['filter'][1:]}, center {nm} nm", "source": NAC_PAGE if L["cam"] == "NAC" else WAC_PAGE})
         scale, inst = L["ifov"] * Q, "OSIRIS " + L["cam"]
-    blurb = f"The {'surface' if L['fills'] else 'nucleus'} of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's {cam} from about {place.replace('its surface', 'the surface')}. {light}"
+    blurb = f"The {'surface' if L['fills'] and 'Jets' not in title and 'Stars' not in title else 'nucleus'} of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's {cam} from about {place.replace('its surface', 'the surface')}. {light}"
     src = {"kind": "frames", "mission": "Rosetta", "instrument": inst, "view": "scene", "arcsec_per_pixel": round(scale, 3), "frames": [{"name": name, "format": "zip", "center_nm": nm, **({"exposure_s": L["exp"]} if L["exp"] else {})}]}
     al = ["comet", "67P", "Churyumov-Gerasimenko", "Chury", "rubber duck comet", "Rosetta", "NAVCAM" if nav else "OSIRIS", "ESA"]
     return f"comet-67p-rosetta-{'navcam' if nav else L['cam'].lower()}-{t:%Y%m%dt%H%M%S}", f"{title} from Rosetta", t, blurb, story, claims, src, "Comets", al, L["obs"], "https://archives.esac.esa.int/psa/"

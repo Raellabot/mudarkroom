@@ -1,0 +1,91 @@
+{
+  "id": "comet-67p-rosetta-nac-20151217t215805",
+  "name": "Comet 67P from Rosetta, December 17, 2015, 21:58 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's narrow-angle camera from about 96 kilometers away. One picture through the blue filter, so it is black and white: visible light, centered at 0.48 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 96 kilometers away, 127 days after the comet came closest to the Sun. Each pixel covers about 1.8 meters at the middle of the comet. The comet was 286 million kilometers from the Sun. The comet weighs about 10 billion tonnes.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 3.909,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "zip",
+        "center_nm": 480.7,
+        "exposure_s": 0.336,
+        "flip": true,
+        "cache": "v0301",
+        "obs_id": "N20151217T215643743ID30F24",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC4-67PCHURYUMOV-M24-V4.0:DATA:N20151217T215643743ID30F24.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 2.6,
+    "black": 1,
+    "white": 25
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 96 kilometers from the center of the comet (this frame's own label: 95.7 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC4-67PCHURYUMOV-M24-V4.0:DATA:N20151217T215643743ID30F24.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 1.8 meters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC4-67PCHURYUMOV-M24-V4.0:DATA:N20151217T215643743ID30F24.IMG"
+      },
+      {
+        "text": "286 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC4-67PCHURYUMOV-M24-V4.0:DATA:N20151217T215643743ID30F24.IMG"
+      },
+      {
+        "text": "The comet weighs about 10 billion tonnes.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "filter F24, center 480.7 nm",
+        "source": "https://arxiv.org/pdf/1812.09415"
+      }
+    ]
+  }
+}

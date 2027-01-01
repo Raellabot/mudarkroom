@@ -1,0 +1,97 @@
+{
+  "id": "comet-67p-rosetta-nac-20150624t070006",
+  "name": "Comet 67P and Its Jets from Rosetta, June 24, 2015, 07:00 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's narrow-angle camera from about 200 kilometers away. One picture through the orange filter, so it is black and white: visible light, centered at 0.65 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 200 kilometers away, 50 days before the comet came closest to the Sun. Jets of gas and dust stream off the comet into the sunlight. The comet itself is overexposed so that they show. Each pixel covers about 3.7 meters at the middle of the comet. The comet was 207 million kilometers from the Sun. The small bright patches are probably rich in ice.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 3.909,
+    "frames": [
+      {
+        "name": "Orange",
+        "format": "zip",
+        "center_nm": 649.2,
+        "exposure_s": 3.2,
+        "flip": true,
+        "cache": "v0255",
+        "obs_id": "N20150624T065848563ID30F22",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC2-67PCHURYUMOV-M17-V4.0:DATA:N20150624T065848563ID30F22.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "low",
+    "reach": 25,
+    "sky_percentile": 1,
+    "stripes": false
+  },
+  "finish": {
+    "stretch": 0.8,
+    "black": 4,
+    "white": 41
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 200 kilometers from the center of the comet (this frame's own label: 196.2 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC2-67PCHURYUMOV-M17-V4.0:DATA:N20150624T065848563ID30F22.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "a multitude of jets stem from the nucleus; gas streams out into space and drags dust along",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 3.7 meters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC2-67PCHURYUMOV-M17-V4.0:DATA:N20150624T065848563ID30F22.IMG"
+      },
+      {
+        "text": "207 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-ESC2-67PCHURYUMOV-M17-V4.0:DATA:N20150624T065848563ID30F22.IMG"
+      },
+      {
+        "text": "The small bright patches are probably rich in ice.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "filter F22, center 649.2 nm",
+        "source": "https://arxiv.org/pdf/1812.09415"
+      }
+    ]
+  }
+}
