@@ -229,7 +229,7 @@ def build_frames(cfg, outdir):
     target_dir = os.path.join(outdir, cfg["id"])
     arrs = [a ** fin.get("power", 1) * f.get("gain", 1) for a, f in zip(arrs, src["frames"])]
     on = mask if mask is not None else np.ones(arrs[0].shape, bool)
-    tops = [float(np.percentile(a[on], fin.get("top_percentile", 99.7))) for a in arrs]
+    tops = [float(fin["top"])] * len(arrs) if fin.get("top") else [float(np.percentile(a[on], fin.get("top_percentile", 99.7))) for a in arrs]   # a set top is for cameras that run out of range
     big = max(tops)
     layers, full_arrays = [], []
     for a, top, fr in zip(arrs, tops, src["frames"]):

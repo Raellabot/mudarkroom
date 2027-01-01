@@ -338,7 +338,7 @@ def scene(src):
             x = x[:h, :w].reshape(h // b, b, w // b, b).mean((1, 3))
         chans.append(x)
     ref = src.get("reference", len(chans) // 2)
-    if len(chans) > 1:
+    if len(chans) > 1 and not src.get("aligned"):   # the colors of one exposure already line up
         notes["shifts"], notes["warp"] = [], []
         for i, x in enumerate(chans):
             if i != ref:
