@@ -1,0 +1,91 @@
+{
+  "id": "comet-67p-rosetta-nac-20160702t142347",
+  "name": "Comet 67P from Rosetta, July 2, 2016, 14:23 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's narrow-angle camera from about 15 kilometers above the surface. One picture through the near-infrared filter, so it is black and white: near-infrared light, centered at 0.88 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "OSIRIS",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 15 kilometers above its surface, 325 days after the comet came closest to the Sun. Each pixel covers about 29 centimeters of ground. The comet was 497 million kilometers from the Sun. Almost no ice shows on the surface, which is mostly dust and carbon-rich material.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "OSIRIS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 3.909,
+    "frames": [
+      {
+        "name": "Near infrared",
+        "format": "zip",
+        "center_nm": 882.1,
+        "exposure_s": 0.269,
+        "flip": true,
+        "cache": "v0414",
+        "obs_id": "N20160702T142220782ID30F41",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT3-67PCHURYUMOV-M31-V4.0:DATA:N20160702T142220782ID30F41.IMG"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      2044,
+      2044
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
+    "sources": [
+      {
+        "name": "Rosetta OSIRIS images, ESA Planetary Science Archive (CC BY-SA 4.0)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 4.3,
+    "black": 1,
+    "white": 19
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 15 kilometers above the surface (this frame's own label: 15.3 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT3-67PCHURYUMOV-M31-V4.0:DATA:N20160702T142220782ID30F41.IMG"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 29 centimeters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT3-67PCHURYUMOV-M31-V4.0:DATA:N20160702T142220782ID30F41.IMG"
+      },
+      {
+        "text": "497 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-EXT3-67PCHURYUMOV-M31-V4.0:DATA:N20160702T142220782ID30F41.IMG"
+      },
+      {
+        "text": "Almost no ice shows on the surface, which is mostly dust and carbon-rich material.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "filter F41, center 882.1 nm",
+        "source": "https://arxiv.org/pdf/1812.09415"
+      }
+    ]
+  }
+}

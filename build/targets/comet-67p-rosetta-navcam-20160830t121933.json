@@ -1,6 +1,6 @@
 {
   "id": "comet-67p-rosetta-navcam-20160830t121933",
-  "name": "Comet 67P from Rosetta, August 30, 2016, 12:19 UTC",
+  "name": "Comet 67P from Rosetta, August 30, 2016, 12:19:33 UTC",
   "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's navigation camera from about 8.8 kilometers away. One picture with no color filter, so it is black and white: visible light and a little near infrared, strongest at about 0.64 µm.",
   "type": "Comets",
   "aliases": [
@@ -16,7 +16,7 @@
   "missions": [
     "Rosetta"
   ],
-  "story": "Seen from about 8.8 kilometers away, 383 days after the comet came closest to the Sun. Each pixel covers about 73 centimeters at the middle of the comet. The comet was 548 million kilometers from the Sun. Rosetta's lander, Philae, touched down on the comet in November 2014.",
+  "story": "Seen from about 8.8 kilometers away, 383 days after the comet came closest to the Sun. Each pixel covers about 73 centimeters at the middle of the comet. The comet was 548 million kilometers from the Sun. Many of its cliffs are covered in cracks made by heating and cooling.",
   "source": {
     "kind": "frames",
     "mission": "Rosetta",
@@ -80,8 +80,8 @@
         "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-EXT3-MTP033-V1.1:DATA:ROS_CAM1_20160830T121933"
       },
       {
-        "text": "Rosetta's lander, Philae, touched down on the comet in November 2014.",
-        "source": "https://science.nasa.gov/mission/rosetta-philae/"
+        "text": "Many of its cliffs are covered in cracks made by heating and cooling.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
       },
       {
         "text": "the navigation camera is most sensitive between 620 and 650 nm, with a half width of about 505 to 865 nm",
