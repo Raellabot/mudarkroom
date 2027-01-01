@@ -48,7 +48,7 @@ jobs:
         run: |
           gh release view mercury-layers >/dev/null 2>&1 || gh release create mercury-layers --title mercury-layers --notes "Mercury mosaics from MESSENGER with every filter apart, for the subject builder. Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington."
           have=$(gh release view mercury-layers --json assets --jq '.assets[].name')
-          git fetch -q --depth 1 origin mercury-layers || { echo "no branch, using the release"; exit 0; }
+          git fetch -q --depth 1 origin refs/heads/mercury-layers || { echo "no branch, using the release"; exit 0; }
           git archive FETCH_HEAD | tar -x -C /tmp
           for f in /tmp/mercury-layers/*.npz; do
             echo "$have" | grep -qx "$(basename "$f")" && continue
