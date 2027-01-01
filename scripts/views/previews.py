@@ -1,10 +1,10 @@
 # Fetches the archives' own previews of the listed frames, at most 480 pixels wide, and packs them in tars of 500 that go to a release as they fill.
-# usage: previews.py OUT_DIR RELEASE THREADS SOURCE [SOURCE ...]
+# usage: previews.py OUT_DIR RELEASE THREADS LIST SOURCE [SOURCE ...]
 import concurrent.futures as cf, csv, io, json, os, subprocess, sys, tarfile, threading, time, urllib.error, urllib.request
 from PIL import Image
 
 UA = "mudarkroom (github.com/Raellabot/mudarkroom)"
-SIDE, PACK, GIVE_UP = 480, 500, 3
+SIDE, PACK, GIVE_UP = 480, 150, 3
 failed_in_a_row, lock = 0, threading.Lock()
 
 
@@ -40,13 +40,13 @@ def one(row):
         return row["key"], None, repr(e)[:200]
 
 
-def main(out, release, threads, *sources):
+def main(out, release, threads, listing, *sources):
     os.makedirs(out, exist_ok=True)
-    rows, errors = list(csv.DictReader(open("catalog/views-list.csv"))), {}
+    rows, errors = list(csv.DictReader(open(f"catalog/{listing}.csv"))), {}
     for src in sources:
         part = [r for r in rows if r["src"] == src]
         for p in range(0, len(part), PACK):
-            path, t = f"{out}/previews-{src}-{p // PACK:02d}.tar", time.time()
+            path, t = f"{out}/{listing}-{src}-{p // PACK:02d}.tar", time.time()
             with tarfile.open(path, "w") as tar, cf.ThreadPoolExecutor(int(threads)) as ex:
                 for key, b, err in ex.map(one, part[p:p + PACK]):
                     if err:
@@ -60,7 +60,7 @@ def main(out, release, threads, *sources):
             print(src, min(p + PACK, len(part)), "of", len(part), f"{time.time() - t:.0f} s", "failed so far", len(errors), flush=True)
             if failed_in_a_row >= GIVE_UP:
                 raise SystemExit(f"Three frames in a row failed, stopped: {list(errors.items())[:4]}")
-    path = f"{out}/errors-{'-'.join(sources)}.json"
+    path = f"{out}/errors-{listing}-{'-'.join(sources)}.json"
     json.dump(errors, open(path, "w"))
     subprocess.run(["gh", "release", "upload", release, path, "--clobber"], check=True)
 
