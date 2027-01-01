@@ -31,7 +31,8 @@
         "center_nm": 649,
         "obs_id": "N20140803T131934594ID30F82",
         "link": "https://archives.esac.esa.int/psa/",
-        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA:N20140803T131934594ID30F82"
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-OSINAC-3-PRL-67PCHURYUMOV-M06-V1.0:DATA:N20140803T131934594ID30F82",
+        "flip": true
       }
     ],
     "credit": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",

@@ -118,6 +118,8 @@ def read(frame):
     bad = ~np.isfinite(a) | (np.abs(a) >= 1e30)
     if kind == "vicar":
         bad |= a == 0   # raw byte frames mark lost data with zero
+    if frame.get("flip"):   # the archive's first row is the bottom one
+        a, bad = a[::-1].copy(), bad[::-1].copy()
     return np.where(bad, 0, a) * float(frame.get("scale", 1)), bad
 
 

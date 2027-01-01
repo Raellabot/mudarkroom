@@ -14,7 +14,7 @@
   "missions": [
     "Dawn"
   ],
-  "story": "Sunlight comes in from the right and runs out before it reaches the far side. In between is a small world that took a very large hit: the broad mountain low in the middle stands inside Rheasilvia, a basin about 500 kilometers wide at the south pole.",
+  "story": "Sunlight comes in from the right and runs out before it reaches the far side. In between is a small world that took a very large hit: the broad mountain just above the middle stands inside Rheasilvia, a basin about 500 kilometers wide at the south pole.",
   "source": {
     "kind": "frames",
     "mission": "Dawn",
@@ -29,7 +29,8 @@
         "format": "fits",
         "center_nm": 732,
         "obs_id": "FC21B0002986_11198045146F1B",
-        "url": "https://sbnarchive.psi.edu/pds3/dawn/fc/DWNVFC2_1B/DATA/FITS/2011123_APPROACH/2011198_OPNAV_017/FC21B0002986_11198045146F1B.FIT"
+        "url": "https://sbnarchive.psi.edu/pds3/dawn/fc/DWNVFC2_1B/DATA/FITS/2011123_APPROACH/2011198_OPNAV_017/FC21B0002986_11198045146F1B.FIT",
+        "flip": true
       }
     ],
     "credit": "Data: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (Dawn). Developed by RRR + Claude. Not made or endorsed by NASA, JPL or the Dawn team.",
