@@ -11,7 +11,7 @@ def main(out, release, *sources):
     mean, std = np.array(cfg["mean"], "f4"), np.array(cfg["std"], "f4")
     for src in sources:
         os.makedirs(f"{out}/{src}", exist_ok=True)
-        subprocess.run(["gh", "release", "download", release, "-p", f"previews-{src}-*.tar", "-D", f"{out}/{src}"], check=True)
+        subprocess.run(["curl", "-sfL", "--retry", "2", "-o", f"{out}/{src}/tiles.tar", f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/views-tiles/tiles-{src}.tar"], check=True)
         keys, pics, vecs = [], [], []
 
         def flush():
