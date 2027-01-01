@@ -1,0 +1,269 @@
+PDS_VERSION_ID       = PDS3                                                   
+                                                                              
+RECORD_TYPE          = FIXED_LENGTH                                           
+RECORD_BYTES         = 2880                                                   
+FILE_RECORDS         = 9919                                                   
+                                                                              
+^HEADER = "MC0_0290860851_0X536_SCI.FIT"                                      
+^IMAGE = ("MC0_0290860851_0X536_SCI.FIT", 8)                                  
+^EXTENSION_ERROR_EST_HEADER = ("MC0_0290860851_0X536_SCI.FIT", 3972)          
+^EXTENSION_ERROR_EST_IMAGE = ("MC0_0290860851_0X536_SCI.FIT", 3973)           
+^EXTENSION_QUALITY_HEADER = ("MC0_0290860851_0X536_SCI.FIT", 7937)            
+^EXTENSION_QUALITY_IMAGE = ("MC0_0290860851_0X536_SCI.FIT", 7938)             
+NOTE = "                                                                      
+                                                                              
+                                                                              
+- Earth Mean Equator and Vernal Equinox of J2000 is the inertial              
+  reference frame used to specify observational geometry. Geometric           
+  parameters are based on best available data at time of product              
+  creation. Refer to the SPICE archive for the most current                   
+  observational geometry data.                                                
+                                                                              
+- All positions are relative to body centers                                  
+                                                                              
+- Target wrt S/C:  X/Y/Z & Range                                              
+  - Light time corrected for light originating from                           
+    PLUTO and received by S/C at observation                                  
+    midpoint.                                                                 
+                                                                              
+- Sun wrt Target                                                              
+  - Light time corrected for light originating from                           
+    Sun, reflected off of PLUTO,                                              
+    and received by S/C at observation midpoint                               
+                                                                              
+- Sun wrt S/C                                                                 
+  - Light time corrected for light originating from                           
+    Sun and received by S/C at observation midpoint                           
+                                                                              
+- Earth wrt S/C                                                               
+  - Light time corrected for light originating from                           
+    Earth and received by S/C at observation midpoint                         
+                                                                              
+- Solar phase angle (relative to inverted boresight)                          
+                                                                              
+                                                                              
+- This image may be windowed                                                  
+- Multiple windows, if present, have been merged                              
+- The position and extent parameters of one window follow                     
+- Refer to the WINDOWS_MISMATCHES object for more detail                      
+  - WINDOWX=2427 (offset* to left edge of window)                             
+  - WINDOWY=0 (offset* to bottom edge of window)                              
+  - WINDOWW=160 (width of window)                                             
+  - WINDOWH=568 (height of window)                                            
+  - WIDTH  =5024 (width of image)                                             
+  - HEIGHT =568 (height of image)                                             
+  - * offsets are zero-based                                                  
+  - Pixels outside any window will be set to arbitrary values                 
+"                                                                             
+                                                                              
+MISSION_NAME         = "NEW HORIZONS"                                         
+DATA_SET_ID          = "NH-P-MVIC-3-PLUTO-V1.0"                               
+PRODUCT_ID           = "MC0_0290860851_0X536_SCI"                             
+PRODUCER_INSTITUTION_NAME = "SOUTHWEST RESEARCH INSTITUTE"                    
+PRODUCT_TYPE         = "RDR"                                                  
+MISSION_PHASE_NAME   = "PLUTO ENCOUNTER"                                      
+NEWHORIZONS:SEQUENCE_ID = "                                                   
+  APMV_PC_COLOR_099_SCI1"                                                     
+NEWHORIZONS:OBSERVATION_DESC  = "                                             
+  MVIC VARIABILITY; ENC. HEMISPHERE. 1X/DAY COLOR+IR, 80M/DAY UV              
+"                                                                             
+TARGET_NAME          = "PLUTO"                                                
+                                                                              
+PRODUCT_CREATION_TIME = 2016-04-11T21:42:49                                   
+START_TIME           = 2015-04-09T04:48:59.907                                
+STOP_TIME            = 2015-04-09T04:49:10.775                                
+SPACECRAFT_CLOCK_CNT_PARTITION = 3                                            
+SPACECRAFT_CLOCK_START_COUNT   = "0290860857:06600"                           
+SPACECRAFT_CLOCK_STOP_COUNT    = "0290860868:00000"                           
+                                                                              
+INSTRUMENT_NAME="MULTISPECTRAL VISIBLE IMAGING CAMERA"                        
+INSTRUMENT_HOST_NAME = "NEW HORIZONS"                                         
+INSTRUMENT_HOST_ID   = "NH"                                                   
+INSTRUMENT_ID        = "MVIC"                                                 
+TELEMETRY_APPLICATION_ID = "0x536"                                            
+EXPOSURE_DURATION    = 10.868 <s>                                             
+FILTER_NAME          = "RED"                                                  
+DETECTOR_ID          = "RED"                                                  
+DETECTOR_TYPE        = "SI CCD"                                               
+INST_CMPRS_TYPE      = "LOSSLESS"                                             
+                                                                              
+SC_TARGET_POSITION_VECTOR = (                                                 
+  1318228.6 <km>                                                              
+, -1.1095184E+08 <km>                                                         
+, -28976758. <km>                                                             
+ )                                                                            
+TARGET_CENTER_DISTANCE  = 1.1468086e+08 <km>                                  
+TARGET_SUN_POSITION_VECTOR = (                                                
+  -1.1523463E+09 <km>                                                         
+, 4.4505403E+09 <km>                                                          
+, 1.7361893E+09 <km>                                                          
+ )                                                                            
+SOLAR_DISTANCE  = 4.9142207e+09 <km>                                          
+SC_SUN_POSITION_VECTOR = (                                                    
+  -1151114633.0606301 <km>                                                    
+, 4339559866.6610975 <km>                                                     
+, 1707230066.3632050 <km>                                                     
+ )                                                                            
+SPACECRAFT_SOLAR_DISTANCE  = 4803277967.6254950 <km>                          
+SC_EARTH_POSITION_VECTOR = (                                                  
+  -1293061531.0925090 <km>                                                    
+, 4295647160.3273249 <km>                                                     
+, 1688193376.6872020 <km>                                                     
+ )                                                                            
+SC_GEOCENTRIC_DISTANCE = 4793181566.1739807 <km>                              
+PHASE_ANGLE                = 68.671153 <DEGREE>                               
+QUATERNION = (                                                                
+  0.2452849342                                                                
+, -0.6598469755                                                               
+, -0.7066091368                                                               
+, 0.07169935721                                                               
+ )                                                                            
+QUATERNION_DESC = "QUAT_AXYZ_J2K_TO_INSTR.ASC"                                
+                                                                              
+SPICE_FILE_NAME      = { "naif0011.tls"                                       
+                       , "new_horizons_1142.tsc"                              
+                       , "nh_stars_kbo_centaur_ppinp.tpc"                     
+                       , "pck00010.tpc"                                       
+                       , "nh_v220.tf"                                         
+                       , "nh_allinstruments_v002.ti"                          
+                       , "nh_alice_v200.ti"                                   
+                       , "nh_lorri_v201.ti"                                   
+                       , "nh_pepssi_v110.ti"                                  
+                       , "nh_ralph_v100.ti"                                   
+                       , "nh_rex_v100.ti"                                     
+                       , "nh_sdc_v101.ti"                                     
+                       , "nh_swap_v200.ti"                                    
+                       , "nh_soc_misc_v001.tf"                                
+                       , "sb_2002jf56_2.bsp"                                  
+                       , "jup260.bsp"                                         
+                       , "kbo_centaur_horizons_20131129.bsp"                  
+                       , "nh_extras.bsp"                                      
+                       , "nh_stars.bsp"                                       
+                       , "NavPE_de433_od123.bsp"                              
+                       , "NavSE_plu047_od123.bsp"                             
+                       , "nh_nep_ura_000.bsp"                                 
+                       , "nh_recon_e2j_v1.bsp"                                
+                       , "nh_recon_j2sep07_prelimv1.bsp"                      
+                       , "nh_recon_pluto_od122_v01.bsp"                       
+                       , "merged_nhpc_2006_v001.bc"                           
+                       , "merged_nhpc_2007_v001.bc"                           
+                       , "merged_nhpc_2008_v001.bc"                           
+                       , "merged_nhpc_2009_v001.bc"                           
+                       , "merged_nhpc_2010_v001.bc"                           
+                       , "merged_nhpc_2011_v001.bc"                           
+                       , "merged_nhpc_2012_v001.bc"                           
+                       , "merged_nhpc_2013_v001.bc"                           
+                       , "merged_nhpc_2014_v001.bc"                           
+                       , "merged_nhpc_2015_v038.bc"                           
+                       , "merged_nhpc_2016_01_v019.bc"                        
+                       , "merged_nhpc_2016_02_v018.bc"                        
+                       , "merged_nhpc_2016_03_v005.bc"                        
+                       , "nhpc_2016_092_03.bc"                                
+                       , "nhpc_2016_093_02.bc"                                
+                       , "nhpc_2016_094_02.bc"                                
+                       , "nhpc_2016_095_01.bc"                                
+                       }                                                      
+                                                                              
+OBJECT                          = HEADER                                      
+  BYTES                           = 20160                                     
+  HEADER_TYPE                     = "FITS"                                    
+  INTERCHANGE_FORMAT              = "BINARY"                                  
+  RECORDS                         = 7                                         
+  DESCRIPTION                     = "                                         
+    FITS format defined in NASA/Science                                       
+    Office Standards Technology 100-1.0                                       
+  "                                                                           
+END_OBJECT                      = HEADER                                      
+                                                                              
+OBJECT                          = IMAGE                                       
+  DESCRIPTION                   = "                                           
+    FITS PDU                                                                  
+      PDU                                                                     
+                                                                              
+    Color TDI Image Lossless (CDH 1)                                          
+    - Bias-subtracted                                                         
+    - Flattened                                                               
+  "                                                                           
+  UNIT                            = "DATA NUMBER"                             
+  SAMPLE_BITS                     = 32                                        
+  SAMPLE_TYPE                     = "IEEE_REAL"                               
+  AXIS_ORDER_TYPE                 = "FIRST_INDEX_FASTEST"                     
+  LINE_DISPLAY_DIRECTION          = "UP"                                      
+  SAMPLE_DISPLAY_DIRECTION        = "RIGHT"                                   
+  LINE_SAMPLES                    = 5024                                      
+  LINES                           = 568                                       
+  OFFSET                          = 0.00000000000                             
+  SCALING_FACTOR                  = 1.00000000000                             
+END_OBJECT                      = IMAGE                                       
+                                                                              
+OBJECT                          = EXTENSION_ERROR_EST_HEADER                  
+  BYTES                           = 2880                                      
+  HEADER_TYPE                     = "FITS"                                    
+  INTERCHANGE_FORMAT              = "BINARY"                                  
+  RECORDS                         = 1                                         
+  DESCRIPTION                     = "                                         
+    This is the FITS header for                                               
+      FITS EDU number:  1                                                     
+      FITS EDU name:                                                          
+        UNNAMED FITS EXTENSION 1                                              
+  "                                                                           
+END_OBJECT                      = EXTENSION_ERROR_EST_HEADER                  
+                                                                              
+OBJECT                          = EXTENSION_ERROR_EST_IMAGE                   
+  DESCRIPTION                   = "                                           
+    FITS EDU number:  1                                                       
+      UNNAMED FITS EXTENSION 1                                                
+                                                                              
+    Color TDI Image Lossless (CDH 1)                                          
+    - 1-sigma Error estimate per PDU (CAL) pixels                             
+  "                                                                           
+  UNIT                            = "DATA NUMBER"                             
+  SAMPLE_BITS                     = 32                                        
+  SAMPLE_TYPE                     = "IEEE_REAL"                               
+  AXIS_ORDER_TYPE                 = "FIRST_INDEX_FASTEST"                     
+  LINE_DISPLAY_DIRECTION          = "UP"                                      
+  SAMPLE_DISPLAY_DIRECTION        = "RIGHT"                                   
+  LINE_SAMPLES                    = 5024                                      
+  LINES                           = 568                                       
+END_OBJECT                      = EXTENSION_ERROR_EST_IMAGE                   
+                                                                              
+OBJECT                          = EXTENSION_QUALITY_HEADER                    
+  BYTES                           = 2880                                      
+  HEADER_TYPE                     = "FITS"                                    
+  INTERCHANGE_FORMAT              = "BINARY"                                  
+  RECORDS                         = 1                                         
+  DESCRIPTION                     = "                                         
+    This is the FITS header for                                               
+      FITS EDU number:  2                                                     
+      FITS EDU name:                                                          
+        UNNAMED FITS EXTENSION 2                                              
+  "                                                                           
+END_OBJECT                      = EXTENSION_QUALITY_HEADER                    
+                                                                              
+OBJECT                          = EXTENSION_QUALITY_IMAGE                     
+  DESCRIPTION                   = "                                           
+    FITS EDU number:  2                                                       
+      UNNAMED FITS EXTENSION 2                                                
+                                                                              
+    Color TDI Image Lossless (CDH 1)                                          
+    - Data quality flags of PDU (CAL) pixels                                  
+                                                                              
+        flag                                                                  
+        value   description                                                   
+        1       Bad housekeeping value (temperature, voltage etc.)            
+        2       Defect in one of the reference calibration files              
+        4       Permanent CCD defect                                          
+        8       Saturated pixel                                               
+        16      Zero value pixel                                              
+        32      Bad pixel not in any of the above categories                  
+        -1      Missing data                                                  
+  "                                                                           
+  SAMPLE_BITS                     = 16                                        
+  SAMPLE_TYPE                     = "MSB_INTEGER"                             
+  AXIS_ORDER_TYPE                 = "FIRST_INDEX_FASTEST"                     
+  LINE_DISPLAY_DIRECTION          = "UP"                                      
+  SAMPLE_DISPLAY_DIRECTION        = "RIGHT"                                   
+  LINE_SAMPLES                    = 5024                                      
+  LINES                           = 568                                       
+END_OBJECT                      = EXTENSION_QUALITY_IMAGE                     
+END                                                                           
