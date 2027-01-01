@@ -133,7 +133,12 @@
     "black": 1,
     "white": 60,
     "saturation": 1.8,
-    "even": true
+    "even": true,
+    "palettes": {
+      "stretch": 1.5,
+      "white_point": 65,
+      "saturation": 1.2
+    }
   },
   "facts": {
     "checked": "2027-01-01",

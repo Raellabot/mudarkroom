@@ -262,7 +262,7 @@ def build_frames(cfg, outdir):
         presets = [{"id": first["id"], "name": first["name"], "colors": {i: first["colors"][l["label"]] for i, l in zip(ids, layers)}, "weights": {i: round(w * part.get(l["label"], 1), 4) for i, l, w in zip(ids, layers, wts)}, **base}]
         hues = lambda p: color.RANKED[p](len(ids))
     for pname in PRESET_PALETTES:
-        presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: fin.get("weight", 1) for i in ids}, **base})
+        presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: fin.get("weight", 1) for i in ids}, **base, **fin.get("palettes", {})})
     if len(ids) == 1:   # one strong color reaches full brightness sooner than white does, so each tint gets the white point that keeps the bright parts from going flat
         for p in presets[1:]:
             c = [int(p["colors"][ids[0]][i:i + 2], 16) / 255 for i in (1, 3, 5)]

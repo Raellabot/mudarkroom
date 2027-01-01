@@ -76,7 +76,7 @@ def target(tid, name, waves, sat, product, aliases, blurb, story, facts):
             "first_look": {"id": "enhanced-color", "name": "Enhanced color", "colors": {f"{w} nm": hint(w) for w in waves}, "weights": {f"{w} nm": int(w in on) for w in waves}},
             "frames": frames, "credit": CREDIT, "sources": [{"name": source, "url": ARC + path.split("/")[0] + "/"}],
         },
-        "finish": {"stretch": 0.6, "black": 1, "white": 60, "saturation": sat, "even": True},
+        "finish": {"stretch": 0.6, "black": 1, "white": 60, "saturation": sat, "even": True, "palettes": {"stretch": 1.5, "white_point": 65, "saturation": 1.2}},
         "facts": {"checked": CHECKED, "claims": [{"text": t, "source": s} for t, s in facts + extra]},
     }
 
