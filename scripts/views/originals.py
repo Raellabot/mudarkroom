@@ -62,10 +62,14 @@ def one(row):
 
 
 def main(out, release, src, threads, *only):
+    start = next((int(a[1:]) for a in only if a.startswith("+")), 0)   # +4 starts at the fifth pack
+    only = [a for a in only if not a.startswith("+")]
     os.makedirs(out, exist_ok=True)
     rows = [r for r in csv.DictReader(open("catalog/views-strong.csv")) if r["src"] == src and (not only or r["number"] in only)]
     errors = {}
     for p in range(0, len(rows), PACK):
+        if not only and p // PACK < start:
+            continue
         t, path = time.time(), f"{out}/{'probe' if only else 'originals'}-{src}-{p // PACK:02d}.tar"
         labels = tarfile.open(path.replace(".tar", "-labels.tar.gz"), "w:gz")
         with tarfile.open(path, "w") as tar, labels, cf.ThreadPoolExecutor(int(threads)) as ex:
@@ -78,6 +82,7 @@ def main(out, release, src, threads, *only):
                     info = tarfile.TarInfo(name)
                     info.size = len(b)
                     f.addfile(info, io.BytesIO(b))
+        subprocess.run(["bash", "scripts/views/room.sh"], check=True)
         subprocess.run(["gh", "release", "upload", release, path, path.replace(".tar", "-labels.tar.gz"), "--clobber"], check=True)
         print(src, min(p + PACK, len(rows)), "of", len(rows), f"{time.time() - t:.0f} s, {os.path.getsize(path) / 1e6:.0f} MB, failed so far {len(errors)}", flush=True)
         os.remove(path)

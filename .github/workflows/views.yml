@@ -40,5 +40,6 @@ jobs:
           SCRIPT: ${{ inputs.script }}
         run: |
           echo "$SCRIPT" | grep -Eq '^[a-z_]+$'
+          bash scripts/views/room.sh
           gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "$RELEASE" --notes-file scripts/views/CREDITS.md || gh release view "$RELEASE" >/dev/null
           python -u "scripts/views/$SCRIPT.py" out "$RELEASE" $ARGS
