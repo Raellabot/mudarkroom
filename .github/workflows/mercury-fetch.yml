@@ -1,0 +1,55 @@
+name: Collect Mercury maps
+
+# Run by hand: fetches MESSENGER color map tiles and the flyby frame list from the PDS Imaging Node and keeps them as assets of a release. Nothing is uploaded to the page.
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "index, tiles or both"
+        default: "both"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mercury-fetch
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  RELEASE: mercury-maps
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "$RELEASE" --notes "MESSENGER map tiles of Mercury as small integer arrays (reflectance x 200000). Data NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington."
+
+  index:
+    needs: release
+    if: inputs.what != 'tiles'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy
+      - run: python scripts/mercury/fetch.py index /tmp/out
+      - run: gh release upload "$RELEASE" /tmp/out/* --clobber
+
+  tiles:
+    needs: release
+    if: inputs.what != 'index'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy
+      - run: python scripts/mercury/fetch.py tiles /tmp/out ${{ matrix.shard }} 7
+      - if: always()
+        run: ls /tmp/out/*.npz && gh release upload "$RELEASE" /tmp/out/*.npz --clobber
