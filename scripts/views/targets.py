@@ -157,7 +157,7 @@ def comet(n, r, L, F, turn):
         s = f"{L['sun'] / 1e6:.0f} million kilometers"
         story.append(f"The comet was {s} from the Sun.")
         claims.append({"text": f"{s} from the Sun (this frame's own label)", "source": url})
-    fact = F["facts"]["Comet"][turn("Comet") % len(F["facts"]["Comet"])]
+    fact = F["facts"]["Comet"][turn("CometNav" if nav else "Comet") % len(F["facts"]["Comet"])]
     story.append(fact["text"])
     claims.append(fact)
     if nav:
