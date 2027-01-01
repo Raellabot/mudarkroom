@@ -81,14 +81,11 @@
         "name": "Mars Express Visual Monitoring Camera images, ESA Planetary Science Archive (CC BY-SA 3.0 IGO)",
         "url": "https://archives.esac.esa.int/psa/"
       }
-    ],
-    "sky": "low",
-    "reach": 25,
-    "sky_percentile": 0
+    ]
   },
   "finish": {
     "stretch": 5.1,
-    "black": 1,
+    "black": 7,
     "white": 17,
     "saturation": 2.0,
     "top": 240.0

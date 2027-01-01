@@ -19,7 +19,7 @@ VFILTER = {"Clear": ("through the clear filter", 460.0, "visible and some ultrav
            "Methane-JST": ("through a narrow filter made to pick out methane gas", 619.0, "visible light", "vg2_wa_ch4js.html")}
 NAC_PAGE, WAC_PAGE = "https://arxiv.org/pdf/1812.09415", "https://archives.esac.esa.int/psa/ftp/INTERNATIONAL-ROSETTA-MISSION/OSIWAC/RO-C-OSIWAC-3-PRL-67PCHURYUMOV-M07B-V1.0/DOCUMENT/OSIRIS_SSR/TABLES/TABLE06.ASC"
 # Rosetta OSIRIS filters by the number in the file name
-OFILTER = {"N22": ("Orange", 649.2, "orange"), "N82": ("Orange", 649.2, "orange"), "N24": ("Blue", 480.7, "blue"), "N23": ("Green", 535.7, "green"), "N41": ("Near infrared", 882.1, "near-infrared"), "N15": ("Ultraviolet", 269.3, "far-ultraviolet"), "N88": ("Panchromatic", None, ""),
+OFILTER = {"N22": ("Orange", 649.2, "orange"), "N82": ("Orange", 649.2, "orange"), "N24": ("Blue", 480.7, "blue"), "N23": ("Green", 535.7, "green"), "N41": ("Near infrared", 882.1, "near-infrared"), "N15": ("Ultraviolet", 269.3, "far-ultraviolet"), "N88": ("Red", 743.7, "deep red"),
            "W12": ("Red", 629.8, "red"), "W13": ("Ultraviolet", 375.6, "ultraviolet"), "W15": ("Gas band", 572.1, ""), "W17": ("Gas band", 631.6, ""), "W18": ("Orange", 612.6, "orange"), "W21": ("Green", 537.2, "green")}
 CREDIT = {"voyager": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
           "osiris": "Data: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA or the OSIRIS team.",
@@ -57,7 +57,7 @@ EXTRAS = {"pele": {"text": "the large heart-shaped feature is the region where P
           "haemus": {"text": "Haemus Mons, a mountain about 10 kilometers high near Io's south pole", "source": NASA + "io-the-south-polar-region/"}, "dark": {"text": "a huge storm called the Great Dark Spot swirled in Neptune's southern hemisphere in 1989", "source": "https://science.nasa.gov/neptune/facts/"},
           "arsia": {"text": "the cloud at Arsia Mons is about 1,800 kilometers long at its largest and appears from the start of southern spring", "source": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_unlocks_the_secrets_of_curious_cloud"}}
 # Mars pictures that show the white ice at a pole, by eye
-ICE = {587, 592, 598, 599, 600, 601, 602, 603, 609, 618, 619, 625, 652, 657, 658, 662, 665, 668, 669, 670, 671, 672, 673, 674, 675, 676, 678, 682, 683, 694, 696, 698, 699, 700, 701, *range(705, 725), 726, 727}
+ICE = {587, 592, 598, 599, 600, 601, 602, 603, 609, 618, 619, 625, 652, 657, 658, 665, 668, 669, 670, 671, 672, 673, 674, 678, 682, 698, 699, 700, 701, *range(705, 725), 726, 727}
 BIG = ("Io", "Europa", "Ganymede", "Callisto", "Mimas", "Enceladus", "Tethys", "Dione", "Rhea", "Titan", "Triton")
 
 
