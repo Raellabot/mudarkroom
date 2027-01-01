@@ -1,0 +1,44 @@
+name: Best views
+
+# Run by hand: runs one of the scripts in scripts/views; files go to a release. Pictures stay under their archives' own credits and licenses (see the release notes).
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script in scripts/views, without .py"
+        required: true
+      args:
+        description: "Arguments after the output folder and the release"
+        default: ""
+      release:
+        description: "Release that takes the files"
+        default: "best-views"
+      packages:
+        description: "extra = also torch and timm"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy pillow scipy
+      - if: inputs.packages == 'extra'
+        run: pip install -q timm torch torchvision
+      - name: Run
+        env:
+          ARGS: ${{ inputs.args }}
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ inputs.release }}
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          echo "$SCRIPT" | grep -Eq '^[a-z_]+$'
+          gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "$RELEASE" --notes-file scripts/views/CREDITS.md || gh release view "$RELEASE" >/dev/null
+          python -u "scripts/views/$SCRIPT.py" out "$RELEASE" $ARGS
