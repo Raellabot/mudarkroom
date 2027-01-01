@@ -94,7 +94,7 @@ jobs:
             rm -rf "$out" "/tmp/b/$T"
           }
           export -f one
-          echo "$TARGETS" | tr ' ' '\n' | xargs -P 4 -I{} bash -c 'one "$1" > "/tmp/$1.log" 2>&1 || { echo "== not built: $1"; tail -5 "/tmp/$1.log"; echo "$1" >> /tmp/bad; }' _ {} || true
+          echo "$TARGETS" | tr ' ' '\n' | xargs -P 4 -I{} bash -c '(export -f one; bash -c "one $1") > "/tmp/$1.log" 2>&1 || { echo "== not built: $1"; tail -5 "/tmp/$1.log"; echo "$1" >> /tmp/bad; }' _ {} || true
           ls /tmp/done | wc -l
       - name: Keep them
         run: |
