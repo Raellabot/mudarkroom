@@ -1,0 +1,89 @@
+{
+  "id": "jupiter-voyager-2-c2061957-green",
+  "name": "Jupiter's Clouds from Voyager 2, July 8, 1979, 14:51 UTC",
+  "blurb": "The largest planet, about 143,000 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Jupiter",
+    "gas giant",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Jupiter, fully lit, about 1.8 million kilometers from its center, 1 day before Voyager 2's closest approach to Jupiter on July 9, 1979. Each pixel covers about 16 kilometers. A day on Jupiter takes only about 9.9 hours, the shortest in the solar system.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 0.36,
+        "flip": false,
+        "cache": "v0039",
+        "obs_id": "vg-iss-2-j-c2061957",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2061957",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5213/DATA/C20619XX/C2061957_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      41,
+      967,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 143,000 kilometers across at the equator (JPL: equatorial radius 71492 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "largest planet; Great Red Spot is a giant storm bigger than Earth; one day takes 9.9 hours",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "1.8 million kilometers from Jupiter's center (archive geometry: 1,753,599 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2061957.json"
+      },
+      {
+        "text": "each pixel covers about 16 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2061957.json"
+      },
+      {
+        "text": "A day on Jupiter takes only about 9.9 hours, the shortest in the solar system.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

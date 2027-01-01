@@ -1,0 +1,90 @@
+{
+  "id": "jupiter-voyager-2-c2064224-methane",
+  "name": "The Great Red Spot from Voyager 2, July 9, 1979, 08:47 UTC",
+  "blurb": "The largest planet, about 143,000 kilometers across at the equator. Seen by Voyager 2's wide-angle camera through a narrow filter made to pick out methane gas. One picture, so it is black and white: visible light, centered at 0.62 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Jupiter",
+    "gas giant",
+    "Great Red Spot",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Jupiter, nearly fully lit, about 1 million kilometers from its center, 14 hours before Voyager 2's closest approach to Jupiter on July 9, 1979. The Great Red Spot sits at the center with a white oval below it and churning clouds at upper left. Each pixel covers about 71 kilometers. Juno later found that the Great Red Spot reaches about 500 kilometers below the cloud tops.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Methane",
+        "format": "vicar",
+        "center_nm": 619.0,
+        "exposure_s": 1.92,
+        "flip": false,
+        "cache": "v0034",
+        "obs_id": "vg-iss-2-j-c2064224",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2064224",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5213/DATA/C20642XX/C2064224_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      31,
+      961,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 143,000 kilometers across at the equator (JPL: equatorial radius 71492 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "largest planet; Great Red Spot is a giant storm bigger than Earth; one day takes 9.9 hours",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "1 million kilometers from Jupiter's center (archive geometry: 1,028,740 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2064224.json"
+      },
+      {
+        "text": "each pixel covers about 71 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2064224.json"
+      },
+      {
+        "text": "Juno later found that the Great Red Spot reaches about 500 kilometers below the cloud tops.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager's Methane-JST filter is centered at 0.619 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg2_wa_ch4js.html"
+      }
+    ]
+  }
+}

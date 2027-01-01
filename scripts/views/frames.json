@@ -1,0 +1,8067 @@
+{
+"1": {
+"time": "1979-07-12T18:01:33.940",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.06,
+"dist": 3195879.707,
+"phase": 154.741,
+"res": 220.9715,
+"lit": 0.027,
+"cut": false,
+"opus": "vg-iss-2-j-c2074354",
+"bodies": [
+"Adrastea",
+"Jupiter"
+],
+"rings": [
+"72493.6",
+"2999312.501"
+]
+},
+"2": {
+"time": "1979-07-11T00:02:22.000",
+"sc": 2,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 96.0,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.054,
+"cut": true,
+"opus": "vg-iss-2-j-c2069127",
+"bodies": [],
+"rings": [
+null,
+null
+]
+},
+"3": {
+"time": "1979-03-14T00:14:19.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 1.44,
+"dist": 9890774.117,
+"phase": 116.003,
+"res": 91.4925,
+"lit": 0.409,
+"cut": true,
+"opus": "vg-iss-1-j-c1664436",
+"bodies": [
+"Adrastea",
+"Amalthea",
+"Jupiter"
+],
+"rings": [
+"71530.688",
+"534081.432"
+]
+},
+"4": {
+"time": "1979-03-25T00:26:18.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 1.44,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.151,
+"cut": false,
+"opus": "vg-iss-1-j-c1697451",
+"bodies": [],
+"rings": [
+null,
+null
+]
+},
+"5": {
+"time": "1979-06-17T06:07:59.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 18797786.412,
+"phase": 37.013,
+"res": 173.88492,
+"lit": 0.439,
+"cut": true,
+"opus": "vg-iss-2-j-c1997902",
+"bodies": [
+"Adrastea",
+"Amalthea",
+"Jupiter"
+],
+"rings": [
+"71644.195",
+"1161811.886"
+]
+},
+"6": {
+"time": "1979-07-06T12:00:45.080",
+"sc": 2,
+"cam": "WAC",
+"filter": "Methane-JST",
+"exp": 1.92,
+"dist": 3775141.122,
+"phase": 20.055,
+"res": 261.02315,
+"lit": 0.326,
+"cut": false,
+"opus": "vg-iss-2-j-c2055624",
+"bodies": [
+"Adrastea",
+"Jupiter",
+"Metis"
+],
+"rings": [
+"71647.179",
+"2450106.53"
+]
+},
+"7": {
+"time": "1979-02-21T00:30:58.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 13899218.789,
+"phase": 24.074,
+"res": 128.57177,
+"lit": 0.874,
+"cut": true,
+"opus": "vg-iss-1-j-c1601457",
+"bodies": [
+"Adrastea",
+"Jupiter"
+],
+"rings": [
+"71635.314",
+"2120740.824"
+]
+},
+"8": {
+"time": "1979-06-22T01:24:47.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 15261184.125,
+"phase": 36.187,
+"res": 141.17034,
+"lit": 0.686,
+"cut": true,
+"opus": "vg-iss-2-j-c2012308",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71617.63",
+"811417.841"
+]
+},
+"9": {
+"time": "1979-06-22T19:16:47.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 14706465.028,
+"phase": 36.006,
+"res": 136.03903,
+"lit": 0.888,
+"cut": true,
+"opus": "vg-iss-2-j-c2014528",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71544.583",
+"773302.367"
+]
+},
+"10": {
+"time": "1979-02-19T12:46:58.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 15381134.106,
+"phase": 24.302,
+"res": 142.27991,
+"lit": 0.868,
+"cut": true,
+"opus": "vg-iss-1-j-c1597017",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71523.363",
+"2138056.327"
+]
+},
+"11": {
+"time": "1979-02-20T10:37:22.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 14476540.93,
+"phase": 24.171,
+"res": 133.91216,
+"lit": 0.723,
+"cut": true,
+"opus": "vg-iss-1-j-c1599735",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71661.301",
+"2431837.239"
+]
+},
+"12": {
+"time": "1979-07-08T01:56:45.080",
+"sc": 2,
+"cam": "WAC",
+"filter": "Methane-JST",
+"exp": 1.92,
+"dist": 2286605.184,
+"phase": 7.215,
+"res": 158.10188,
+"lit": 0.644,
+"cut": true,
+"opus": "vg-iss-2-j-c2060350",
+"bodies": [
+"Adrastea",
+"Jupiter",
+"Thebe"
+],
+"rings": [
+"71637.999",
+"1121841.411"
+]
+},
+"13": {
+"time": "1979-02-25T18:00:34.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 9110300.215,
+"phase": 22.586,
+"res": 84.27289,
+"lit": 0.832,
+"cut": true,
+"opus": "vg-iss-1-j-c1615649",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71631.792",
+"1494154.02"
+]
+},
+"14": {
+"time": "1979-07-01T06:35:58.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 8188696.499,
+"phase": 31.634,
+"res": 75.74779,
+"lit": 0.783,
+"cut": true,
+"opus": "vg-iss-2-j-c2039937",
+"bodies": [
+"Io",
+"Jupiter"
+],
+"rings": [
+"71571.895",
+"736169.215"
+]
+},
+"15": {
+"time": "1979-06-30T07:09:34.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 8966739.952,
+"phase": 32.517,
+"res": 82.94492,
+"lit": 0.6,
+"cut": true,
+"opus": "vg-iss-2-j-c2037019",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71617.656",
+"718761.24"
+]
+},
+"16": {
+"time": "1979-07-01T13:29:34.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 7957897.985,
+"phase": 31.338,
+"res": 73.61284,
+"lit": 0.814,
+"cut": true,
+"opus": "vg-iss-2-j-c2040814",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71508.04",
+"710292.242"
+]
+},
+"17": {
+"time": "1979-07-02T06:01:34.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 7400245.94,
+"phase": 30.548,
+"res": 68.4544,
+"lit": 0.872,
+"cut": true,
+"opus": "vg-iss-2-j-c2042854",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71668.637",
+"691936.874"
+]
+},
+"18": {
+"time": "1979-07-03T18:28:46.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 6147042.107,
+"phase": 28.261,
+"res": 56.86191,
+"lit": 0.942,
+"cut": true,
+"opus": "vg-iss-2-j-c2047428",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"102309.021",
+"661050.76"
+]
+},
+"19": {
+"time": "1979-02-25T15:38:10.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.72,
+"dist": 9212221.509,
+"phase": 22.637,
+"res": 85.21569,
+"lit": 0.97,
+"cut": true,
+"opus": "vg-iss-1-j-c1615351",
+"bodies": [
+"Amalthea",
+"Io",
+"Jupiter"
+],
+"rings": [
+"71555.347",
+"1291663.59"
+]
+},
+"20": {
+"time": "1979-07-03T08:31:10.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.72,
+"dist": 6493105.142,
+"phase": 28.978,
+"res": 60.06309,
+"lit": 0.955,
+"cut": true,
+"opus": "vg-iss-2-j-c2046201",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"688643.216",
+"693751.712"
+]
+},
+"21": {
+"time": "1979-07-08T09:04:46.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 1993647.551,
+"phase": 3.034,
+"res": 18.44181,
+"lit": 0.953,
+"cut": true,
+"opus": "vg-iss-2-j-c2061243",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"784359.096",
+"926860.842"
+]
+},
+"22": {
+"time": "1979-03-04T12:09:23.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.48,
+"dist": 1606347.337,
+"phase": 1.533,
+"res": 14.85917,
+"lit": 0.962,
+"cut": true,
+"opus": "vg-iss-1-j-c1635930",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"938242.785",
+"1100659.142"
+]
+},
+"23": {
+"time": "1979-07-03T06:46:22.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 6553490.259,
+"phase": 29.096,
+"res": 60.62167,
+"lit": 0.945,
+"cut": true,
+"opus": "vg-iss-2-j-c2045950",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71569.761",
+"556186.814"
+]
+},
+"24": {
+"time": "1979-03-04T18:01:23.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 1277614.938,
+"phase": 4.412,
+"res": 11.81831,
+"lit": 0.871,
+"cut": true,
+"opus": "vg-iss-1-j-c1636650",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"1058245.056",
+"1150927.064"
+]
+},
+"25": {
+"time": "1979-07-07T00:01:34.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.72,
+"dist": 3315665.866,
+"phase": 17.221,
+"res": 30.67086,
+"lit": 0.945,
+"cut": true,
+"opus": "vg-iss-2-j-c2057124",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"123295.559",
+"512513.538"
+]
+},
+"26": {
+"time": "1979-02-27T12:00:34.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 7287692.001,
+"phase": 21.407,
+"res": 67.41324,
+"lit": 0.965,
+"cut": true,
+"opus": "vg-iss-1-j-c1620919",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71700.748",
+"903622.901"
+]
+},
+"27": {
+"time": "1979-07-04T00:00:46.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 5953468.355,
+"phase": 27.825,
+"res": 55.07129,
+"lit": 0.941,
+"cut": true,
+"opus": "vg-iss-2-j-c2048123",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71546.081",
+"264624.344"
+]
+},
+"28": {
+"time": "1979-03-03T18:01:22.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 2562103.324,
+"phase": 10.615,
+"res": 23.70019,
+"lit": 0.929,
+"cut": true,
+"opus": "vg-iss-1-j-c1633650",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"689409.616",
+"1113817.464"
+]
+},
+"29": {
+"time": "1979-07-09T00:16:46.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 1363473.057,
+"phase": 14.746,
+"res": 12.61252,
+"lit": 0.956,
+"cut": true,
+"opus": "vg-iss-2-j-c2063143",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"1120564.295",
+"1182734.071"
+]
+},
+"30": {
+"time": "1979-07-07T06:03:10.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 3081248.842,
+"phase": 15.477,
+"res": 28.50244,
+"lit": 0.926,
+"cut": true,
+"opus": "vg-iss-2-j-c2057856",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"208760.603",
+"569385.974"
+]
+},
+"31": {
+"time": "1979-03-05T06:02:10.080",
+"sc": 1,
+"cam": "WAC",
+"filter": "Methane-JST",
+"exp": 1.92,
+"dist": 574839.53,
+"phase": 38.515,
+"res": 39.74591,
+"lit": 0.924,
+"cut": true,
+"opus": "vg-iss-1-j-c1638152",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71508.706",
+"141251.938"
+]
+},
+"32": {
+"time": "1979-07-09T18:00:45.520",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.48,
+"dist": 762136.492,
+"phase": 69.56,
+"res": 7.04998,
+"lit": 0.934,
+"cut": true,
+"opus": "vg-iss-2-j-c2065353",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"267361.383",
+"287429.862"
+]
+},
+"33": {
+"time": "1979-03-05T00:01:23.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.72,
+"dist": 928676.126,
+"phase": 14.934,
+"res": 8.59052,
+"lit": 0.9,
+"cut": true,
+"opus": "vg-iss-1-j-c1637420",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+null,
+null
+]
+},
+"34": {
+"time": "1979-07-09T08:47:56.080",
+"sc": 2,
+"cam": "WAC",
+"filter": "Methane-JST",
+"exp": 1.92,
+"dist": 1028739.575,
+"phase": 33.044,
+"res": 71.12975,
+"lit": 0.957,
+"cut": true,
+"opus": "vg-iss-2-j-c2064224",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71667.195",
+"146214.166"
+]
+},
+"35": {
+"time": "1979-03-02T00:31:46.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 4565027.194,
+"phase": 17.825,
+"res": 42.22781,
+"lit": 0.954,
+"cut": true,
+"opus": "vg-iss-1-j-c1628458",
+"bodies": [],
+"rings": [
+null,
+null
+]
+},
+"36": {
+"time": "1979-02-28T06:00:34.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 6492770.794,
+"phase": 20.672,
+"res": 60.05999,
+"lit": 0.937,
+"cut": true,
+"opus": "vg-iss-1-j-c1623149",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71533.418",
+"431321.678"
+]
+},
+"37": {
+"time": "1979-02-27T18:00:34.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 7023812.068,
+"phase": 21.182,
+"res": 64.97228,
+"lit": 0.928,
+"cut": true,
+"opus": "vg-iss-1-j-c1621649",
+"bodies": [
+"Adrastea",
+"Jupiter"
+],
+"rings": [
+"71593.122",
+"589824.02"
+]
+},
+"38": {
+"time": "1979-03-02T12:01:22.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 4026667.485,
+"phase": 16.558,
+"res": 37.24783,
+"lit": 0.935,
+"cut": true,
+"opus": "vg-iss-1-j-c1629920",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+null,
+null
+]
+},
+"39": {
+"time": "1979-07-08T14:51:58.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 1753599.388,
+"phase": 3.44,
+"res": 16.2213,
+"lit": 0.907,
+"cut": true,
+"opus": "vg-iss-2-j-c2061957",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"229808.187",
+"636257.997"
+]
+},
+"40": {
+"time": "1979-07-08T18:00:46.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.36,
+"dist": 1622683.835,
+"phase": 6.417,
+"res": 15.01029,
+"lit": 0.815,
+"cut": true,
+"opus": "vg-iss-2-j-c2062353",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71523.463",
+"184778.532"
+]
+},
+"41": {
+"time": "1979-07-06T06:00:46.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.72,
+"dist": 4001062.428,
+"phase": 21.226,
+"res": 37.01098,
+"lit": 0.903,
+"cut": true,
+"opus": "vg-iss-2-j-c2054853",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+"71553.677",
+"173956.277"
+]
+},
+"42": {
+"time": "1979-03-04T06:01:23.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 1938439.971,
+"phase": 5.621,
+"res": 17.93113,
+"lit": 0.915,
+"cut": true,
+"opus": "vg-iss-1-j-c1635150",
+"bodies": [
+"Jupiter"
+],
+"rings": [
+null,
+null
+]
+},
+"43": {
+"time": "1979-07-09T19:27:57.910",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 740433.482,
+"phase": 77.318,
+"res": 6.84922,
+"lit": 0.946,
+"cut": true,
+"opus": "vg-iss-2-j-c2065542",
+"bodies": [
+"Amalthea",
+"Jupiter"
+],
+"rings": [
+"174698.28",
+"199679.93"
+]
+},
+"44": {
+"time": "1979-07-10T05:03:55.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 2.88,
+"dist": 1176089.314,
+"phase": 141.671,
+"res": 10.87916,
+"lit": 0.135,
+"cut": false,
+"opus": "vg-iss-2-j-c2066742",
+"bodies": [
+"Io"
+],
+"rings": [
+"367374.67",
+"485007.959"
+]
+},
+"45": {
+"time": "1979-07-10T02:46:21.820",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 1148869.481,
+"phase": 128.065,
+"res": 10.62737,
+"lit": 0.05,
+"cut": true,
+"opus": "vg-iss-2-j-c2066450",
+"bodies": [
+"Io"
+],
+"rings": [
+"366592.95",
+"474856.738"
+]
+},
+"46": {
+"time": "1979-03-05T14:37:28.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 36104.795,
+"phase": 41.854,
+"res": 2.49638,
+"lit": 0.59,
+"cut": true,
+"opus": "vg-iss-1-j-c1639235",
+"bodies": [
+"Io"
+],
+"rings": [
+"422209.807",
+"425229.665"
+]
+},
+"47": {
+"time": "1979-03-05T06:18:11.640",
+"sc": 1,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 0.36,
+"dist": 377797.805,
+"phase": 10.48,
+"res": 3.49474,
+"lit": 0.859,
+"cut": true,
+"opus": "vg-iss-1-j-c1638211",
+"bodies": [
+"Io"
+],
+"rings": [
+"421350.85",
+"426346.487"
+]
+},
+"48": {
+"time": "1979-03-05T14:28:35.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 42371.271,
+"phase": 36.167,
+"res": 2.92966,
+"lit": 0.747,
+"cut": true,
+"opus": "vg-iss-1-j-c1639224",
+"bodies": [
+"Io"
+],
+"rings": [
+"420784.515",
+"424415.905"
+]
+},
+"49": {
+"time": "1979-03-05T02:50:59.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 448815.057,
+"phase": 6.001,
+"res": 4.15167,
+"lit": 0.749,
+"cut": true,
+"opus": "vg-iss-1-j-c1637752",
+"bodies": [
+"Io"
+],
+"rings": [
+"401414.157",
+"453817.314"
+]
+},
+"50": {
+"time": "1979-03-05T02:49:23.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 449399.452,
+"phase": 5.94,
+"res": 4.15707,
+"lit": 0.538,
+"cut": true,
+"opus": "vg-iss-1-j-c1637750",
+"bodies": [
+"Io"
+],
+"rings": [
+"389554.162",
+"443526.661"
+]
+},
+"51": {
+"time": "1979-03-05T13:50:59.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 71444.895,
+"phase": 23.739,
+"res": 4.93989,
+"lit": 0.611,
+"cut": true,
+"opus": "vg-iss-1-j-c1639137",
+"bodies": [
+"Io"
+],
+"rings": [
+"418513.103",
+"428006.955"
+]
+},
+"52": {
+"time": "1979-03-05T14:23:47.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 45899.032,
+"phase": 33.746,
+"res": 3.17358,
+"lit": 0.741,
+"cut": true,
+"opus": "vg-iss-1-j-c1639218",
+"bodies": [
+"Io"
+],
+"rings": [
+"420990.942",
+"425368.456"
+]
+},
+"53": {
+"time": "1979-03-05T11:50:11.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 171841.859,
+"phase": 12.351,
+"res": 1.58959,
+"lit": 0.694,
+"cut": true,
+"opus": "vg-iss-1-j-c1638906",
+"bodies": [
+"Io"
+],
+"rings": [
+"418355.288",
+"423274.598"
+]
+},
+"54": {
+"time": "1979-03-05T11:43:47.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 177146.337,
+"phase": 12.049,
+"res": 1.63865,
+"lit": 0.808,
+"cut": true,
+"opus": "vg-iss-1-j-c1638858",
+"bodies": [
+"Io"
+],
+"rings": [
+"417540.874",
+"422467.888"
+]
+},
+"55": {
+"time": "1979-03-05T14:30:59.910",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 40639.062,
+"phase": 37.533,
+"res": 0.37592,
+"lit": 0.971,
+"cut": true,
+"opus": "vg-iss-1-j-c1639227",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"56": {
+"time": "1979-03-05T14:43:04.910",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 32397.292,
+"phase": 46.53,
+"res": 0.29968,
+"lit": 0.932,
+"cut": true,
+"opus": "vg-iss-1-j-c1639242",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"57": {
+"time": "1979-03-05T14:41:28.940",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.06,
+"dist": 33431.859,
+"phase": 45.09,
+"res": 0.30925,
+"lit": 0.932,
+"cut": true,
+"opus": "vg-iss-1-j-c1639240",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"58": {
+"time": "1979-03-05T14:26:11.910",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 44123.224,
+"phase": 34.91,
+"res": 0.40815,
+"lit": 0.945,
+"cut": true,
+"opus": "vg-iss-1-j-c1639221",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"59": {
+"time": "1979-03-05T12:47:47.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 0.48,
+"dist": 123599.854,
+"phase": 15.935,
+"res": 1.14333,
+"lit": 0.965,
+"cut": true,
+"opus": "vg-iss-1-j-c1639018",
+"bodies": [
+"Io"
+],
+"rings": [
+"422884.464",
+"423581.416"
+]
+},
+"60": {
+"time": "1979-03-05T14:29:23.910",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 41790.09,
+"phase": 36.611,
+"res": 0.38657,
+"lit": 0.967,
+"cut": true,
+"opus": "vg-iss-1-j-c1639225",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"61": {
+"time": "1979-03-05T13:59:47.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 64418.13,
+"phase": 25.674,
+"res": 0.59589,
+"lit": 0.986,
+"cut": true,
+"opus": "vg-iss-1-j-c1639148",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"62": {
+"time": "1979-03-05T12:15:47.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 150460.698,
+"phase": 13.731,
+"res": 1.3918,
+"lit": 0.974,
+"cut": true,
+"opus": "vg-iss-1-j-c1638938",
+"bodies": [
+"Io"
+],
+"rings": [
+"419498.35",
+"423072.594"
+]
+},
+"63": {
+"time": "1979-03-05T13:38:59.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 81154.399,
+"phase": 21.607,
+"res": 0.7507,
+"lit": 0.949,
+"cut": true,
+"opus": "vg-iss-1-j-c1639122",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"64": {
+"time": "1979-03-05T14:36:40.940",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.06,
+"dist": 36650.175,
+"phase": 41.265,
+"res": 0.33902,
+"lit": 0.956,
+"cut": true,
+"opus": "vg-iss-1-j-c1639234",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"65": {
+"time": "1979-03-05T13:29:23.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 89007.945,
+"phase": 20.206,
+"res": 0.82335,
+"lit": 0.959,
+"cut": true,
+"opus": "vg-iss-1-j-c1639110",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"66": {
+"time": "1979-03-05T13:51:47.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 70801.277,
+"phase": 23.901,
+"res": 0.65493,
+"lit": 0.974,
+"cut": true,
+"opus": "vg-iss-1-j-c1639138",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"67": {
+"time": "1979-03-05T13:50:11.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 72086.781,
+"phase": 23.581,
+"res": 0.66682,
+"lit": 0.967,
+"cut": true,
+"opus": "vg-iss-1-j-c1639136",
+"bodies": [
+"Io"
+],
+"rings": [
+"421957.521",
+"421989.193"
+]
+},
+"68": {
+"time": "1979-03-05T13:35:47.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 83764.774,
+"phase": 21.114,
+"res": 0.77485,
+"lit": 0.941,
+"cut": true,
+"opus": "vg-iss-1-j-c1639118",
+"bodies": [
+"Io"
+],
+"rings": [
+"422956.329",
+"423704.601"
+]
+},
+"69": {
+"time": "1979-03-05T12:42:59.640",
+"sc": 1,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 0.36,
+"dist": 127625.108,
+"phase": 15.562,
+"res": 1.18057,
+"lit": 0.981,
+"cut": true,
+"opus": "vg-iss-1-j-c1639012",
+"bodies": [
+"Io"
+],
+"rings": [
+"422076.059",
+"422727.452"
+]
+},
+"70": {
+"time": "1979-03-05T13:08:35.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 106215.246,
+"phase": 17.792,
+"res": 0.98252,
+"lit": 0.973,
+"cut": true,
+"opus": "vg-iss-1-j-c1639044",
+"bodies": [
+"Io"
+],
+"rings": [
+"421366.396",
+"421958.721"
+]
+},
+"71": {
+"time": "1979-03-05T12:36:35.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 132998.628,
+"phase": 15.09,
+"res": 1.23028,
+"lit": 0.955,
+"cut": true,
+"opus": "vg-iss-1-j-c1639004",
+"bodies": [
+"Io"
+],
+"rings": [
+"421321.132",
+"422013.609"
+]
+},
+"72": {
+"time": "1979-03-05T12:41:23.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 128968.717,
+"phase": 15.441,
+"res": 1.193,
+"lit": 0.964,
+"cut": true,
+"opus": "vg-iss-1-j-c1639010",
+"bodies": [
+"Io"
+],
+"rings": [
+"421792.518",
+"422560.835"
+]
+},
+"73": {
+"time": "1979-03-05T14:58:16.910",
+"sc": 1,
+"cam": "WAC",
+"filter": "Green",
+"exp": 0.09,
+"dist": 24042.501,
+"phase": 65.9,
+"res": 1.66236,
+"lit": 0.627,
+"cut": true,
+"opus": "vg-iss-1-j-c1639301",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"74": {
+"time": "1979-03-05T14:56:40.910",
+"sc": 1,
+"cam": "WAC",
+"filter": "Green",
+"exp": 0.09,
+"dist": 24753.791,
+"phase": 63.283,
+"res": 1.71154,
+"lit": 0.974,
+"cut": true,
+"opus": "vg-iss-1-j-c1639259",
+"bodies": [
+"Io"
+],
+"rings": [
+"422049.944",
+"422381.963"
+]
+},
+"75": {
+"time": "1979-03-05T13:03:47.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 110214.588,
+"phase": 17.324,
+"res": 1.01952,
+"lit": 0.96,
+"cut": true,
+"opus": "vg-iss-1-j-c1639038",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"76": {
+"time": "1979-03-05T14:40:40.880",
+"sc": 1,
+"cam": "WAC",
+"filter": "Blue",
+"exp": 0.12,
+"dist": 33957.224,
+"phase": 44.403,
+"res": 2.34789,
+"lit": 0.849,
+"cut": true,
+"opus": "vg-iss-1-j-c1639239",
+"bodies": [
+"Io"
+],
+"rings": [
+"425447.611",
+"425447.611"
+]
+},
+"77": {
+"time": "1979-03-05T13:56:35.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 66962.245,
+"phase": 24.927,
+"res": 0.61942,
+"lit": 0.856,
+"cut": true,
+"opus": "vg-iss-1-j-c1639144",
+"bodies": [
+"Io"
+],
+"rings": [
+"427891.497",
+"428008.766"
+]
+},
+"78": {
+"time": "1979-03-05T14:01:23.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 63151.155,
+"phase": 26.069,
+"res": 0.58417,
+"lit": 0.856,
+"cut": true,
+"opus": "vg-iss-1-j-c1639150",
+"bodies": [
+"Io"
+],
+"rings": [
+"427644.766",
+"427689.179"
+]
+},
+"79": {
+"time": "1979-03-05T14:06:11.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 59372.586,
+"phase": 27.35,
+"res": 0.54921,
+"lit": 0.432,
+"cut": true,
+"opus": "vg-iss-1-j-c1639156",
+"bodies": [
+"Io"
+],
+"rings": [
+"427156.928",
+"427733.825"
+]
+},
+"80": {
+"time": "1979-03-05T14:09:23.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 56874.143,
+"phase": 28.293,
+"res": 0.5261,
+"lit": 0.474,
+"cut": true,
+"opus": "vg-iss-1-j-c1639200",
+"bodies": [
+"Io"
+],
+"rings": [
+"426320.596",
+"426796.751"
+]
+},
+"81": {
+"time": "1979-03-05T13:45:23.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 75959.248,
+"phase": 22.683,
+"res": 0.70264,
+"lit": 0.741,
+"cut": true,
+"opus": "vg-iss-1-j-c1639130",
+"bodies": [
+"Io"
+],
+"rings": [
+"424995.136",
+"426567.318"
+]
+},
+"82": {
+"time": "1979-03-05T13:40:35.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 79852.655,
+"phase": 21.864,
+"res": 0.73866,
+"lit": 0.94,
+"cut": true,
+"opus": "vg-iss-1-j-c1639124",
+"bodies": [
+"Io"
+],
+"rings": [
+"426918.219",
+"427483.895"
+]
+},
+"83": {
+"time": "1979-03-05T14:02:59.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 61887.785,
+"phase": 26.48,
+"res": 0.57248,
+"lit": 0.946,
+"cut": true,
+"opus": "vg-iss-1-j-c1639152",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"84": {
+"time": "1979-03-05T13:14:59.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 100899.514,
+"phase": 18.462,
+"res": 0.93335,
+"lit": 0.892,
+"cut": true,
+"opus": "vg-iss-1-j-c1639052",
+"bodies": [
+"Io"
+],
+"rings": [
+"428680.439",
+"429268.329"
+]
+},
+"85": {
+"time": "1979-03-05T13:24:35.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 92960.09,
+"phase": 19.582,
+"res": 0.85991,
+"lit": 0.818,
+"cut": true,
+"opus": "vg-iss-1-j-c1639104",
+"bodies": [
+"Io"
+],
+"rings": [
+"428484.895",
+"429192.401"
+]
+},
+"86": {
+"time": "1979-03-05T13:06:59.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 107549.469,
+"phase": 17.632,
+"res": 0.99486,
+"lit": 0.663,
+"cut": true,
+"opus": "vg-iss-1-j-c1639042",
+"bodies": [
+"Io"
+],
+"rings": [
+"427218.363",
+"429672.093"
+]
+},
+"87": {
+"time": "1979-03-05T12:23:47.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 143748.926,
+"phase": 14.225,
+"res": 1.32972,
+"lit": 0.942,
+"cut": true,
+"opus": "vg-iss-1-j-c1638948",
+"bodies": [
+"Io"
+],
+"rings": [
+"420737.713",
+"424145.267"
+]
+},
+"88": {
+"time": "1979-03-05T13:30:59.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 87694.507,
+"phase": 20.424,
+"res": 0.8112,
+"lit": 0.934,
+"cut": true,
+"opus": "vg-iss-1-j-c1639112",
+"bodies": [
+"Io"
+],
+"rings": [
+null,
+null
+]
+},
+"89": {
+"time": "1979-07-05T10:00:45.560",
+"sc": 2,
+"cam": "NAC",
+"filter": "UV",
+"exp": 1.44,
+"dist": 4074974.907,
+"phase": 24.581,
+"res": 37.69469,
+"lit": 0.093,
+"cut": true,
+"opus": "vg-iss-2-j-c2052353",
+"bodies": [
+"Europa",
+"Jupiter"
+],
+"rings": [
+"502658.355",
+"900008.327"
+]
+},
+"90": {
+"time": "1979-07-09T14:26:21.760",
+"sc": 2,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 0.24,
+"dist": 242113.159,
+"phase": 87.401,
+"res": 2.23962,
+"lit": 0.512,
+"cut": true,
+"opus": "vg-iss-2-j-c2064925",
+"bodies": [
+"Europa"
+],
+"rings": [
+"650833.286",
+"656634.393"
+]
+},
+"91": {
+"time": "1979-07-09T15:11:57.880",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 227785.504,
+"phase": 93.517,
+"res": 2.10708,
+"lit": 0.711,
+"cut": true,
+"opus": "vg-iss-2-j-c2065022",
+"bodies": [
+"Europa"
+],
+"rings": [
+"655314.125",
+"659363.754"
+]
+},
+"92": {
+"time": "1979-07-09T14:14:21.520",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 246426.606,
+"phase": 85.886,
+"res": 2.27952,
+"lit": 0.639,
+"cut": true,
+"opus": "vg-iss-2-j-c2064910",
+"bodies": [
+"Europa"
+],
+"rings": [
+"653992.563",
+"659181.243"
+]
+},
+"93": {
+"time": "1979-07-09T16:42:21.880",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 209765.585,
+"phase": 106.984,
+"res": 1.94039,
+"lit": 0.465,
+"cut": true,
+"opus": "vg-iss-2-j-c2065215",
+"bodies": [
+"Europa"
+],
+"rings": [
+"659234.941",
+"661843.635"
+]
+},
+"94": {
+"time": "1979-07-09T05:00:46.880",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 110739.423,
+"phase": 42.873,
+"res": 1.02437,
+"lit": 0.988,
+"cut": true,
+"opus": "vg-iss-2-j-c2063738",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+null,
+null
+]
+},
+"95": {
+"time": "1979-03-05T23:10:11.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 0.48,
+"dist": 225661.92,
+"phase": 54.467,
+"res": 2.08744,
+"lit": 0.884,
+"cut": true,
+"opus": "vg-iss-1-j-c1640316",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+null,
+null
+]
+},
+"96": {
+"time": "1979-03-05T22:28:35.640",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.36,
+"dist": 264772.487,
+"phase": 49.803,
+"res": 2.44922,
+"lit": 0.955,
+"cut": true,
+"opus": "vg-iss-1-j-c1640224",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1074200.533",
+"1078720.58"
+]
+},
+"97": {
+"time": "1979-03-05T22:55:46.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 1.44,
+"dist": 238964.927,
+"phase": 52.683,
+"res": 2.21049,
+"lit": 0.938,
+"cut": true,
+"opus": "vg-iss-1-j-c1640258",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+null,
+null
+]
+},
+"98": {
+"time": "1979-03-05T23:21:23.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.72,
+"dist": 215530.023,
+"phase": 56.003,
+"res": 1.99371,
+"lit": 0.948,
+"cut": true,
+"opus": "vg-iss-1-j-c1640330",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1069078.382",
+"1072902.277"
+]
+},
+"99": {
+"time": "1979-07-09T00:00:46.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Orange",
+"exp": 0.96,
+"dist": 309240.378,
+"phase": 24.171,
+"res": 2.86056,
+"lit": 0.96,
+"cut": true,
+"opus": "vg-iss-2-j-c2063123",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+null,
+null
+]
+},
+"100": {
+"time": "1979-03-05T22:49:23.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.96,
+"dist": 244957.663,
+"phase": 51.952,
+"res": 2.26593,
+"lit": 0.666,
+"cut": true,
+"opus": "vg-iss-1-j-c1640250",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1120280.114",
+"1130001.021"
+]
+},
+"101": {
+"time": "1979-03-05T22:10:59.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 281897.12,
+"phase": 48.217,
+"res": 2.60763,
+"lit": 0.524,
+"cut": true,
+"opus": "vg-iss-1-j-c1640202",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1126468.226",
+"1158210.656"
+]
+},
+"102": {
+"time": "1979-03-05T22:18:59.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 274075.048,
+"phase": 48.915,
+"res": 2.53527,
+"lit": 0.948,
+"cut": true,
+"opus": "vg-iss-1-j-c1640212",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1104131.271",
+"1121001.446"
+]
+},
+"103": {
+"time": "1979-03-06T00:02:59.820",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 179896.463,
+"phase": 63.169,
+"res": 1.66409,
+"lit": 0.698,
+"cut": true,
+"opus": "vg-iss-1-j-c1640422",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1078489.352",
+"1086930.027"
+]
+},
+"104": {
+"time": "1979-03-05T22:34:59.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 258622.078,
+"phase": 50.431,
+"res": 2.39233,
+"lit": 0.586,
+"cut": true,
+"opus": "vg-iss-1-j-c1640232",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1059313.236",
+"1077044.704"
+]
+},
+"105": {
+"time": "1979-03-05T22:09:22.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "UV",
+"exp": 1.44,
+"dist": 283478.625,
+"phase": 48.082,
+"res": 2.62226,
+"lit": 0.516,
+"cut": true,
+"opus": "vg-iss-1-j-c1640200",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"1063447.4",
+"1094001.588"
+]
+},
+"106": {
+"time": "1979-07-08T05:27:10.820",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 1232585.414,
+"phase": 16.143,
+"res": 11.40177,
+"lit": 0.265,
+"cut": false,
+"opus": "vg-iss-2-j-c2060811",
+"bodies": [
+"Ganymede"
+],
+"rings": [
+"991762.353",
+"1119683.048"
+]
+},
+"107": {
+"time": "1979-03-06T17:00:34.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 126672.731,
+"phase": 86.762,
+"res": 1.17176,
+"lit": 0.613,
+"cut": true,
+"opus": "vg-iss-1-j-c1642534",
+"bodies": [
+"Callisto"
+],
+"rings": [
+"1896207.876",
+"1897699.584"
+]
+},
+"108": {
+"time": "1979-07-08T09:42:22.520",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.642,
+"cut": true,
+"opus": "vg-iss-2-j-c2061330",
+"bodies": [],
+"rings": [
+"1861879.02",
+"1866194.53"
+]
+},
+"109": {
+"time": "1979-07-08T03:59:10.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 387583.216,
+"phase": 34.017,
+"res": 3.58526,
+"lit": 0.539,
+"cut": true,
+"opus": "vg-iss-2-j-c2060621",
+"bodies": [
+"Callisto"
+],
+"rings": [
+"1862346.932",
+"1876369.214"
+]
+},
+"110": {
+"time": "1979-03-06T18:00:34.910",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.09,
+"dist": 135009.38,
+"phase": 106.073,
+"res": 9.3349,
+"lit": 0.098,
+"cut": false,
+"opus": "vg-iss-1-j-c1642649",
+"bodies": [
+"Callisto"
+],
+"rings": [
+"1888519.287",
+"1899478.608"
+]
+},
+"111": {
+"time": "1979-07-07T09:28:46.960",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.04,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.284,
+"cut": false,
+"opus": "vg-iss-2-j-c2058313",
+"bodies": [],
+"rings": [
+"1895440.206",
+"1949676.065"
+]
+},
+"112": {
+"time": "1981-08-15T05:07:57.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 2.88,
+"dist": 11029386.667,
+"phase": 7.362,
+"res": 102.02499,
+"lit": 0.887,
+"cut": true,
+"opus": "vg-iss-2-s-c4367747",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60292.422",
+"365932.716"
+]
+},
+"113": {
+"time": "1980-12-02T18:04:19.640",
+"sc": 1,
+"cam": "NAC",
+"filter": "UV",
+"exp": 15.36,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.063,
+"cut": false,
+"opus": "vg-iss-1-s-c3553654",
+"bodies": [],
+"rings": [
+null,
+null
+]
+},
+"114": {
+"time": "1981-09-01T00:02:18.160",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 3.84,
+"dist": 6178991.578,
+"phase": 93.531,
+"res": 427.23167,
+"lit": 0.151,
+"cut": false,
+"opus": "vg-iss-2-s-c4418125",
+"bodies": [
+"Aegaeon",
+"Anthe",
+"Atlas",
+"Daphnis",
+"Enceladus",
+"Epimetheus",
+"Janus",
+"Methone",
+"Mimas",
+"Pallene",
+"Pan",
+"Pandora",
+"Prometheus",
+"Saturn",
+"Telesto"
+],
+"rings": [
+"60340.925",
+"448796.814"
+]
+},
+"115": {
+"time": "1981-08-29T03:26:17.240",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 5.76,
+"dist": 3367958.677,
+"phase": 96.077,
+"res": 232.86949,
+"lit": 0.392,
+"cut": true,
+"opus": "vg-iss-2-s-c4409540",
+"bodies": [
+"Atlas",
+"Daphnis",
+"Epimetheus",
+"Janus",
+"Methone",
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60290.192",
+"300818.533"
+]
+},
+"116": {
+"time": "1980-11-15T08:19:44.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 3429537.767,
+"phase": 122.331,
+"res": 237.12723,
+"lit": 0.234,
+"cut": true,
+"opus": "vg-iss-1-s-c3501443",
+"bodies": [
+"Atlas",
+"Daphnis",
+"Janus",
+"Saturn"
+],
+"rings": [
+"60439.367",
+"372141.007"
+]
+},
+"117": {
+"time": "1980-11-16T09:30:08.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 4849493.013,
+"phase": 120.933,
+"res": 335.30666,
+"lit": 0.181,
+"cut": false,
+"opus": "vg-iss-1-s-c3504611",
+"bodies": [
+"Aegaeon",
+"Atlas",
+"Daphnis",
+"Epimetheus",
+"Janus",
+"Pan",
+"Pandora",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60593.157",
+"499008.008"
+]
+},
+"118": {
+"time": "1980-11-19T09:10:08.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 8839855.897,
+"phase": 119.42,
+"res": 611.21081,
+"lit": 0.06,
+"cut": false,
+"opus": "vg-iss-1-s-c3513549",
+"bodies": [
+"Aegaeon",
+"Anthe",
+"Atlas",
+"Calypso",
+"Daphnis",
+"Dione",
+"Enceladus",
+"Epimetheus",
+"Janus",
+"Methone",
+"Mimas",
+"Pallene",
+"Pan",
+"Pandora",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60603.517",
+"931551.125"
+]
+},
+"119": {
+"time": "1981-08-03T12:25:32.160",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 3.84,
+"dist": 22036417.713,
+"phase": 6.823,
+"res": 203.84319,
+"lit": 0.303,
+"cut": true,
+"opus": "vg-iss-2-s-c4332654",
+"bodies": [
+"Aegaeon",
+"Daphnis",
+"Enceladus",
+"Epimetheus",
+"Pallene",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60785.471",
+"734738.158"
+]
+},
+"120": {
+"time": "1980-10-26T00:02:55.120",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 2.88,
+"dist": 24220007.959,
+"phase": 12.979,
+"res": 224.04203,
+"lit": 0.372,
+"cut": true,
+"opus": "vg-iss-1-s-c3440422",
+"bodies": [
+"Daphnis",
+"Helene",
+"Pan",
+"Pandora",
+"Rhea",
+"Saturn"
+],
+"rings": [
+"60333.687",
+"912157.547"
+]
+},
+"121": {
+"time": "1981-08-10T06:02:09.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "UV",
+"exp": 15.36,
+"dist": 15718053.898,
+"phase": 6.975,
+"res": 145.39651,
+"lit": 0.585,
+"cut": true,
+"opus": "vg-iss-2-s-c4352855",
+"bodies": [
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60324.938",
+"710908.094"
+]
+},
+"122": {
+"time": "1980-11-01T06:06:56.080",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 1.92,
+"dist": 15958635.191,
+"phase": 12.959,
+"res": 147.62196,
+"lit": 0.694,
+"cut": true,
+"opus": "vg-iss-1-s-c3459157",
+"bodies": [
+"Calypso",
+"Saturn"
+],
+"rings": [
+"60339.924",
+"901135.799"
+]
+},
+"123": {
+"time": "1981-08-09T06:03:11.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 1.92,
+"dist": 16658244.238,
+"phase": 6.934,
+"res": 154.09354,
+"lit": 0.635,
+"cut": true,
+"opus": "vg-iss-2-s-c4349856",
+"bodies": [
+"Saturn",
+"Tethys"
+],
+"rings": [
+"60338.563",
+"530482.353"
+]
+},
+"124": {
+"time": "1980-11-04T00:02:08.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 1.44,
+"dist": 12318136.779,
+"phase": 13.036,
+"res": 113.9463,
+"lit": 0.568,
+"cut": true,
+"opus": "vg-iss-1-s-c3467421",
+"bodies": [
+"Calypso",
+"Enceladus",
+"Saturn"
+],
+"rings": [
+"60380.466",
+"518218.455"
+]
+},
+"125": {
+"time": "1981-08-10T00:02:57.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "UV",
+"exp": 15.36,
+"dist": 15952831.111,
+"phase": 6.964,
+"res": 147.56827,
+"lit": 0.533,
+"cut": true,
+"opus": "vg-iss-2-s-c4352126",
+"bodies": [
+"Aegaeon",
+"Daphnis",
+"Methone",
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60273.288",
+"508914.221"
+]
+},
+"126": {
+"time": "1981-08-09T00:16:47.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 1.92,
+"dist": 16884397.11,
+"phase": 6.925,
+"res": 156.18552,
+"lit": 0.396,
+"cut": true,
+"opus": "vg-iss-2-s-c4349143",
+"bodies": [
+"Aegaeon",
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60294.222",
+"594477.281"
+]
+},
+"127": {
+"time": "1981-08-24T00:15:47.480",
+"sc": 2,
+"cam": "WAC",
+"filter": "Methane-JST",
+"exp": 11.52,
+"dist": 2483163.603,
+"phase": 13.136,
+"res": 171.69244,
+"lit": 0.481,
+"cut": true,
+"opus": "vg-iss-2-s-c4394142",
+"bodies": [
+"Aegaeon",
+"Atlas",
+"Janus",
+"Saturn",
+"Telesto"
+],
+"rings": [
+"60284.761",
+"591347.345"
+]
+},
+"128": {
+"time": "1981-08-24T12:02:22.040",
+"sc": 2,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 0.96,
+"dist": 1972758.606,
+"phase": 15.049,
+"res": 136.4017,
+"lit": 0.733,
+"cut": true,
+"opus": "vg-iss-2-s-c4395625",
+"bodies": [
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60280.269",
+"476097.812"
+]
+},
+"129": {
+"time": "1981-08-16T12:25:33.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 2.88,
+"dist": 9789649.622,
+"phase": 7.55,
+"res": 90.55707,
+"lit": 0.757,
+"cut": true,
+"opus": "vg-iss-2-s-c4371654",
+"bodies": [
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60270.315",
+"475425.097"
+]
+},
+"130": {
+"time": "1981-09-02T00:05:18.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "UV",
+"exp": 15.36,
+"dist": 7147160.532,
+"phase": 93.126,
+"res": 66.11329,
+"lit": 0.581,
+"cut": true,
+"opus": "vg-iss-2-s-c4421129",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60272.286",
+"119876.476"
+]
+},
+"131": {
+"time": "1981-08-23T18:01:33.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 1.92,
+"dist": 2749559.023,
+"phase": 12.411,
+"res": 25.43421,
+"lit": 0.923,
+"cut": true,
+"opus": "vg-iss-2-s-c4393354",
+"bodies": [
+"Saturn"
+],
+"rings": [
+null,
+null
+]
+},
+"132": {
+"time": "1980-11-12T13:08:33.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 749474.462,
+"phase": 29.373,
+"res": 6.93285,
+"lit": 0.027,
+"cut": false,
+"opus": "vg-iss-1-s-c3493044",
+"bodies": [
+"Atlas"
+],
+"rings": [
+"136698.536",
+"149116.414"
+]
+},
+"133": {
+"time": "1981-08-26T03:03:51.320",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 7.68,
+"dist": 162697.991,
+"phase": 127.187,
+"res": 11.24937,
+"lit": 0.028,
+"cut": false,
+"opus": "vg-iss-2-s-c4400512",
+"bodies": [],
+"rings": [
+"137849.481",
+"142078.14"
+]
+},
+"134": {
+"time": "1981-08-26T04:21:34.640",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 173438.558,
+"phase": 165.757,
+"res": 11.992,
+"lit": 0.019,
+"cut": false,
+"opus": "vg-iss-2-s-c4400649",
+"bodies": [
+"Pandora"
+],
+"rings": [
+"137610.652",
+"3048573.611"
+]
+},
+"135": {
+"time": "1980-11-12T16:34:09.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 538189.337,
+"phase": 36.979,
+"res": 4.97841,
+"lit": 0.942,
+"cut": true,
+"opus": "vg-iss-1-s-c3493501",
+"bodies": [],
+"rings": [
+"81858.138",
+"87399.904"
+]
+},
+"136": {
+"time": "1981-08-25T18:14:22.520",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 569269.486,
+"phase": 35.957,
+"res": 39.36078,
+"lit": 0.956,
+"cut": true,
+"opus": "vg-iss-2-s-c4399413",
+"bodies": [],
+"rings": [
+"99756.576",
+"140016.578"
+]
+},
+"137": {
+"time": "1981-08-25T21:35:58.520",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 395895.545,
+"phase": 47.92,
+"res": 27.37326,
+"lit": 0.953,
+"cut": true,
+"opus": "vg-iss-2-s-c4399825",
+"bodies": [],
+"rings": [
+"107219.202",
+"141219.913"
+]
+},
+"138": {
+"time": "1980-11-17T05:03:41.240",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 5.76,
+"dist": 5944130.975,
+"phase": 120.312,
+"res": 54.98492,
+"lit": 0.481,
+"cut": true,
+"opus": "vg-iss-1-s-c3507038",
+"bodies": [
+"Prometheus"
+],
+"rings": [
+"109494.205",
+"202894.687"
+]
+},
+"139": {
+"time": "1981-08-25T22:08:46.280",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 367487.624,
+"phase": 50.939,
+"res": 25.40906,
+"lit": 0.742,
+"cut": true,
+"opus": "vg-iss-2-s-c4399903",
+"bodies": [],
+"rings": [
+"118546.835",
+"145865.307"
+]
+},
+"140": {
+"time": "1981-08-25T22:21:34.520",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 356420.377,
+"phase": 52.248,
+"res": 24.64384,
+"lit": 0.712,
+"cut": true,
+"opus": "vg-iss-2-s-c4399922",
+"bodies": [
+"Prometheus"
+],
+"rings": [
+"118606.545",
+"147377.251"
+]
+},
+"141": {
+"time": "1981-08-18T15:03:09.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 7773237.128,
+"phase": 8.012,
+"res": 71.90468,
+"lit": 0.57,
+"cut": true,
+"opus": "vg-iss-2-s-c4378011",
+"bodies": [
+"Daphnis",
+"Pandora"
+],
+"rings": [
+"62576.22",
+"251962.806"
+]
+},
+"142": {
+"time": "1980-11-14T00:00:31.160",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 3.84,
+"dist": 1567644.129,
+"phase": 127.891,
+"res": 108.39102,
+"lit": 0.441,
+"cut": true,
+"opus": "vg-iss-1-s-c3497419",
+"bodies": [
+"Aegaeon",
+"Saturn"
+],
+"rings": [
+"60290.601",
+"239576.32"
+]
+},
+"143": {
+"time": "1980-11-15T04:09:20.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 3192347.49,
+"phase": 122.684,
+"res": 220.72727,
+"lit": 0.252,
+"cut": true,
+"opus": "vg-iss-1-s-c3500930",
+"bodies": [
+"Daphnis",
+"Janus",
+"Mimas",
+"Pan",
+"Saturn"
+],
+"rings": [
+"60411.906",
+"375683.65"
+]
+},
+"144": {
+"time": "1981-08-13T16:03:11.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 12493507.241,
+"phase": 7.197,
+"res": 115.56853,
+"lit": 0.565,
+"cut": true,
+"opus": "vg-iss-2-s-c4363126",
+"bodies": [
+"Atlas",
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60332.574",
+"394055.596"
+]
+},
+"145": {
+"time": "1981-08-13T13:00:47.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 12613344.508,
+"phase": 7.186,
+"res": 116.67706,
+"lit": 0.547,
+"cut": true,
+"opus": "vg-iss-2-s-c4362738",
+"bodies": [
+"Aegaeon",
+"Anthe",
+"Daphnis",
+"Pallene",
+"Pan",
+"Saturn"
+],
+"rings": [
+"60276.402",
+"329317.465"
+]
+},
+"146": {
+"time": "1981-08-13T20:03:11.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 12335783.579,
+"phase": 7.212,
+"res": 114.10954,
+"lit": 0.641,
+"cut": true,
+"opus": "vg-iss-2-s-c4363626",
+"bodies": [
+"Janus",
+"Mimas",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60341.47",
+"302721.775"
+]
+},
+"147": {
+"time": "1981-08-14T07:02:23.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 11902308.598,
+"phase": 7.257,
+"res": 110.09977,
+"lit": 0.366,
+"cut": true,
+"opus": "vg-iss-2-s-c4365010",
+"bodies": [
+"Aegaeon",
+"Daphnis",
+"Janus",
+"Pan",
+"Saturn"
+],
+"rings": [
+"60491.696",
+"308885.453"
+]
+},
+"148": {
+"time": "1981-08-14T18:03:11.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 11467377.523,
+"phase": 7.307,
+"res": 106.07654,
+"lit": 0.313,
+"cut": true,
+"opus": "vg-iss-2-s-c4366356",
+"bodies": [
+"Anthe",
+"Atlas",
+"Epimetheus",
+"Janus",
+"Pandora",
+"Prometheus",
+"Tethys"
+],
+"rings": [
+"63676.743",
+"352680.735"
+]
+},
+"149": {
+"time": "1980-11-12T13:28:32.080",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 729008.134,
+"phase": 29.91,
+"res": 50.40553,
+"lit": 0.322,
+"cut": true,
+"opus": "vg-iss-1-s-c3493109",
+"bodies": [
+"Aegaeon"
+],
+"rings": [
+"85667.454",
+"376469.173"
+]
+},
+"150": {
+"time": "1980-11-10T23:55:45.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 2937033.212,
+"phase": 15.67,
+"res": 27.1684,
+"lit": 0.818,
+"cut": true,
+"opus": "vg-iss-1-s-c3488413",
+"bodies": [],
+"rings": [
+"83169.468",
+"204394.934"
+]
+},
+"151": {
+"time": "1980-11-12T21:45:20.560",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 1.44,
+"dist": 236757.765,
+"phase": 76.239,
+"res": 16.37005,
+"lit": 0.945,
+"cut": true,
+"opus": "vg-iss-1-s-c3494133",
+"bodies": [],
+"rings": [
+"112966.235",
+"126152.852"
+]
+},
+"152": {
+"time": "1981-08-25T18:31:58.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 554305.84,
+"phase": 36.704,
+"res": 5.12749,
+"lit": 0.92,
+"cut": true,
+"opus": "vg-iss-2-s-c4399432",
+"bodies": [],
+"rings": [
+"97214.587",
+"102910.431"
+]
+},
+"153": {
+"time": "1980-11-15T05:22:57.080",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 3262139.89,
+"phase": 122.575,
+"res": 30.17573,
+"lit": 0.923,
+"cut": true,
+"opus": "vg-iss-1-s-c3501102",
+"bodies": [],
+"rings": [
+"93218.239",
+"129535.284"
+]
+},
+"154": {
+"time": "1981-08-23T19:19:10.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 2694518.546,
+"phase": 12.549,
+"res": 24.92507,
+"lit": 0.953,
+"cut": true,
+"opus": "vg-iss-2-s-c4393531",
+"bodies": [],
+"rings": [
+"72913.895",
+"118228.274"
+]
+},
+"155": {
+"time": "1980-11-12T13:37:20.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.44,
+"dist": 719987.313,
+"phase": 30.157,
+"res": 6.66009,
+"lit": 0.933,
+"cut": true,
+"opus": "vg-iss-1-s-c3493120",
+"bodies": [],
+"rings": [
+"83292.352",
+"94795.692"
+]
+},
+"156": {
+"time": "1980-11-12T12:13:21.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 805869.058,
+"phase": 28.039,
+"res": 7.45452,
+"lit": 0.939,
+"cut": true,
+"opus": "vg-iss-1-s-c3492935",
+"bodies": [],
+"rings": [
+"75129.734",
+"99931.697"
+]
+},
+"157": {
+"time": "1980-11-12T13:26:09.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 731458.309,
+"phase": 29.844,
+"res": 6.7662,
+"lit": 0.796,
+"cut": true,
+"opus": "vg-iss-1-s-c3493106",
+"bodies": [],
+"rings": [
+"116026.027",
+"127183.297"
+]
+},
+"158": {
+"time": "1980-11-13T10:05:19.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 731532.024,
+"phase": 139.052,
+"res": 50.58004,
+"lit": 0.542,
+"cut": true,
+"opus": "vg-iss-1-s-c3495655",
+"bodies": [
+"Daphnis"
+],
+"rings": [
+"101694.983",
+"241330.008"
+]
+},
+"159": {
+"time": "1980-11-13T10:27:38.320",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 7.68,
+"dist": 754420.105,
+"phase": 138.432,
+"res": 52.16258,
+"lit": 0.761,
+"cut": true,
+"opus": "vg-iss-1-s-c3495723",
+"bodies": [
+"Pandora"
+],
+"rings": [
+"72792.487",
+"170554.685"
+]
+},
+"160": {
+"time": "1980-11-10T20:35:45.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 3127730.043,
+"phase": 15.419,
+"res": 28.9324,
+"lit": 0.746,
+"cut": true,
+"opus": "vg-iss-1-s-c3488003",
+"bodies": [
+"Janus"
+],
+"rings": [
+"86332.493",
+"244169.503"
+]
+},
+"161": {
+"time": "1981-08-23T05:02:22.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 3297511.826,
+"phase": 11.279,
+"res": 30.50293,
+"lit": 0.476,
+"cut": true,
+"opus": "vg-iss-2-s-c4391740",
+"bodies": [],
+"rings": [
+"68302.75",
+"155935.427"
+]
+},
+"162": {
+"time": "1980-11-12T16:46:57.040",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 525019.634,
+"phase": 37.665,
+"res": 36.30123,
+"lit": 0.469,
+"cut": true,
+"opus": "vg-iss-1-s-c3493520",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60382.735",
+"129853.276"
+]
+},
+"163": {
+"time": "1980-11-13T14:12:31.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 982894.48,
+"phase": 133.777,
+"res": 67.9599,
+"lit": 0.574,
+"cut": true,
+"opus": "vg-iss-1-s-c3496204",
+"bodies": [
+"Pan",
+"Pandora",
+"Saturn"
+],
+"rings": [
+"60329.886",
+"178825.981"
+]
+},
+"164": {
+"time": "1981-08-25T17:17:34.640",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 617300.674,
+"phase": 33.794,
+"res": 42.68179,
+"lit": 0.57,
+"cut": true,
+"opus": "vg-iss-2-s-c4399302",
+"bodies": [],
+"rings": [
+"64835.43",
+"111612.222"
+]
+},
+"165": {
+"time": "1981-08-25T17:23:10.640",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 612583.2,
+"phase": 33.992,
+"res": 42.35561,
+"lit": 0.964,
+"cut": true,
+"opus": "vg-iss-2-s-c4399309",
+"bodies": [],
+"rings": [
+"94244.925",
+"141434.176"
+]
+},
+"166": {
+"time": "1980-11-12T17:24:32.080",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 486389.078,
+"phase": 39.904,
+"res": 33.63022,
+"lit": 0.385,
+"cut": true,
+"opus": "vg-iss-1-s-c3493604",
+"bodies": [],
+"rings": [
+"86322.12",
+"138167.334"
+]
+},
+"167": {
+"time": "1980-11-12T17:27:45.040",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 483097.867,
+"phase": 40.112,
+"res": 33.40265,
+"lit": 0.575,
+"cut": true,
+"opus": "vg-iss-1-s-c3493608",
+"bodies": [],
+"rings": [
+"107395.758",
+"160459.343"
+]
+},
+"168": {
+"time": "1981-08-22T10:53:34.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 4052219.531,
+"phase": 10.214,
+"res": 37.48419,
+"lit": 0.97,
+"cut": true,
+"opus": "vg-iss-2-s-c4389459",
+"bodies": [],
+"rings": [
+"80146.281",
+"157585.438"
+]
+},
+"169": {
+"time": "1980-11-12T15:03:44.080",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 1.92,
+"dist": 631262.552,
+"phase": 32.977,
+"res": 43.64715,
+"lit": 0.277,
+"cut": true,
+"opus": "vg-iss-1-s-c3493308",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"61274.811",
+"164323.951"
+]
+},
+"170": {
+"time": "1981-08-20T17:43:58.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 5734407.683,
+"phase": 8.852,
+"res": 53.04492,
+"lit": 0.517,
+"cut": true,
+"opus": "vg-iss-2-s-c4384332",
+"bodies": [
+"Aegaeon",
+"Daphnis",
+"Epimetheus",
+"Janus",
+"Pandora"
+],
+"rings": [
+"90846.911",
+"216071.157"
+]
+},
+"171": {
+"time": "1981-08-17T00:44:47.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 9300317.766,
+"phase": 7.641,
+"res": 86.03061,
+"lit": 0.475,
+"cut": true,
+"opus": "vg-iss-2-s-c4373218",
+"bodies": [
+"Pallene",
+"Pan",
+"Pandora",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60314.963",
+"306279.746"
+]
+},
+"172": {
+"time": "1981-08-21T07:04:46.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 5192344.077,
+"phase": 9.193,
+"res": 48.03067,
+"lit": 0.735,
+"cut": true,
+"opus": "vg-iss-2-s-c4386013",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60293.238",
+"236462.98"
+]
+},
+"173": {
+"time": "1981-08-25T19:08:45.080",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 522900.621,
+"phase": 38.403,
+"res": 36.15472,
+"lit": 0.529,
+"cut": true,
+"opus": "vg-iss-2-s-c4399521",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60273.194",
+"86805.898"
+]
+},
+"174": {
+"time": "1981-08-20T03:03:09.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 6327782.7,
+"phase": 8.548,
+"res": 58.53381,
+"lit": 0.576,
+"cut": true,
+"opus": "vg-iss-2-s-c4382511",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"63775.276",
+"259834.748"
+]
+},
+"175": {
+"time": "1980-11-12T12:15:30.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 15.36,
+"dist": 803545.366,
+"phase": 28.09,
+"res": 55.55923,
+"lit": 0.315,
+"cut": true,
+"opus": "vg-iss-1-s-c3492938",
+"bodies": [
+"Calypso",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60346.036",
+"745285.828"
+]
+},
+"176": {
+"time": "1980-11-13T10:34:07.120",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 761006.882,
+"phase": 138.26,
+"res": 52.61801,
+"lit": 0.505,
+"cut": true,
+"opus": "vg-iss-1-s-c3495731",
+"bodies": [
+"Pan",
+"Prometheus",
+"Saturn"
+],
+"rings": [
+"60276.336",
+"182314.384"
+]
+},
+"177": {
+"time": "1980-11-13T09:49:14.320",
+"sc": 1,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 7.68,
+"dist": 715096.052,
+"phase": 139.52,
+"res": 49.44362,
+"lit": 0.548,
+"cut": true,
+"opus": "vg-iss-1-s-c3495635",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"60303.431",
+"227046.757"
+]
+},
+"178": {
+"time": "1981-08-25T18:59:10.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 531102.66,
+"phase": 37.941,
+"res": 4.91285,
+"lit": 0.575,
+"cut": true,
+"opus": "vg-iss-2-s-c4399506",
+"bodies": [],
+"rings": [
+"72550.642",
+"77703.637"
+]
+},
+"179": {
+"time": "1981-08-25T18:46:22.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 542033.007,
+"phase": 37.346,
+"res": 5.01396,
+"lit": 0.95,
+"cut": true,
+"opus": "vg-iss-2-s-c4399450",
+"bodies": [],
+"rings": [
+"84192.21",
+"89666.067"
+]
+},
+"180": {
+"time": "1981-08-25T22:35:58.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 343999.803,
+"phase": 53.821,
+"res": 3.1821,
+"lit": 0.804,
+"cut": true,
+"opus": "vg-iss-2-s-c4399937",
+"bodies": [],
+"rings": [
+"115352.65",
+"119139.949"
+]
+},
+"181": {
+"time": "1981-08-25T17:17:34.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 617304.885,
+"phase": 33.793,
+"res": 5.71025,
+"lit": 0.954,
+"cut": true,
+"opus": "vg-iss-2-s-c4399259",
+"bodies": [],
+"rings": [
+"83559.844",
+"90744.678"
+]
+},
+"182": {
+"time": "1981-08-25T18:14:22.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 569271.185,
+"phase": 35.957,
+"res": 5.26592,
+"lit": 0.563,
+"cut": true,
+"opus": "vg-iss-2-s-c4399410",
+"bodies": [],
+"rings": [
+"114344.503",
+"120223.115"
+]
+},
+"183": {
+"time": "1980-11-12T16:27:45.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 544777.207,
+"phase": 36.649,
+"res": 5.03935,
+"lit": 0.948,
+"cut": true,
+"opus": "vg-iss-1-s-c3493453",
+"bodies": [],
+"rings": [
+"87096.616",
+"93108.764"
+]
+},
+"184": {
+"time": "1980-11-12T16:08:33.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 564547.627,
+"phase": 35.706,
+"res": 5.22223,
+"lit": 0.913,
+"cut": true,
+"opus": "vg-iss-1-s-c3493429",
+"bodies": [],
+"rings": [
+"117404.316",
+"123089.082"
+]
+},
+"185": {
+"time": "1981-08-25T18:19:10.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 565193.551,
+"phase": 36.157,
+"res": 5.2282,
+"lit": 0.944,
+"cut": true,
+"opus": "vg-iss-2-s-c4399416",
+"bodies": [],
+"rings": [
+"109663.067",
+"115386.703"
+]
+},
+"186": {
+"time": "1980-11-12T16:58:09.280",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 513498.229,
+"phase": 38.296,
+"res": 4.75001,
+"lit": 0.514,
+"cut": true,
+"opus": "vg-iss-1-s-c3493531",
+"bodies": [
+"Saturn"
+],
+"rings": [
+"80363.146",
+"97749.741"
+]
+},
+"187": {
+"time": "1980-11-12T17:07:45.640",
+"sc": 1,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 503627.29,
+"phase": 38.86,
+"res": 34.82211,
+"lit": 0.306,
+"cut": true,
+"opus": "vg-iss-1-s-c3493546",
+"bodies": [
+"Epimetheus",
+"Saturn"
+],
+"rings": [
+"60293.722",
+"159244.415"
+]
+},
+"188": {
+"time": "1980-11-13T16:45:20.560",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 1.44,
+"dist": 2318321.907,
+"phase": 128.776,
+"res": 21.44514,
+"lit": 0.026,
+"cut": false,
+"opus": "vg-iss-1-s-c3496515",
+"bodies": [
+"Titan"
+],
+"rings": [
+"1185548.625",
+"1343233.476"
+]
+},
+"189": {
+"time": "1981-08-24T14:29:34.280",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.72,
+"dist": 1272380.261,
+"phase": 54.56,
+"res": 11.76988,
+"lit": 0.231,
+"cut": false,
+"opus": "vg-iss-2-s-c4395929",
+"bodies": [
+"Titan"
+],
+"rings": [
+"1184629.161",
+"1197930.203"
+]
+},
+"190": {
+"time": "1981-08-25T03:53:34.520",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 741458.476,
+"phase": 87.491,
+"res": 6.8587,
+"lit": 0.423,
+"cut": true,
+"opus": "vg-iss-2-s-c4397614",
+"bodies": [
+"Titan"
+],
+"rings": [
+"1187462.539",
+"1196423.12"
+]
+},
+"191": {
+"time": "1981-08-25T15:28:46.520",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 747703.923,
+"phase": 140.147,
+"res": 6.91648,
+"lit": 0.167,
+"cut": true,
+"opus": "vg-iss-2-s-c4399043",
+"bodies": [
+"Titan"
+],
+"rings": [
+"1187184.47",
+"1210829.536"
+]
+},
+"192": {
+"time": "1981-08-25T20:01:34.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.36,
+"dist": 908331.138,
+"phase": 155.366,
+"res": 8.40232,
+"lit": 0.088,
+"cut": false,
+"opus": "vg-iss-2-s-c4399624",
+"bodies": [
+"Titan"
+],
+"rings": [
+"1175314.089",
+"1222631.499"
+]
+},
+"193": {
+"time": "1980-10-21T12:50:09.040",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 30109261.904,
+"phase": 13.059,
+"res": 278.51932,
+"lit": 0.184,
+"cut": true,
+"opus": "vg-iss-1-s-c3427021",
+"bodies": [
+"Aegaeon",
+"Mimas",
+"Pan",
+"Rhea",
+"Saturn"
+],
+"rings": [
+"60299.995",
+"1741014.692"
+]
+},
+"194": {
+"time": "1980-11-13T04:40:33.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.48,
+"dist": 130910.019,
+"phase": 14.591,
+"res": 1.21096,
+"lit": 0.813,
+"cut": true,
+"opus": "vg-iss-1-s-c3495009",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"493335.686",
+"503876.499"
+]
+},
+"195": {
+"time": "1980-11-13T06:29:21.880",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 74586.956,
+"phase": 61.576,
+"res": 0.68995,
+"lit": 0.982,
+"cut": true,
+"opus": "vg-iss-1-s-c3495225",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"525416.855",
+"526148.173"
+]
+},
+"196": {
+"time": "1980-11-13T06:54:57.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 82601.786,
+"phase": 80.115,
+"res": 0.76409,
+"lit": 0.964,
+"cut": true,
+"opus": "vg-iss-1-s-c3495257",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"526633.878",
+"527467.169"
+]
+},
+"197": {
+"time": "1980-11-13T07:02:57.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 86736.542,
+"phase": 85.031,
+"res": 0.80234,
+"lit": 0.502,
+"cut": true,
+"opus": "vg-iss-1-s-c3495307",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"527118.269",
+"528014.469"
+]
+},
+"198": {
+"time": "1980-11-13T06:58:09.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 84176.131,
+"phase": 82.139,
+"res": 0.77865,
+"lit": 0.876,
+"cut": true,
+"opus": "vg-iss-1-s-c3495301",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"526762.193",
+"527619.766"
+]
+},
+"199": {
+"time": "1980-11-13T06:51:45.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 81140.789,
+"phase": 78.017,
+"res": 0.75058,
+"lit": 0.665,
+"cut": true,
+"opus": "vg-iss-1-s-c3495253",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"526318.948",
+"527130.764"
+]
+},
+"200": {
+"time": "1980-11-13T06:26:09.880",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 74235.5,
+"phase": 59.059,
+"res": 0.6867,
+"lit": 0.719,
+"cut": true,
+"opus": "vg-iss-1-s-c3495221",
+"bodies": [
+"Rhea"
+],
+"rings": [
+"525182.274",
+"525912.947"
+]
+},
+"201": {
+"time": "1980-11-12T15:27:45.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.48,
+"dist": 622615.886,
+"phase": 12.711,
+"res": 5.75938,
+"lit": 0.048,
+"cut": false,
+"opus": "vg-iss-1-s-c3493338",
+"bodies": [
+"Dione"
+],
+"rings": [
+"369982.971",
+"387025.692"
+]
+},
+"202": {
+"time": "1980-11-13T00:34:57.760",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.24,
+"dist": 235361.358,
+"phase": 37.789,
+"res": 2.17716,
+"lit": 0.232,
+"cut": true,
+"opus": "vg-iss-1-s-c3494502",
+"bodies": [
+"Dione"
+],
+"rings": [
+"372392.165",
+"378610.142"
+]
+},
+"203": {
+"time": "1980-11-13T03:19:45.880",
+"sc": 1,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.12,
+"dist": 162355.34,
+"phase": 66.214,
+"res": 1.50183,
+"lit": 0.418,
+"cut": true,
+"opus": "vg-iss-1-s-c3494828",
+"bodies": [
+"Dione"
+],
+"rings": [
+"374501.25",
+"380549.939"
+]
+},
+"204": {
+"time": "1981-08-26T02:28:46.760",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 0.24,
+"dist": 111852.401,
+"phase": 41.096,
+"res": 1.03467,
+"lit": 0.244,
+"cut": true,
+"opus": "vg-iss-2-s-c4400428",
+"bodies": [
+"Enceladus"
+],
+"rings": [
+"236246.207",
+"238199.156"
+]
+},
+"205": {
+"time": "1981-08-13T05:48:47.040",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.96,
+"dist": 12897059.978,
+"phase": 7.16,
+"res": 119.30151,
+"lit": 0.365,
+"cut": true,
+"opus": "vg-iss-2-s-c4361838",
+"bodies": [
+"Enceladus",
+"Epimetheus",
+"Saturn"
+],
+"rings": [
+"60273.465",
+"615301.71"
+]
+},
+"206": {
+"time": "1980-11-13T00:05:21.520",
+"sc": 1,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 0.48,
+"dist": 125555.02,
+"phase": 72.665,
+"res": 1.16142,
+"lit": 0.083,
+"cut": false,
+"opus": "vg-iss-1-s-c3494425",
+"bodies": [
+"Mimas"
+],
+"rings": [
+"179848.462",
+"181310.211"
+]
+},
+"207": {
+"time": "1981-08-26T02:03:58.820",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 0.18,
+"dist": 282608.388,
+"phase": 24.831,
+"res": 2.61421,
+"lit": 0.197,
+"cut": false,
+"opus": "vg-iss-2-s-c4400357",
+"bodies": [
+"Tethys"
+],
+"rings": [
+"275663.28",
+"283991.129"
+]
+},
+"208": {
+"time": "1986-01-24T21:31:57.000",
+"sc": 2,
+"cam": "WAC",
+"filter": "Clear",
+"exp": 96.0,
+"dist": null,
+"phase": null,
+"res": null,
+"lit": 0.882,
+"cut": true,
+"opus": "vg-iss-2-u-c2685219",
+"bodies": [],
+"rings": [
+null,
+null
+]
+},
+"209": {
+"time": "1986-01-21T20:26:06.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 15.36,
+"dist": 3771739.308,
+"phase": 15.097,
+"res": 34.88967,
+"lit": 0.186,
+"cut": true,
+"opus": "vg-iss-2-u-c2676055",
+"bodies": [],
+"rings": [
+"31466.565",
+"72996.008"
+]
+},
+"210": {
+"time": "1986-01-23T21:00:30.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 15.36,
+"dist": 1169878.322,
+"phase": 19.331,
+"res": 10.82171,
+"lit": 0.033,
+"cut": false,
+"opus": "vg-iss-2-u-c2682138",
+"bodies": [],
+"rings": [
+"45032.468",
+"59184.79"
+]
+},
+"211": {
+"time": "1986-01-23T22:02:54.640",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 15.36,
+"dist": 1113803.509,
+"phase": 19.642,
+"res": 10.303,
+"lit": 0.274,
+"cut": true,
+"opus": "vg-iss-2-u-c2682256",
+"bodies": [],
+"rings": [
+"39622.584",
+"50251.339"
+]
+},
+"212": {
+"time": "1986-01-17T18:07:04.240",
+"sc": 2,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 5.76,
+"dist": 9007890.205,
+"phase": 14.036,
+"res": 83.32557,
+"lit": 0.473,
+"cut": false,
+"opus": "vg-iss-2-u-c2663801",
+"bodies": [
+"Uranus"
+],
+"rings": [
+"25561.675",
+"59104.127"
+]
+},
+"213": {
+"time": "1986-01-25T05:27:56.520",
+"sc": 2,
+"cam": "WAC",
+"filter": "Green",
+"exp": 0.48,
+"dist": 657442.639,
+"phase": 155.409,
+"res": 45.45731,
+"lit": 0.051,
+"cut": false,
+"opus": "vg-iss-2-u-c2686212",
+"bodies": [
+"Uranus"
+],
+"rings": [
+"25561.983",
+"50974.757"
+]
+},
+"214": {
+"time": "1986-01-24T15:04:42.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 2.88,
+"dist": 143202.814,
+"phase": 16.164,
+"res": 1.32467,
+"lit": 0.172,
+"cut": false,
+"opus": "vg-iss-2-u-c2684413",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"129747.532",
+"131107.839"
+]
+},
+"215": {
+"time": "1986-01-24T16:39:07.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 40059.994,
+"phase": 19.96,
+"res": 0.37057,
+"lit": 0.609,
+"cut": true,
+"opus": "vg-iss-2-u-c2684611",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"129152.202",
+"129562.341"
+]
+},
+"216": {
+"time": "1986-01-24T16:51:07.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 31512.855,
+"phase": 38.388,
+"res": 0.2915,
+"lit": 0.842,
+"cut": true,
+"opus": "vg-iss-2-u-c2684626",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"128738.773",
+"129067.867"
+]
+},
+"217": {
+"time": "1986-01-24T16:53:31.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 30338.49,
+"phase": 43.23,
+"res": 0.28064,
+"lit": 0.873,
+"cut": true,
+"opus": "vg-iss-2-u-c2684629",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"128472.178",
+"128790.528"
+]
+},
+"218": {
+"time": "1986-01-24T16:46:19.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 34469.075,
+"phase": 29.881,
+"res": 0.31885,
+"lit": 0.649,
+"cut": true,
+"opus": "vg-iss-2-u-c2684620",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"129025.653",
+"129380.237"
+]
+},
+"219": {
+"time": "1986-01-24T16:41:31.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 38070.922,
+"phase": 22.915,
+"res": 0.35217,
+"lit": 0.889,
+"cut": true,
+"opus": "vg-iss-2-u-c2684614",
+"bodies": [
+"Miranda"
+],
+"rings": [
+"129279.713",
+"129670.507"
+]
+},
+"220": {
+"time": "1986-01-24T16:11:53.160",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 3.84,
+"dist": 127535.402,
+"phase": 68.782,
+"res": 1.17974,
+"lit": 0.223,
+"cut": true,
+"opus": "vg-iss-2-u-c2684537",
+"bodies": [
+"Ariel"
+],
+"rings": [
+"189527.1",
+"191692.831"
+]
+},
+"221": {
+"time": "1986-01-24T16:08:43.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 1.92,
+"dist": 127798.478,
+"phase": 67.259,
+"res": 1.18217,
+"lit": 0.381,
+"cut": true,
+"opus": "vg-iss-2-u-c2684533",
+"bodies": [
+"Ariel"
+],
+"rings": [
+"190939.409",
+"192707.45"
+]
+},
+"222": {
+"time": "1986-01-24T14:39:53.160",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 3.84,
+"dist": 164212.212,
+"phase": 32.439,
+"res": 1.51901,
+"lit": 0.556,
+"cut": true,
+"opus": "vg-iss-2-u-c2684342",
+"bodies": [
+"Ariel"
+],
+"rings": [
+"189863.27",
+"191755.372"
+]
+},
+"223": {
+"time": "1986-01-24T08:51:54.160",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 3.84,
+"dist": 661594.607,
+"phase": 38.951,
+"res": 6.11994,
+"lit": 0.074,
+"cut": false,
+"opus": "vg-iss-2-u-c2683627",
+"bodies": [
+"Oberon"
+],
+"rings": [
+"579363.932",
+"587044.001"
+]
+},
+"224": {
+"time": "1986-01-24T14:18:17.160",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 3.84,
+"dist": 367880.79,
+"phase": 70.14,
+"res": 3.403,
+"lit": 0.171,
+"cut": false,
+"opus": "vg-iss-2-u-c2684315",
+"bodies": [
+"Titania"
+],
+"rings": [
+"434444.713",
+"442321.421"
+]
+},
+"225": {
+"time": "1989-08-25T01:39:55.080",
+"sc": 2,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 1.92,
+"dist": 167079.875,
+"phase": 14.588,
+"res": 11.55234,
+"lit": 0.676,
+"cut": true,
+"opus": "vg-iss-2-n-c1138727",
+"bodies": [
+"Neptune"
+],
+"rings": [
+"37429.411",
+"62169.088"
+]
+},
+"226": {
+"time": "1989-08-25T18:00:44.280",
+"sc": 2,
+"cam": "WAC",
+"filter": "Blue",
+"exp": 0.72,
+"dist": 912703.281,
+"phase": 135.736,
+"res": 63.1067,
+"lit": 0.081,
+"cut": true,
+"opus": "vg-iss-2-n-c1140753",
+"bodies": [
+"Neptune"
+],
+"rings": [
+"24862.068",
+"80662.029"
+]
+},
+"227": {
+"time": "1989-08-31T06:06:14.240",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 5.76,
+"dist": 8927582.752,
+"phase": 133.2,
+"res": 82.5827,
+"lit": 0.068,
+"cut": false,
+"opus": "vg-iss-2-n-c1157300",
+"bodies": [
+"Neptune",
+"Triton"
+],
+"rings": [
+"24908.926",
+"121204.142"
+]
+},
+"228": {
+"time": "1989-08-17T06:04:38.320",
+"sc": 2,
+"cam": "NAC",
+"filter": "Violet",
+"exp": 7.68,
+"dist": 11566433.257,
+"phase": 15.075,
+"res": 106.99283,
+"lit": 0.264,
+"cut": false,
+"opus": "vg-iss-2-n-c1115258",
+"bodies": [
+"Galatea",
+"Larissa",
+"Naiad",
+"Neptune",
+"Thalassa"
+],
+"rings": [
+"24789.783",
+"125018.202"
+]
+},
+"229": {
+"time": "1989-08-20T06:00:33.480",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 11.52,
+"dist": 7219457.3,
+"phase": 14.983,
+"res": 66.78205,
+"lit": 0.672,
+"cut": true,
+"opus": "vg-iss-2-n-c1124253",
+"bodies": [
+"Neptune",
+"Thalassa"
+],
+"rings": [
+"24764.792",
+"77830.736"
+]
+},
+"230": {
+"time": "1989-08-21T17:12:33.480",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 11.52,
+"dist": 5089533.098,
+"phase": 14.892,
+"res": 47.07964,
+"lit": 0.801,
+"cut": true,
+"opus": "vg-iss-2-n-c1128653",
+"bodies": [
+"Neptune"
+],
+"rings": [
+"24766.043",
+"59383.166"
+]
+},
+"231": {
+"time": "1989-08-25T21:42:07.560",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 61.44,
+"dist": 1140606.142,
+"phase": 135.179,
+"res": 10.55093,
+"lit": 0.963,
+"cut": true,
+"opus": "vg-iss-2-n-c1141231",
+"bodies": [],
+"rings": [
+"51525.414",
+"73219.645"
+]
+},
+"232": {
+"time": "1989-08-25T10:15:08.760",
+"sc": 2,
+"cam": "WAC",
+"filter": "Blue",
+"exp": 0.24,
+"dist": 81137.862,
+"phase": 159.356,
+"res": 5.61008,
+"lit": 0.013,
+"cut": false,
+"opus": "vg-iss-2-n-c1139811",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"233": {
+"time": "1989-08-25T01:11:07.080",
+"sc": 2,
+"cam": "NAC",
+"filter": "Blue",
+"exp": 1.92,
+"dist": 521348.86,
+"phase": 38.595,
+"res": 4.82263,
+"lit": 0.333,
+"cut": false,
+"opus": "vg-iss-2-n-c1138651",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"234": {
+"time": "1989-08-25T08:37:27.240",
+"sc": 2,
+"cam": "WAC",
+"filter": "Violet",
+"exp": 5.76,
+"dist": 53266.745,
+"phase": 98.249,
+"res": 3.683,
+"lit": 0.227,
+"cut": true,
+"opus": "vg-iss-2-n-c1139609",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"235": {
+"time": "1989-08-25T07:03:06.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 143957.752,
+"phase": 65.867,
+"res": 1.33165,
+"lit": 0.571,
+"cut": true,
+"opus": "vg-iss-2-n-c1139411",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"236": {
+"time": "1989-08-25T06:24:33.480",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 11.52,
+"dist": 185171.433,
+"phase": 62.146,
+"res": 1.71289,
+"lit": 0.636,
+"cut": true,
+"opus": "vg-iss-2-n-c1139323",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"237": {
+"time": "1989-08-25T06:11:51.240",
+"sc": 2,
+"cam": "NAC",
+"filter": "Green",
+"exp": 5.76,
+"dist": 199091.004,
+"phase": 61.229,
+"res": 1.84165,
+"lit": 0.605,
+"cut": true,
+"opus": "vg-iss-2-n-c1139307",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"238": {
+"time": "1989-08-25T06:38:18.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 170391.04,
+"phase": 63.276,
+"res": 1.57617,
+"lit": 0.809,
+"cut": true,
+"opus": "vg-iss-2-n-c1139340",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"239": {
+"time": "1989-08-25T07:30:18.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 115623.343,
+"phase": 69.992,
+"res": 1.06955,
+"lit": 0.948,
+"cut": true,
+"opus": "vg-iss-2-n-c1139445",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"240": {
+"time": "1989-08-25T07:44:42.120",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 2.88,
+"dist": 101011.757,
+"phase": 73.079,
+"res": 0.93439,
+"lit": 0.989,
+"cut": true,
+"opus": "vg-iss-2-n-c1139503",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"241": {
+"time": "1989-08-25T08:48:39.240",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 5.76,
+"dist": 46078.297,
+"phase": 109.63,
+"res": 0.42624,
+"lit": 0.964,
+"cut": true,
+"opus": "vg-iss-2-n-c1139623",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"242": {
+"time": "1989-08-25T08:47:01.320",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 7.68,
+"dist": 46988.944,
+"phase": 107.781,
+"res": 0.43466,
+"lit": 0.914,
+"cut": true,
+"opus": "vg-iss-2-n-c1139621",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"243": {
+"time": "1989-08-25T08:40:37.320",
+"sc": 2,
+"cam": "NAC",
+"filter": "Clear",
+"exp": 7.68,
+"dist": 51031.203,
+"phase": 101.153,
+"res": 0.47205,
+"lit": 0.896,
+"cut": true,
+"opus": "vg-iss-2-n-c1139613",
+"bodies": [
+"Triton"
+],
+"rings": [
+null,
+null
+]
+},
+"250": {
+"time": "2015-08-05T12:02:56.244",
+"dist": 255.29112,
+"alt": 254.171,
+"res": 0.00481654045,
+"ifov": 1.895e-05,
+"sun": 186515543.236,
+"exp": 2.4,
+"cam": "NAC",
+"filter": "N22",
+"fname": "FFP-Vis_Orange",
+"obs": "N20150805T120138547ID30F22",
+"why": "DUST",
+"act": "STP068_DUST_MON_002",
+"shape": [
+2048,
+2048
+],
+"fills": false,
+"lit": 1.0,
+"cut": true
+},
+"302": {
+"time": "2016-05-09T12:59:02.278",
+"dist": 18.0015,
+"alt": 17.644,
+"res": 0.0017018873079999999,
+"ifov": 9.6457e-05,
+"sun": 444349798.182,
+"exp": 0.5,
+"cam": "WAC",
+"filter": "W21",
+"fname": "Green_Empty",
+"obs": "W20160509T125736784ID30F21",
+"why": "NUCLEUS",
+"act": "STP107_LANDMARK_013",
+"shape": [
+2048,
+2048
+],
+"fills": false,
+"lit": 1.0,
+"cut": true
+},
+"488": {
+"time": "2016-09-09T13:59:32.475",
+"dist": 11.907,
+"alt": null,
+"res": 0.0009811368,
+"sun": 556668716.9732496,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160909T135932",
+"fills": false,
+"lit": 0.462,
+"cut": true
+},
+"489": {
+"time": "2016-08-19T01:59:31.958",
+"dist": 7.143,
+"alt": null,
+"res": 0.0005885832,
+"sun": 538693611.469472,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160819T015931",
+"fills": false,
+"lit": 0.738,
+"cut": true
+},
+"490": {
+"time": "2016-09-09T01:59:33.303",
+"dist": 5.292,
+"alt": null,
+"res": 0.00043606079999999994,
+"sun": 556258323.0515119,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160909T015933",
+"fills": true,
+"lit": 0.857,
+"cut": true
+},
+"491": {
+"time": "2016-08-25T01:59:32.098",
+"dist": 6.694,
+"alt": null,
+"res": 0.0005515855999999999,
+"sun": 543777859.7155014,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160825T015932",
+"fills": true,
+"lit": 0.957,
+"cut": true
+},
+"492": {
+"time": "2016-07-27T06:04:22.106",
+"dist": 8.565,
+"alt": null,
+"res": 0.000705756,
+"sun": 518859400.0482476,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160727T060422",
+"fills": false,
+"lit": 0.481,
+"cut": true
+},
+"493": {
+"time": "2016-08-13T01:59:32.463",
+"dist": 8.012,
+"alt": null,
+"res": 0.0006601888,
+"sun": 533556232.40575147,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160813T015932",
+"fills": false,
+"lit": 0.524,
+"cut": true
+},
+"494": {
+"time": "2016-08-25T13:59:32.257",
+"dist": 12.508,
+"alt": null,
+"res": 0.0010306591999999998,
+"sun": 544199164.6572586,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160825T135932",
+"fills": false,
+"lit": 0.341,
+"cut": true
+},
+"495": {
+"time": "2016-06-26T15:47:00.567",
+"dist": 14.544,
+"alt": null,
+"res": 0.0011984256,
+"sun": 491040880.85016906,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160626T154700",
+"fills": false,
+"lit": 0.419,
+"cut": true
+},
+"496": {
+"time": "2016-02-05T00:40:02.927",
+"dist": 53.947,
+"alt": null,
+"res": 0.0044452328,
+"sun": 342480618.6803394,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160205T004002",
+"fills": false,
+"lit": 0.278,
+"cut": true
+},
+"497": {
+"time": "2016-02-27T13:39:59.240",
+"dist": 29.617,
+"alt": null,
+"res": 0.0024404408,
+"sun": 367871743.6880696,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160227T133959",
+"fills": false,
+"lit": 0.378,
+"cut": true
+},
+"498": {
+"time": "2016-03-05T13:00:45.411",
+"dist": 20.315,
+"alt": null,
+"res": 0.001673956,
+"sun": 375604773.63281244,
+"exp": 3.29,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160305T130045",
+"fills": false,
+"lit": 0.169,
+"cut": true
+},
+"499": {
+"time": "2016-09-22T01:59:31.952",
+"dist": 16.34,
+"alt": null,
+"res": 0.001346416,
+"sun": 566812154.9139007,
+"exp": 0.03,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160922T015931",
+"fills": false,
+"lit": 0.566,
+"cut": true
+},
+"500": {
+"time": "2014-10-25T02:04:35.361",
+"dist": 9.777,
+"alt": null,
+"res": 0.0008056248,
+"sun": 465661288.2788624,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141025T020435",
+"fills": false,
+"lit": 0.419,
+"cut": true
+},
+"501": {
+"time": "2016-02-14T13:44:22.922",
+"dist": 40.766,
+"alt": null,
+"res": 0.0033591183999999996,
+"sun": 353299476.7457982,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160214T134422",
+"fills": false,
+"lit": 0.289,
+"cut": true
+},
+"502": {
+"time": "2014-10-10T14:04:35.219",
+"dist": 10.276,
+"alt": null,
+"res": 0.0008467424,
+"sun": 479615801.347511,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141010T140435",
+"fills": false,
+"lit": 0.395,
+"cut": true
+},
+"503": {
+"time": "2016-09-03T13:59:32.350",
+"dist": 13.54,
+"alt": null,
+"res": 0.0011156959999999998,
+"sun": 551720108.477318,
+"exp": 0.03,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160903T135932",
+"fills": false,
+"lit": 0.351,
+"cut": true
+},
+"504": {
+"time": "2016-03-14T12:03:11.449",
+"dist": 15.227,
+"alt": null,
+"res": 0.0012547048,
+"sun": 385447726.86757815,
+"exp": 3.59,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160314T120311",
+"fills": false,
+"lit": 0.351,
+"cut": true
+},
+"505": {
+"time": "2014-12-23T13:23:14.764",
+"dist": 25.744,
+"alt": null,
+"res": 0.0021213055999999997,
+"sun": 404981172.5876264,
+"exp": 4.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141223T132314",
+"fills": false,
+"lit": 0.265,
+"cut": false
+},
+"506": {
+"time": "2016-02-17T12:41:22.668",
+"dist": 41.06,
+"alt": null,
+"res": 0.003383344,
+"sun": 356631117.9154079,
+"exp": 2.16,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160217T124122",
+"fills": false,
+"lit": 0.329,
+"cut": true
+},
+"507": {
+"time": "2016-02-15T00:20:04.391",
+"dist": 39.573,
+"alt": null,
+"res": 0.0032608152,
+"sun": 353797592.6855596,
+"exp": 2.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160215T002004",
+"fills": false,
+"lit": 0.418,
+"cut": true
+},
+"508": {
+"time": "2015-03-14T13:40:51.271",
+"dist": 81.279,
+"alt": null,
+"res": 0.006697389599999999,
+"sun": 314455570.5161227,
+"exp": 1.45,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150314T134051",
+"fills": false,
+"lit": 0.118,
+"cut": false
+},
+"509": {
+"time": "2014-08-08T00:07:18.060",
+"dist": 81.019,
+"alt": null,
+"res": 0.0066759656,
+"sun": 536965027.9105502,
+"exp": 1.8,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140808T000718",
+"fills": false,
+"lit": 0.188,
+"cut": false
+},
+"510": {
+"time": "2014-08-19T12:07:19.033",
+"dist": 78.755,
+"alt": null,
+"res": 0.006489411999999999,
+"sun": 527047292.28135604,
+"exp": 2.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140819T120719",
+"fills": false,
+"lit": 0.249,
+"cut": false
+},
+"511": {
+"time": "2016-01-31T00:40:12.785",
+"dist": 59.848,
+"alt": null,
+"res": 0.0049314751999999995,
+"sun": 336778992.88167137,
+"exp": 1.46,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160131T004012",
+"fills": false,
+"lit": 0.211,
+"cut": false
+},
+"512": {
+"time": "2014-08-18T12:07:18.061",
+"dist": 86.0,
+"alt": null,
+"res": 0.0070864,
+"sun": 527917549.18779874,
+"exp": 2.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140818T120718",
+"fills": false,
+"lit": 0.226,
+"cut": false
+},
+"513": {
+"time": "2016-01-26T12:59:09.438",
+"dist": 72.725,
+"alt": null,
+"res": 0.005992539999999999,
+"sun": 331644987.81117386,
+"exp": 1.45,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160126T125909",
+"fills": false,
+"lit": 0.216,
+"cut": false
+},
+"514": {
+"time": "2015-12-24T16:23:44.884",
+"dist": 75.334,
+"alt": null,
+"res": 0.0062075216,
+"sun": 293777614.2742058,
+"exp": 1.98,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20151224T162344",
+"fills": false,
+"lit": 0.119,
+"cut": false
+},
+"515": {
+"time": "2016-01-19T12:33:51.947",
+"dist": 83.032,
+"alt": null,
+"res": 0.0068418368,
+"sun": 323587240.64288783,
+"exp": 1.7,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160119T123351",
+"fills": false,
+"lit": 0.126,
+"cut": false
+},
+"516": {
+"time": "2014-08-13T00:07:19.023",
+"dist": 106.428,
+"alt": null,
+"res": 0.0087696672,
+"sun": 532677179.0148369,
+"exp": 2.8,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140813T000719",
+"fills": false,
+"lit": 0.122,
+"cut": false
+},
+"517": {
+"time": "2014-08-15T12:07:18.474",
+"dist": 89.997,
+"alt": null,
+"res": 0.0074157528,
+"sun": 530519311.98353225,
+"exp": 2.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140815T120718",
+"fills": false,
+"lit": 0.137,
+"cut": false
+},
+"518": {
+"time": "2016-01-30T06:02:17.999",
+"dist": 62.709,
+"alt": null,
+"res": 0.0051672216,
+"sun": 335891812.106337,
+"exp": 1.52,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160130T060217",
+"fills": false,
+"lit": 0.198,
+"cut": false
+},
+"519": {
+"time": "2015-03-05T12:30:03.605",
+"dist": 79.226,
+"alt": null,
+"res": 0.0065282223999999995,
+"sun": 324878178.78098726,
+"exp": 2.22,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150305T123003",
+"fills": false,
+"lit": 0.159,
+"cut": false
+},
+"520": {
+"time": "2014-08-21T12:07:19.419",
+"dist": 71.942,
+"alt": null,
+"res": 0.005928020799999999,
+"sun": 525302289.1218473,
+"exp": 2.8,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140821T120719",
+"fills": false,
+"lit": 0.278,
+"cut": false
+},
+"521": {
+"time": "2016-01-16T06:02:17.604",
+"dist": 92.669,
+"alt": null,
+"res": 0.007635925599999999,
+"sun": 319820774.2088025,
+"exp": 1.41,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160116T060217",
+"fills": false,
+"lit": 0.078,
+"cut": false
+},
+"522": {
+"time": "2016-01-04T13:31:02.587",
+"dist": 80.319,
+"alt": null,
+"res": 0.0066182856,
+"sun": 306335251.4252451,
+"exp": 2.07,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160104T133102",
+"fills": false,
+"lit": 0.105,
+"cut": false
+},
+"523": {
+"time": "2016-01-03T00:40:13.131",
+"dist": 82.755,
+"alt": null,
+"res": 0.006819011999999999,
+"sun": 304562253.33781594,
+"exp": 2.11,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160103T004013",
+"fills": false,
+"lit": 0.102,
+"cut": false
+},
+"524": {
+"time": "2016-01-07T16:23:43.709",
+"dist": 74.079,
+"alt": null,
+"res": 0.006104109599999999,
+"sun": 309937802.50714445,
+"exp": 2.2,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160107T162343",
+"fills": false,
+"lit": 0.087,
+"cut": false
+},
+"525": {
+"time": "2016-02-07T13:42:13.308",
+"dist": 47.008,
+"alt": null,
+"res": 0.0038734592,
+"sun": 345372095.8908396,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160207T134213",
+"fills": false,
+"lit": 0.437,
+"cut": true
+},
+"526": {
+"time": "2016-04-09T13:03:40.711",
+"dist": 45.74,
+"alt": null,
+"res": 0.003768976,
+"sun": 413410108.58742946,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160409T130340",
+"fills": false,
+"lit": 0.666,
+"cut": true
+},
+"527": {
+"time": "2016-09-27T01:50:32.115",
+"dist": 19.62,
+"alt": null,
+"res": 0.001616688,
+"sun": 570802250.5176449,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160927T015032",
+"fills": true,
+"lit": 0.85,
+"cut": true
+},
+"528": {
+"time": "2016-05-16T00:26:11.868",
+"dist": 9.179,
+"alt": null,
+"res": 0.0007563496,
+"sun": 450846630.1397137,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160516T002611",
+"fills": false,
+"lit": 0.413,
+"cut": true
+},
+"529": {
+"time": "2016-06-09T01:06:32.776",
+"dist": 30.213,
+"alt": null,
+"res": 0.0024895512,
+"sun": 474371966.5139585,
+"exp": 2.24,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160609T010632",
+"fills": false,
+"lit": 0.238,
+"cut": true
+},
+"530": {
+"time": "2015-01-16T02:55:17.712",
+"dist": 28.307,
+"alt": null,
+"res": 0.0023324967999999997,
+"sun": 379457986.50428355,
+"exp": 4.1,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150116T025517",
+"fills": false,
+"lit": 0.323,
+"cut": true
+},
+"531": {
+"time": "2016-06-14T13:01:14.348",
+"dist": 28.694,
+"alt": null,
+"res": 0.0023643856,
+"sun": 479626063.99189687,
+"exp": 2.52,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160614T130114",
+"fills": false,
+"lit": 0.377,
+"cut": true
+},
+"532": {
+"time": "2016-06-08T12:38:02.802",
+"dist": 29.601,
+"alt": null,
+"res": 0.0024391224,
+"sun": 473872635.0755225,
+"exp": 1.5,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160608T123802",
+"fills": false,
+"lit": 0.68,
+"cut": true
+},
+"533": {
+"time": "2014-09-14T12:19:33.765",
+"dist": 30.463,
+"alt": null,
+"res": 0.0025101512,
+"sun": 503882011.6176802,
+"exp": 3.6,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140914T121933",
+"fills": false,
+"lit": 0.515,
+"cut": true
+},
+"534": {
+"time": "2016-05-27T02:38:40.312",
+"dist": 7.027,
+"alt": null,
+"res": 0.0005790248,
+"sun": 461819244.8571641,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160527T023840",
+"fills": false,
+"lit": 0.729,
+"cut": true
+},
+"535": {
+"time": "2016-08-30T12:19:33.043",
+"dist": 8.842,
+"alt": null,
+"res": 0.0007285808,
+"sun": 548334065.3282155,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160830T121933",
+"fills": false,
+"lit": 0.637,
+"cut": true
+},
+"536": {
+"time": "2016-05-02T01:20:43.993",
+"dist": 18.804,
+"alt": null,
+"res": 0.0015494495999999998,
+"sun": 436760322.525372,
+"exp": 4.41,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160502T012043",
+"fills": false,
+"lit": 0.625,
+"cut": true
+},
+"537": {
+"time": "2016-09-17T12:19:32.176",
+"dist": 8.983,
+"alt": null,
+"res": 0.0007401992,
+"sun": 563130060.559217,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160917T121932",
+"fills": false,
+"lit": 0.509,
+"cut": true
+},
+"538": {
+"time": "2016-08-24T00:02:02.230",
+"dist": 13.604,
+"alt": null,
+"res": 0.0011209695999999999,
+"sun": 542865257.9204528,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160824T000202",
+"fills": false,
+"lit": 0.543,
+"cut": true
+},
+"539": {
+"time": "2014-09-30T14:04:36.275",
+"dist": 18.122,
+"alt": null,
+"res": 0.0014932527999999999,
+"sun": 489047732.7474464,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140930T140436",
+"fills": false,
+"lit": 0.606,
+"cut": true
+},
+"540": {
+"time": "2016-07-15T12:51:31.755",
+"dist": 20.801,
+"alt": null,
+"res": 0.0017140023999999998,
+"sun": 508374920.94832855,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160715T125131",
+"fills": false,
+"lit": 0.565,
+"cut": true
+},
+"541": {
+"time": "2016-07-26T13:01:13.153",
+"dist": 9.935,
+"alt": null,
+"res": 0.000818644,
+"sun": 518229569.1057572,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160726T130113",
+"fills": true,
+"lit": 0.893,
+"cut": true
+},
+"542": {
+"time": "2016-07-22T12:51:31.530",
+"dist": 8.874,
+"alt": null,
+"res": 0.0007312176,
+"sun": 514663541.74688584,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160722T125131",
+"fills": true,
+"lit": 0.762,
+"cut": true
+},
+"543": {
+"time": "2016-06-26T06:04:23.011",
+"dist": 14.559,
+"alt": null,
+"res": 0.0011996615999999999,
+"sun": 490663350.3912734,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160626T060423",
+"fills": false,
+"lit": 0.708,
+"cut": true
+},
+"544": {
+"time": "2014-10-25T12:19:35.746",
+"dist": 9.716,
+"alt": null,
+"res": 0.0008005983999999999,
+"sun": 465245258.9855601,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141025T121935",
+"fills": false,
+"lit": 0.781,
+"cut": true
+},
+"545": {
+"time": "2014-10-16T02:04:35.732",
+"dist": 9.962,
+"alt": null,
+"res": 0.0008208687999999999,
+"sun": 474361558.0832121,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141016T020435",
+"fills": true,
+"lit": 0.927,
+"cut": true
+},
+"546": {
+"time": "2016-08-15T12:19:31.875",
+"dist": 8.586,
+"alt": null,
+"res": 0.0007074864,
+"sun": 535643768.9164059,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160815T121931",
+"fills": true,
+"lit": 0.96,
+"cut": true
+},
+"547": {
+"time": "2016-05-08T13:21:24.228",
+"dist": 18.615,
+"alt": null,
+"res": 0.0015338759999999998,
+"sun": 443356586.65132916,
+"exp": 4.62,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160508T132124",
+"fills": true,
+"lit": 0.936,
+"cut": true
+},
+"548": {
+"time": "2015-01-31T14:12:02.772",
+"dist": 28.026,
+"alt": null,
+"res": 0.0023093424,
+"sun": 362290950.3744805,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150131T141202",
+"fills": true,
+"lit": 0.7,
+"cut": true
+},
+"549": {
+"time": "2014-10-12T12:19:34.761",
+"dist": 18.214,
+"alt": null,
+"res": 0.0015008335999999998,
+"sun": 477780227.89799803,
+"exp": 6.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141012T121934",
+"fills": false,
+"lit": 0.664,
+"cut": true
+},
+"550": {
+"time": "2014-11-13T00:34:32.570",
+"dist": 16.261,
+"alt": null,
+"res": 0.0013399063999999998,
+"sun": 446938181.3388389,
+"exp": 0.7,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20141113T003432",
+"fills": true,
+"lit": 0.875,
+"cut": true
+},
+"551": {
+"time": "2016-09-29T00:10:34.169",
+"dist": 23.411,
+"alt": null,
+"res": 0.0019290664,
+"sun": 572335362.6201023,
+"exp": 2.78,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160929T001034",
+"fills": false,
+"lit": 0.638,
+"cut": true
+},
+"552": {
+"time": "2016-09-30T00:27:49.568",
+"dist": 18.101,
+"alt": null,
+"res": 0.0014915223999999998,
+"sun": 573136914.123157,
+"exp": 3.12,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160930T002749",
+"fills": true,
+"lit": 0.919,
+"cut": true
+},
+"553": {
+"time": "2016-05-25T06:04:23.155",
+"dist": 7.002,
+"alt": null,
+"res": 0.0005769648,
+"sun": 459995562.608295,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160525T060423",
+"fills": true,
+"lit": 0.927,
+"cut": true
+},
+"554": {
+"time": "2016-05-03T01:20:02.810",
+"dist": 18.839,
+"alt": null,
+"res": 0.0015523336,
+"sun": 437778872.34998816,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160503T012002",
+"fills": true,
+"lit": 0.92,
+"cut": true
+},
+"555": {
+"time": "2016-05-14T04:27:33.620",
+"dist": 9.907,
+"alt": null,
+"res": 0.0008163368,
+"sun": 449015364.450461,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160514T042733",
+"fills": true,
+"lit": 0.786,
+"cut": true
+},
+"556": {
+"time": "2016-08-05T02:38:39.923",
+"dist": 12.936,
+"alt": null,
+"res": 0.0010659264,
+"sun": 526646849.0699528,
+"exp": 0.02,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20160805T023839",
+"fills": false,
+"lit": 0.711,
+"cut": true
+},
+"557": {
+"time": "2015-04-09T01:45:02.944",
+"dist": 135.782,
+"alt": null,
+"res": 0.0111884368,
+"sun": 285049024.88344646,
+"exp": 1.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150409T014502",
+"fills": true,
+"lit": 0.673,
+"cut": true
+},
+"558": {
+"time": "2015-07-10T02:10:18.425",
+"dist": 155.181,
+"alt": null,
+"res": 0.0127869144,
+"sun": 196164753.62101385,
+"exp": 0.85,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150710T021018",
+"fills": false,
+"lit": 0.18,
+"cut": true
+},
+"559": {
+"time": "2015-09-08T12:59:09.744",
+"dist": 325.849,
+"alt": null,
+"res": 0.0268499576,
+"sun": 192250479.8124053,
+"exp": 1.75,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150908T125909",
+"fills": false,
+"lit": 0.276,
+"cut": true
+},
+"560": {
+"time": "2015-08-08T12:40:59.496",
+"dist": 302.089,
+"alt": null,
+"res": 0.024892133599999998,
+"sun": 186179348.19391719,
+"exp": 0.79,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150808T124059",
+"fills": false,
+"lit": 0.349,
+"cut": true
+},
+"561": {
+"time": "2015-06-17T06:02:17.568",
+"dist": 234.514,
+"alt": null,
+"res": 0.0193239536,
+"sun": 212615704.36189038,
+"exp": 1.04,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150617T060217",
+"fills": false,
+"lit": 0.089,
+"cut": false
+},
+"562": {
+"time": "2015-06-09T12:59:08.373",
+"dist": 226.574,
+"alt": null,
+"res": 0.0186696976,
+"sun": 219417511.17453834,
+"exp": 1.09,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150609T125908",
+"fills": false,
+"lit": 0.412,
+"cut": true
+},
+"563": {
+"time": "2015-09-10T16:03:26.364",
+"dist": 316.889,
+"alt": null,
+"res": 0.0261116536,
+"sun": 193268179.7456294,
+"exp": 0.01,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150910T160326",
+"fills": false,
+"lit": 0.38,
+"cut": true
+},
+"564": {
+"time": "2015-08-10T00:01:03.213",
+"dist": 311.747,
+"alt": null,
+"res": 0.0256879528,
+"sun": 186076216.7785061,
+"exp": 0.79,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20150810T000103",
+"fills": false,
+"lit": 0.344,
+"cut": true
+},
+"565": {
+"time": "2014-07-11T09:50:02.994",
+"dist": 16678.201,
+"alt": null,
+"res": 1.3742837624,
+"sun": 559952894.954088,
+"exp": 2.0,
+"cam": "NAVCAM",
+"obs": "ROS_CAM1_20140711T095002",
+"fills": false,
+"lit": 0.76,
+"cut": true
+},
+"568": {
+"time": "2023-05-16T02:19:42.000",
+"dist": 3797.62,
+"lat": 81.564,
+"lon": 89.909,
+"ls": 64.7,
+"res": 0.5,
+"exp": null,
+"over": 0.0007,
+"obs": "MEXVMC_2302450001",
+"lit": 0.957,
+"cut": true
+},
+"569": {
+"time": "2021-09-09T16:53:15.000",
+"dist": 3786.29,
+"lat": 81.827,
+"lon": 83.274,
+"ls": 97.0,
+"res": 0.4,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2104760001",
+"lit": 0.927,
+"cut": true
+},
+"570": {
+"time": "2020-02-09T06:27:55.000",
+"dist": 3814.327,
+"lat": 85.328,
+"lon": 65.927,
+"ls": 148.2,
+"res": 0.5,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2000590001",
+"lit": 0.95,
+"cut": true
+},
+"571": {
+"time": "2020-02-20T14:50:42.000",
+"dist": 3910.551,
+"lat": 86.951,
+"lon": 103.366,
+"ls": 154.0,
+"res": 0.6,
+"exp": null,
+"over": 0.0004,
+"obs": "MEXVMC_2000730001",
+"lit": 0.927,
+"cut": true
+},
+"572": {
+"time": "2020-01-31T06:00:58.000",
+"dist": 3841.159,
+"lat": 83.838,
+"lon": 102.421,
+"ls": 143.7,
+"res": 0.5,
+"exp": null,
+"over": 0.0894,
+"obs": "MEXVMC_2000460001",
+"lit": 0.954,
+"cut": true
+},
+"573": {
+"time": "2020-01-02T17:35:44.000",
+"dist": 3779.363,
+"lat": 84.642,
+"lon": -86.463,
+"ls": 129.7,
+"res": 0.4,
+"exp": null,
+"over": 0.1476,
+"obs": "MEXVMC_2000040001",
+"lit": 0.893,
+"cut": true
+},
+"574": {
+"time": "2020-09-30T09:08:30.000",
+"dist": 13261.814,
+"lat": 51.342,
+"lon": 119.885,
+"ls": 287.5,
+"res": 11.1,
+"exp": null,
+"over": 0.0669,
+"obs": "MEXVMC_2004100001",
+"lit": 0.96,
+"cut": true
+},
+"575": {
+"time": "2008-04-11T16:22:48.000",
+"dist": 13201.031,
+"lat": -54.367,
+"lon": 42.141,
+"ls": 57.4,
+"res": 11.1,
+"exp": null,
+"over": 0.0384,
+"obs": "MEXVMC_0800140001",
+"lit": 0.819,
+"cut": true
+},
+"576": {
+"time": "2025-09-28T18:07:05.000",
+"dist": 5402.748,
+"lat": -42.45,
+"lon": -62.308,
+"ls": 147.0,
+"res": 2.3,
+"exp": null,
+"over": 0.1219,
+"obs": "MEXVMC_2504260001",
+"lit": 0.233,
+"cut": true
+},
+"577": {
+"time": "2020-01-10T00:04:41.000",
+"dist": 3919.358,
+"lat": 62.46,
+"lon": -146.03,
+"ls": 133.2,
+"res": 0.6,
+"exp": null,
+"over": 0.0878,
+"obs": "MEXVMC_2000140001",
+"lit": 0.411,
+"cut": true
+},
+"578": {
+"time": "2020-01-03T00:27:41.000",
+"dist": 4013.641,
+"lat": 59.552,
+"lon": 144.378,
+"ls": 129.8,
+"res": 0.7,
+"exp": null,
+"over": 0.0353,
+"obs": "MEXVMC_2000050001",
+"lit": 0.296,
+"cut": true
+},
+"579": {
+"time": "2022-11-12T00:31:18.000",
+"dist": 3776.737,
+"lat": -30.466,
+"lon": 44.354,
+"ls": 337.0,
+"res": 0.4,
+"exp": null,
+"over": 0.0086,
+"obs": "MEXVMC_2204740001",
+"lit": 0.219,
+"cut": true
+},
+"580": {
+"time": "2019-11-11T20:01:47.000",
+"dist": 13332.266,
+"lat": -41.383,
+"lon": 91.093,
+"ls": 105.5,
+"res": 11.2,
+"exp": null,
+"over": 0.0298,
+"obs": "MEXVMC_1904110001",
+"lit": 0.064,
+"cut": false
+},
+"581": {
+"time": "2019-12-14T17:04:29.000",
+"dist": 13328.564,
+"lat": -60.829,
+"lon": 70.089,
+"ls": 120.6,
+"res": 11.2,
+"exp": null,
+"over": 0.0356,
+"obs": "MEXVMC_1904740001",
+"lit": 0.067,
+"cut": false
+},
+"582": {
+"time": "2022-06-15T22:01:18.000",
+"dist": 13254.202,
+"lat": 58.324,
+"lon": 166.276,
+"ls": 247.6,
+"res": 11.1,
+"exp": null,
+"over": 0.0411,
+"obs": "MEXVMC_2202770001",
+"lit": 0.32,
+"cut": true
+},
+"583": {
+"time": "2018-10-22T07:32:51.000",
+"dist": 13312.408,
+"lat": -5.926,
+"lon": -145.778,
+"ls": 273.8,
+"res": 11.2,
+"exp": null,
+"over": 0.031,
+"obs": "MEXVMC_1803710001",
+"lit": 0.213,
+"cut": true
+},
+"584": {
+"time": "2023-02-17T11:52:48.000",
+"dist": 4549.859,
+"lat": 83.257,
+"lon": -120.284,
+"ls": 25.5,
+"res": 1.3,
+"exp": null,
+"over": 0.1312,
+"obs": "MEXVMC_2301110001",
+"lit": 0.856,
+"cut": true
+},
+"585": {
+"time": "2023-07-27T13:52:20.000",
+"dist": 5040.065,
+"lat": 60.909,
+"lon": 7.298,
+"ls": 96.5,
+"res": 1.9,
+"exp": null,
+"over": 0.2089,
+"obs": "MEXVMC_2303710001",
+"lit": 0.908,
+"cut": true
+},
+"586": {
+"time": "2025-05-04T19:58:40.000",
+"dist": 5849.903,
+"lat": 62.864,
+"lon": 12.027,
+"ls": 79.0,
+"res": 2.8,
+"exp": null,
+"over": 0.1227,
+"obs": "MEXVMC_2501930001",
+"lit": 0.887,
+"cut": true
+},
+"587": {
+"time": "2023-11-24T04:34:31.000",
+"dist": 6116.022,
+"lat": 70.024,
+"lon": -17.674,
+"ls": 153.3,
+"res": 3.1,
+"exp": null,
+"over": 0.131,
+"obs": "MEXVMC_2306390001",
+"lit": 0.887,
+"cut": true
+},
+"588": {
+"time": "2021-04-07T20:42:28.000",
+"dist": 10303.899,
+"lat": 44.282,
+"lon": 47.174,
+"ls": 28.4,
+"res": 7.8,
+"exp": null,
+"over": 0.1422,
+"obs": "MEXVMC_2102160001",
+"lit": 0.743,
+"cut": true
+},
+"589": {
+"time": "2025-05-24T08:16:03.000",
+"dist": 7241.6,
+"lat": 54.336,
+"lon": 5.85,
+"ls": 87.5,
+"res": 4.3,
+"exp": null,
+"over": 0.1501,
+"obs": "MEXVMC_2502470001",
+"lit": 0.863,
+"cut": true
+},
+"590": {
+"time": "2019-12-14T13:34:38.000",
+"dist": 7296.359,
+"lat": -34.067,
+"lon": -51.413,
+"ls": 120.6,
+"res": 4.4,
+"exp": null,
+"over": 0.1116,
+"obs": "MEXVMC_1904720001",
+"lit": 0.84,
+"cut": true
+},
+"591": {
+"time": "2025-08-16T03:35:12.000",
+"dist": 5938.6,
+"lat": 58.625,
+"lon": -56.868,
+"ls": 125.6,
+"res": 2.9,
+"exp": null,
+"over": 0.1802,
+"obs": "MEXVMC_2503780001",
+"lit": 0.888,
+"cut": true
+},
+"592": {
+"time": "2025-09-17T04:01:10.000",
+"dist": 7302.693,
+"lat": 59.111,
+"lon": -133.498,
+"ls": 141.2,
+"res": 4.4,
+"exp": null,
+"over": 0.2184,
+"obs": "MEXVMC_2504180001",
+"lit": 0.864,
+"cut": true
+},
+"593": {
+"time": "2023-09-01T16:05:35.000",
+"dist": 5937.78,
+"lat": 63.832,
+"lon": -60.145,
+"ls": 112.8,
+"res": 2.9,
+"exp": null,
+"over": 0.0363,
+"obs": "MEXVMC_2304630001",
+"lit": 0.889,
+"cut": true
+},
+"594": {
+"time": "2019-10-31T21:53:54.000",
+"dist": 5845.97,
+"lat": -39.588,
+"lon": 149.378,
+"ls": 100.6,
+"res": 2.8,
+"exp": null,
+"over": 0.0774,
+"obs": "MEXVMC_1903910001",
+"lit": 0.801,
+"cut": true
+},
+"595": {
+"time": "2019-06-25T07:27:15.000",
+"dist": 5944.317,
+"lat": -61.641,
+"lon": 94.781,
+"ls": 44.0,
+"res": 2.9,
+"exp": null,
+"over": 0.1139,
+"obs": "MEXVMC_1902140001",
+"lit": 0.775,
+"cut": true
+},
+"596": {
+"time": "2019-10-01T21:27:23.000",
+"dist": 6601.889,
+"lat": 48.183,
+"lon": 65.397,
+"ls": 87.3,
+"res": 3.6,
+"exp": null,
+"over": 0.0952,
+"obs": "MEXVMC_1903130001",
+"lit": 0.688,
+"cut": true
+},
+"597": {
+"time": "2019-07-05T04:53:34.000",
+"dist": 5937.686,
+"lat": -67.56,
+"lon": -139.037,
+"ls": 48.4,
+"res": 2.9,
+"exp": null,
+"over": 0.1923,
+"obs": "MEXVMC_1902320001",
+"lit": 0.645,
+"cut": true
+},
+"598": {
+"time": "2024-10-06T10:05:04.000",
+"dist": 7717.405,
+"lat": -85.137,
+"lon": 98.153,
+"ls": 341.0,
+"res": 4.9,
+"exp": null,
+"over": 0.0267,
+"obs": "MEXVMC_2404160001",
+"lit": 0.531,
+"cut": true
+},
+"599": {
+"time": "2023-09-26T23:48:00.000",
+"dist": 6396.62,
+"lat": 71.345,
+"lon": 50.568,
+"ls": 124.6,
+"res": 3.4,
+"exp": null,
+"over": 0.0805,
+"obs": "MEXVMC_2305170001",
+"lit": 0.929,
+"cut": true
+},
+"600": {
+"time": "2025-08-21T23:25:19.000",
+"dist": 6851.071,
+"lat": 68.611,
+"lon": 60.956,
+"ls": 128.4,
+"res": 3.9,
+"exp": null,
+"over": 0.0735,
+"obs": "MEXVMC_2503860001",
+"lit": 0.87,
+"cut": true
+},
+"601": {
+"time": "2025-08-27T19:13:18.000",
+"dist": 7559.776,
+"lat": 73.652,
+"lon": 179.162,
+"ls": 131.2,
+"res": 4.7,
+"exp": null,
+"over": 0.1135,
+"obs": "MEXVMC_2503940001",
+"lit": 0.861,
+"cut": true
+},
+"602": {
+"time": "2023-12-02T01:17:27.000",
+"dist": 6843.685,
+"lat": 75.792,
+"lon": 106.277,
+"ls": 157.4,
+"res": 3.9,
+"exp": null,
+"over": 0.1944,
+"obs": "MEXVMC_2306710001",
+"lit": 0.876,
+"cut": true
+},
+"603": {
+"time": "2025-08-21T02:24:19.000",
+"dist": 6491.31,
+"lat": 64.229,
+"lon": 6.942,
+"ls": 128.0,
+"res": 3.5,
+"exp": null,
+"over": 0.0638,
+"obs": "MEXVMC_2503840001",
+"lit": 0.877,
+"cut": true
+},
+"604": {
+"time": "2020-10-29T01:10:05.000",
+"dist": 8570.925,
+"lat": 39.338,
+"lon": -34.97,
+"ls": 304.8,
+"res": 5.8,
+"exp": null,
+"over": 0.0009,
+"obs": "MEXVMC_2004480001",
+"lit": 0.571,
+"cut": true
+},
+"605": {
+"time": "2025-05-15T07:50:12.000",
+"dist": 7885.954,
+"lat": 41.817,
+"lon": -67.846,
+"ls": 83.6,
+"res": 5.1,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2502230001",
+"lit": 0.828,
+"cut": true
+},
+"606": {
+"time": "2024-03-18T10:49:44.000",
+"dist": 8533.519,
+"lat": 32.461,
+"lon": -154.835,
+"ls": 219.1,
+"res": 5.8,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2401190019",
+"lit": 0.859,
+"cut": true
+},
+"607": {
+"time": "2024-01-20T12:30:36.000",
+"dist": 6404.059,
+"lat": 41.352,
+"lon": 16.503,
+"ls": 184.5,
+"res": 3.4,
+"exp": null,
+"over": 0.0427,
+"obs": "MEXVMC_2400290001",
+"lit": 0.875,
+"cut": true
+},
+"608": {
+"time": "2025-10-06T01:32:13.000",
+"dist": 5021.752,
+"lat": 11.085,
+"lon": 70.476,
+"ls": 150.7,
+"res": 1.8,
+"exp": null,
+"over": 0.0001,
+"obs": "MEXVMC_2504360001",
+"lit": 0.847,
+"cut": true
+},
+"609": {
+"time": "2021-11-27T20:48:46.000",
+"dist": 5941.184,
+"lat": 46.165,
+"lon": 176.407,
+"ls": 133.6,
+"res": 2.9,
+"exp": null,
+"over": 0.0667,
+"obs": "MEXVMC_2106030001",
+"lit": 0.659,
+"cut": true
+},
+"610": {
+"time": "2023-08-08T20:08:20.000",
+"dist": 9632.725,
+"lat": 7.832,
+"lon": 29.079,
+"ls": 101.9,
+"res": 7.0,
+"exp": null,
+"over": 0.0051,
+"obs": "MEXVMC_2304040001",
+"lit": 0.536,
+"cut": true
+},
+"611": {
+"time": "2025-03-28T07:44:52.000",
+"dist": 10142.903,
+"lat": -7.199,
+"lon": -137.974,
+"ls": 62.6,
+"res": 7.6,
+"exp": null,
+"over": 0.1208,
+"obs": "MEXVMC_2501210001",
+"lit": 0.765,
+"cut": true
+},
+"612": {
+"time": "2023-06-24T17:32:04.000",
+"dist": 9627.357,
+"lat": -18.648,
+"lon": 21.413,
+"ls": 82.0,
+"res": 7.0,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2303210001",
+"lit": 0.672,
+"cut": true
+},
+"613": {
+"time": "2025-02-22T13:26:40.000",
+"dist": 10143.163,
+"lat": -26.969,
+"lon": -167.863,
+"ls": 47.7,
+"res": 7.6,
+"exp": null,
+"over": 0.0002,
+"obs": "MEXVMC_2500900001",
+"lit": 0.525,
+"cut": true
+},
+"614": {
+"time": "2019-12-15T17:50:31.000",
+"dist": 8925.141,
+"lat": -50.116,
+"lon": -103.16,
+"ls": 121.1,
+"res": 6.2,
+"exp": null,
+"over": 0.051,
+"obs": "MEXVMC_1904750001",
+"lit": 0.518,
+"cut": true
+},
+"615": {
+"time": "2023-05-30T03:04:30.000",
+"dist": 10277.358,
+"lat": -39.245,
+"lon": 8.056,
+"ls": 70.8,
+"res": 7.8,
+"exp": null,
+"over": 0.043,
+"obs": "MEXVMC_2302680001",
+"lit": 0.756,
+"cut": true
+},
+"616": {
+"time": "2023-07-03T03:53:09.000",
+"dist": 8762.293,
+"lat": -5.92,
+"lon": -58.256,
+"ls": 85.7,
+"res": 6.1,
+"exp": null,
+"over": 0.0078,
+"obs": "MEXVMC_2303410001",
+"lit": 0.67,
+"cut": true
+},
+"617": {
+"time": "2020-02-22T09:26:28.000",
+"dist": 7378.572,
+"lat": 6.407,
+"lon": -80.08,
+"ls": 155.0,
+"res": 4.5,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2000750002",
+"lit": 0.84,
+"cut": true
+},
+"618": {
+"time": "2025-05-16T04:33:34.000",
+"dist": 6669.049,
+"lat": 56.897,
+"lon": -12.696,
+"ls": 83.9,
+"res": 3.7,
+"exp": null,
+"over": 0.0942,
+"obs": "MEXVMC_2502280001",
+"lit": 0.67,
+"cut": true
+},
+"619": {
+"time": "2023-08-22T18:38:09.000",
+"dist": 5937.626,
+"lat": 58.096,
+"lon": 173.431,
+"ls": 108.2,
+"res": 2.9,
+"exp": null,
+"over": 0.0813,
+"obs": "MEXVMC_2304390001",
+"lit": 0.713,
+"cut": true
+},
+"620": {
+"time": "2023-06-28T12:09:59.000",
+"dist": 8911.617,
+"lat": -10.024,
+"lon": 135.626,
+"ls": 83.6,
+"res": 6.2,
+"exp": null,
+"over": 0.0831,
+"obs": "MEXVMC_2303290001",
+"lit": 0.679,
+"cut": true
+},
+"621": {
+"time": "2017-09-18T01:08:53.000",
+"dist": 8377.688,
+"lat": -10.829,
+"lon": 118.145,
+"ls": 62.4,
+"res": 5.6,
+"exp": null,
+"over": 0.0008,
+"obs": "MEXVMC_1701710001",
+"lit": 0.944,
+"cut": true
+},
+"622": {
+"time": "2025-02-15T13:24:53.000",
+"dist": 8523.495,
+"lat": -16.536,
+"lon": 128.61,
+"ls": 44.6,
+"res": 5.8,
+"exp": null,
+"over": 0.0003,
+"obs": "MEXVMC_2500820001",
+"lit": 0.82,
+"cut": true
+},
+"623": {
+"time": "2023-09-04T07:32:07.000",
+"dist": 8916.945,
+"lat": 29.754,
+"lon": 96.428,
+"ls": 114.0,
+"res": 6.2,
+"exp": null,
+"over": 0.0004,
+"obs": "MEXVMC_2304700001",
+"lit": 0.676,
+"cut": true
+},
+"624": {
+"time": "2025-02-15T06:35:45.000",
+"dist": 9268.606,
+"lat": -23.664,
+"lon": -131.262,
+"ls": 44.5,
+"res": 6.6,
+"exp": null,
+"over": 0.0017,
+"obs": "MEXVMC_2500790001",
+"lit": 0.772,
+"cut": true
+},
+"625": {
+"time": "2023-11-28T06:46:33.000",
+"dist": 8306.909,
+"lat": 84.506,
+"lon": 125.972,
+"ls": 155.5,
+"res": 5.5,
+"exp": null,
+"over": 0.0028,
+"obs": "MEXVMC_2306540001",
+"lit": 0.503,
+"cut": true
+},
+"626": {
+"time": "2025-05-20T11:28:39.000",
+"dist": 9140.553,
+"lat": -71.693,
+"lon": -64.56,
+"ls": 85.8,
+"res": 6.5,
+"exp": null,
+"over": 0.0082,
+"obs": "MEXVMC_2502380001",
+"lit": 0.301,
+"cut": true
+},
+"627": {
+"time": "2023-03-07T21:11:21.000",
+"dist": 8531.77,
+"lat": -72.788,
+"lon": 70.218,
+"ls": 33.9,
+"res": 5.8,
+"exp": null,
+"over": 0.0005,
+"obs": "MEXVMC_2301400001",
+"lit": 0.365,
+"cut": true
+},
+"628": {
+"time": "2023-02-24T12:34:28.000",
+"dist": 7293.894,
+"lat": -66.42,
+"lon": 93.939,
+"ls": 28.7,
+"res": 4.4,
+"exp": null,
+"over": 0.0284,
+"obs": "MEXVMC_2301220001",
+"lit": 0.482,
+"cut": true
+},
+"629": {
+"time": "2021-05-12T13:53:23.000",
+"dist": 6447.499,
+"lat": -79.587,
+"lon": -63.014,
+"ls": 44.1,
+"res": 3.5,
+"exp": null,
+"over": 0.0417,
+"obs": "MEXVMC_2103000001",
+"lit": 0.173,
+"cut": true
+},
+"630": {
+"time": "2021-03-23T12:26:57.000",
+"dist": 5251.702,
+"lat": -86.814,
+"lon": -79.93,
+"ls": 21.3,
+"res": 2.1,
+"exp": null,
+"over": 0.2029,
+"obs": "MEXVMC_2101720001",
+"lit": 0.58,
+"cut": true
+},
+"631": {
+"time": "2021-04-03T20:56:26.000",
+"dist": 5928.895,
+"lat": -84.148,
+"lon": -26.119,
+"ls": 26.6,
+"res": 2.9,
+"exp": null,
+"over": 0.1276,
+"obs": "MEXVMC_2102040001",
+"lit": 0.442,
+"cut": true
+},
+"632": {
+"time": "2019-10-06T14:22:58.000",
+"dist": 5843.34,
+"lat": -54.645,
+"lon": 34.952,
+"ls": 89.4,
+"res": 2.8,
+"exp": null,
+"over": 0.0738,
+"obs": "MEXVMC_1903240001",
+"lit": 0.59,
+"cut": true
+},
+"633": {
+"time": "2019-11-01T05:12:50.000",
+"dist": 7641.305,
+"lat": -63.737,
+"lon": 46.032,
+"ls": 100.7,
+"res": 4.8,
+"exp": null,
+"over": 0.0436,
+"obs": "MEXVMC_1903930001",
+"lit": 0.486,
+"cut": true
+},
+"634": {
+"time": "2019-10-09T05:16:50.000",
+"dist": 6125.49,
+"lat": -57.683,
+"lon": -164.303,
+"ls": 90.5,
+"res": 3.1,
+"exp": null,
+"over": 0.0594,
+"obs": "MEXVMC_1903320001",
+"lit": 0.547,
+"cut": true
+},
+"635": {
+"time": "2021-06-03T09:15:17.000",
+"dist": 4236.325,
+"lat": -14.807,
+"lon": -171.889,
+"ls": 53.8,
+"res": 1.0,
+"exp": null,
+"over": 0.0621,
+"obs": "MEXVMC_2103430001",
+"lit": 0.622,
+"cut": true
+},
+"636": {
+"time": "2019-10-20T20:42:49.000",
+"dist": 6766.377,
+"lat": -60.002,
+"lon": 69.934,
+"ls": 95.7,
+"res": 3.8,
+"exp": null,
+"over": 0.0674,
+"obs": "MEXVMC_1903630001",
+"lit": 0.567,
+"cut": true
+},
+"637": {
+"time": "2021-03-21T11:38:14.000",
+"dist": 5651.174,
+"lat": -81.312,
+"lon": 3.014,
+"ls": 20.3,
+"res": 2.6,
+"exp": null,
+"over": 0.1805,
+"obs": "MEXVMC_2101670001",
+"lit": 0.597,
+"cut": true
+},
+"638": {
+"time": "2021-04-04T18:03:29.000",
+"dist": 6837.537,
+"lat": -71.89,
+"lon": 46.596,
+"ls": 27.0,
+"res": 3.9,
+"exp": null,
+"over": 0.1051,
+"obs": "MEXVMC_2102060001",
+"lit": 0.407,
+"cut": true
+},
+"639": {
+"time": "2023-11-08T10:02:21.000",
+"dist": 7402.374,
+"lat": -55.537,
+"lon": -66.146,
+"ls": 145.3,
+"res": 4.5,
+"exp": null,
+"over": 0.1667,
+"obs": "MEXVMC_2305880001",
+"lit": 0.652,
+"cut": true
+},
+"640": {
+"time": "2019-10-06T07:34:03.000",
+"dist": 6767.075,
+"lat": -68.611,
+"lon": 138.062,
+"ls": 89.2,
+"res": 3.8,
+"exp": null,
+"over": 0.1437,
+"obs": "MEXVMC_1903210001",
+"lit": 0.401,
+"cut": true
+},
+"641": {
+"time": "2025-06-17T09:28:48.000",
+"dist": 11409.062,
+"lat": -36.262,
+"lon": -148.577,
+"ls": 98.2,
+"res": 9.1,
+"exp": null,
+"over": 0.0761,
+"obs": "MEXVMC_2502880001",
+"lit": 0.395,
+"cut": false
+},
+"642": {
+"time": "2019-10-07T16:33:50.000",
+"dist": 9310.258,
+"lat": 15.852,
+"lon": -171.304,
+"ls": 89.8,
+"res": 6.7,
+"exp": null,
+"over": 0.1251,
+"obs": "MEXVMC_1903280001",
+"lit": 0.395,
+"cut": true
+},
+"643": {
+"time": "2020-01-01T22:11:49.000",
+"dist": 10472.682,
+"lat": -53.213,
+"lon": -12.637,
+"ls": 129.3,
+"res": 8.0,
+"exp": null,
+"over": 0.0238,
+"obs": "MEXVMC_2000020001",
+"lit": 0.607,
+"cut": true
+},
+"644": {
+"time": "2021-11-30T15:52:29.000",
+"dist": 12498.259,
+"lat": -65.099,
+"lon": -74.766,
+"ls": 135.0,
+"res": 10.3,
+"exp": null,
+"over": 0.0397,
+"obs": "MEXVMC_2106050001",
+"lit": 0.354,
+"cut": false
+},
+"645": {
+"time": "2008-08-05T03:48:06.000",
+"dist": 13196.65,
+"lat": -54.389,
+"lon": 23.532,
+"ls": 108.3,
+"res": 11.1,
+"exp": null,
+"over": 0.0309,
+"obs": "MEXVMC_0800420001",
+"lit": 0.292,
+"cut": false
+},
+"646": {
+"time": "2019-10-24T22:46:24.000",
+"dist": 8306.895,
+"lat": -74.862,
+"lon": 81.94,
+"ls": 97.5,
+"res": 5.5,
+"exp": null,
+"over": 0.0844,
+"obs": "MEXVMC_1903710001",
+"lit": 0.34,
+"cut": true
+},
+"647": {
+"time": "2010-03-04T13:51:56.000",
+"dist": 13370.649,
+"lat": -64.905,
+"lon": 45.284,
+"ls": 59.5,
+"res": 11.3,
+"exp": null,
+"over": 0.0113,
+"obs": "MEXVMC_1000370001",
+"lit": 0.269,
+"cut": false
+},
+"648": {
+"time": "2025-02-16T06:42:15.000",
+"dist": 13201.134,
+"lat": -87.151,
+"lon": -36.985,
+"ls": 44.9,
+"res": 11.1,
+"exp": null,
+"over": 0.0137,
+"obs": "MEXVMC_2500840001",
+"lit": 0.178,
+"cut": false
+},
+"649": {
+"time": "2019-10-06T21:55:01.000",
+"dist": 8696.788,
+"lat": -86.981,
+"lon": 4.095,
+"ls": 89.5,
+"res": 6.0,
+"exp": null,
+"over": 0.0688,
+"obs": "MEXVMC_1903270001",
+"lit": 0.226,
+"cut": true
+},
+"650": {
+"time": "2025-11-26T15:47:46.000",
+"dist": 13092.534,
+"lat": 71.717,
+"lon": -28.339,
+"ls": 178.4,
+"res": 11.0,
+"exp": null,
+"over": 0.1083,
+"obs": "MEXVMC_2504910001",
+"lit": 0.412,
+"cut": false
+},
+"651": {
+"time": "2022-08-24T16:16:15.000",
+"dist": 13113.094,
+"lat": 48.224,
+"lon": -8.153,
+"ls": 291.3,
+"res": 11.0,
+"exp": null,
+"over": 0.1725,
+"obs": "MEXVMC_2203580001",
+"lit": 0.422,
+"cut": false
+},
+"652": {
+"time": "2012-08-16T13:23:20.000",
+"dist": 13456.82,
+"lat": 76.491,
+"lon": 60.812,
+"ls": 156.1,
+"res": 11.4,
+"exp": null,
+"over": 0.1075,
+"obs": "MEXVMC_1200390001",
+"lit": 0.427,
+"cut": false
+},
+"653": {
+"time": "2025-11-06T20:53:34.000",
+"dist": 13092.967,
+"lat": 82.776,
+"lon": 90.581,
+"ls": 167.5,
+"res": 11.0,
+"exp": null,
+"over": 0.1054,
+"obs": "MEXVMC_2504740001",
+"lit": 0.361,
+"cut": false
+},
+"654": {
+"time": "2020-10-11T14:47:24.000",
+"dist": 11090.548,
+"lat": 70.738,
+"lon": -30.861,
+"ls": 294.3,
+"res": 8.7,
+"exp": null,
+"over": 0.1579,
+"obs": "MEXVMC_2004260001",
+"lit": 0.376,
+"cut": false
+},
+"655": {
+"time": "2022-09-02T02:48:32.000",
+"dist": 13110.407,
+"lat": 43.376,
+"lon": -90.442,
+"ls": 296.5,
+"res": 11.0,
+"exp": null,
+"over": 0.207,
+"obs": "MEXVMC_2203700001",
+"lit": 0.441,
+"cut": false
+},
+"656": {
+"time": "2017-12-13T23:20:30.000",
+"dist": 13224.079,
+"lat": -19.042,
+"lon": -149.043,
+"ls": 100.6,
+"res": 11.1,
+"exp": null,
+"over": 0.0579,
+"obs": "MEXVMC_1702990001",
+"lit": 0.267,
+"cut": true
+},
+"657": {
+"time": "2025-10-11T02:23:21.000",
+"dist": 13089.232,
+"lat": 80.796,
+"lon": -95.273,
+"ls": 153.3,
+"res": 10.9,
+"exp": null,
+"over": 0.0549,
+"obs": "MEXVMC_2504420001",
+"lit": 0.318,
+"cut": false
+},
+"658": {
+"time": "2019-06-27T19:04:21.000",
+"dist": 13363.195,
+"lat": 39.655,
+"lon": -48.889,
+"ls": 45.1,
+"res": 11.3,
+"exp": null,
+"over": 0.1011,
+"obs": "MEXVMC_1902210001",
+"lit": 0.515,
+"cut": true
+},
+"659": {
+"time": "2023-09-14T15:52:39.000",
+"dist": 11841.698,
+"lat": -47.537,
+"lon": 69.755,
+"ls": 118.8,
+"res": 9.5,
+"exp": null,
+"over": 0.0339,
+"obs": "MEXVMC_2304910001",
+"lit": 0.422,
+"cut": false
+},
+"660": {
+"time": "2023-07-11T01:53:10.000",
+"dist": 13058.139,
+"lat": -39.563,
+"lon": 45.47,
+"ls": 89.2,
+"res": 10.9,
+"exp": null,
+"over": 0.0485,
+"obs": "MEXVMC_2303510001",
+"lit": 0.432,
+"cut": false
+},
+"661": {
+"time": "2010-06-11T13:27:45.000",
+"dist": 13453.826,
+"lat": -6.113,
+"lon": -140.121,
+"ls": 103.1,
+"res": 11.4,
+"exp": null,
+"over": 0.0829,
+"obs": "MEXVMC_1000760001",
+"lit": 0.263,
+"cut": true
+},
+"662": {
+"time": "2025-06-06T18:24:23.000",
+"dist": 10754.984,
+"lat": 28.933,
+"lon": -22.342,
+"ls": 93.4,
+"res": 8.3,
+"exp": null,
+"over": 0.0986,
+"obs": "MEXVMC_2502710001",
+"lit": 0.739,
+"cut": true
+},
+"663": {
+"time": "2021-09-20T05:50:59.000",
+"dist": 10588.216,
+"lat": -44.356,
+"lon": 146.03,
+"ls": 101.7,
+"res": 8.1,
+"exp": null,
+"over": 0.0779,
+"obs": "MEXVMC_2105010001",
+"lit": 0.65,
+"cut": false
+},
+"664": {
+"time": "2017-11-24T03:39:16.000",
+"dist": 13231.555,
+"lat": -7.361,
+"lon": -32.339,
+"ls": 91.8,
+"res": 11.1,
+"exp": null,
+"over": 0.0206,
+"obs": "MEXVMC_1702740001",
+"lit": 0.359,
+"cut": true
+},
+"665": {
+"time": "2012-05-30T04:53:47.000",
+"dist": 13461.799,
+"lat": 57.416,
+"lon": 1.588,
+"ls": 117.6,
+"res": 11.4,
+"exp": null,
+"over": 0.0513,
+"obs": "MEXVMC_1200070001",
+"lit": 0.227,
+"cut": false
+},
+"666": {
+"time": "2008-07-03T01:48:14.000",
+"dist": 13206.302,
+"lat": -74.326,
+"lon": 121.613,
+"ls": 93.5,
+"res": 11.1,
+"exp": null,
+"over": 0.0169,
+"obs": "MEXVMC_0800250001",
+"lit": 0.208,
+"cut": false
+},
+"667": {
+"time": "2023-04-19T10:19:25.000",
+"dist": 13056.498,
+"lat": -86.673,
+"lon": -50.643,
+"ls": 53.0,
+"res": 10.9,
+"exp": null,
+"over": 0.0154,
+"obs": "MEXVMC_2302170001",
+"lit": 0.166,
+"cut": false
+},
+"668": {
+"time": "2012-07-05T14:44:16.000",
+"dist": 13463.848,
+"lat": 78.316,
+"lon": 172.87,
+"ls": 134.9,
+"res": 11.4,
+"exp": null,
+"over": 0.0548,
+"obs": "MEXVMC_1200220001",
+"lit": 0.311,
+"cut": false
+},
+"669": {
+"time": "2014-05-15T01:45:14.000",
+"dist": 13396.344,
+"lat": 62.144,
+"lon": -135.687,
+"ls": 130.7,
+"res": 11.3,
+"exp": null,
+"over": 0.2009,
+"obs": "MEXVMC_1400020001",
+"lit": 0.527,
+"cut": true
+},
+"670": {
+"time": "2025-07-21T06:46:27.000",
+"dist": 9563.851,
+"lat": 64.763,
+"lon": -169.603,
+"ls": 113.5,
+"res": 7.0,
+"exp": null,
+"over": 0.108,
+"obs": "MEXVMC_2503460001",
+"lit": 0.763,
+"cut": true
+},
+"671": {
+"time": "2019-07-09T04:59:03.000",
+"dist": 8877.239,
+"lat": 72.953,
+"lon": -86.971,
+"ls": 50.2,
+"res": 6.2,
+"exp": null,
+"over": 0.1551,
+"obs": "MEXVMC_1902360001",
+"lit": 0.873,
+"cut": true
+},
+"672": {
+"time": "2019-08-01T04:48:00.000",
+"dist": 8082.668,
+"lat": 67.164,
+"lon": 121.126,
+"ls": 60.3,
+"res": 5.3,
+"exp": null,
+"over": 0.2346,
+"obs": "MEXVMC_1902730001",
+"lit": 0.888,
+"cut": true
+},
+"673": {
+"time": "2025-08-09T05:18:18.000",
+"dist": 11654.629,
+"lat": 58.327,
+"lon": 25.27,
+"ls": 122.3,
+"res": 9.3,
+"exp": null,
+"over": 0.0403,
+"obs": "MEXVMC_2503700001",
+"lit": 0.412,
+"cut": true
+},
+"674": {
+"time": "2019-05-29T17:41:20.000",
+"dist": 11250.454,
+"lat": 76.643,
+"lon": 79.313,
+"ls": 32.0,
+"res": 8.9,
+"exp": null,
+"over": 0.1651,
+"obs": "MEXVMC_1901620001",
+"lit": 0.636,
+"cut": true
+},
+"675": {
+"time": "2025-07-14T15:25:41.000",
+"dist": 13136.446,
+"lat": 29.188,
+"lon": 5.041,
+"ls": 110.5,
+"res": 11.0,
+"exp": null,
+"over": 0.0013,
+"obs": "MEXVMC_2503320004",
+"lit": 0.365,
+"cut": false
+},
+"676": {
+"time": "2021-03-19T08:30:26.000",
+"dist": 11273.056,
+"lat": 47.795,
+"lon": 54.097,
+"ls": 19.3,
+"res": 8.9,
+"exp": null,
+"over": 0.0419,
+"obs": "MEXVMC_2101640001",
+"lit": 0.599,
+"cut": true
+},
+"677": {
+"time": "2008-07-18T22:23:27.000",
+"dist": 10144.034,
+"lat": -9.328,
+"lon": -54.993,
+"ls": 100.5,
+"res": 7.6,
+"exp": null,
+"over": 0.1257,
+"obs": "MEXVMC_0800340001",
+"lit": 0.833,
+"cut": true
+},
+"678": {
+"time": "2019-07-03T22:47:36.000",
+"dist": 10862.206,
+"lat": 59.337,
+"lon": -46.409,
+"ls": 47.9,
+"res": 8.4,
+"exp": null,
+"over": 0.0774,
+"obs": "MEXVMC_1902280001",
+"lit": 0.602,
+"cut": true
+},
+"679": {
+"time": "2023-08-20T05:06:49.000",
+"dist": 11649.524,
+"lat": -2.346,
+"lon": -2.093,
+"ls": 107.1,
+"res": 9.3,
+"exp": null,
+"over": 0.1536,
+"obs": "MEXVMC_2304320001",
+"lit": 0.676,
+"cut": true
+},
+"680": {
+"time": "2021-11-18T01:21:19.000",
+"dist": 13068.789,
+"lat": -31.979,
+"lon": 24.477,
+"ls": 128.9,
+"res": 10.9,
+"exp": null,
+"over": 0.107,
+"obs": "MEXVMC_2105880001",
+"lit": 0.51,
+"cut": false
+},
+"681": {
+"time": "2023-10-18T23:44:52.000",
+"dist": 12505.408,
+"lat": -21.452,
+"lon": -99.737,
+"ls": 135.2,
+"res": 10.3,
+"exp": null,
+"over": 0.0968,
+"obs": "MEXVMC_2305470001",
+"lit": 0.4,
+"cut": false
+},
+"682": {
+"time": "2015-03-13T03:18:15.000",
+"dist": 13413.603,
+"lat": -62.679,
+"lon": -127.213,
+"ls": 307.2,
+"res": 11.3,
+"exp": null,
+"over": 0.1297,
+"obs": "MEXVMC_1500110001",
+"lit": 0.521,
+"cut": false
+},
+"683": {
+"time": "2025-06-03T13:35:51.000",
+"dist": 10868.0,
+"lat": 26.12,
+"lon": 20.994,
+"ls": 92.0,
+"res": 8.4,
+"exp": null,
+"over": 0.0012,
+"obs": "MEXVMC_2502680001",
+"lit": 0.624,
+"cut": true
+},
+"684": {
+"time": "2025-05-02T08:57:42.000",
+"dist": 13186.7,
+"lat": -46.064,
+"lon": 163.619,
+"ls": 77.9,
+"res": 11.1,
+"exp": null,
+"over": 0.0575,
+"obs": "MEXVMC_2501880001",
+"lit": 0.334,
+"cut": true
+},
+"685": {
+"time": "2021-11-25T21:53:57.000",
+"dist": 13070.572,
+"lat": -27.315,
+"lon": 147.062,
+"ls": 132.7,
+"res": 10.9,
+"exp": null,
+"over": 0.1634,
+"obs": "MEXVMC_2105990001",
+"lit": 0.533,
+"cut": false
+},
+"686": {
+"time": "2025-01-21T12:56:14.000",
+"dist": 9614.079,
+"lat": -41.212,
+"lon": -88.989,
+"ls": 33.3,
+"res": 7.0,
+"exp": null,
+"over": 0.0645,
+"obs": "MEXVMC_2500340001",
+"lit": 0.801,
+"cut": true
+},
+"687": {
+"time": "2020-02-02T08:13:59.000",
+"dist": 10118.03,
+"lat": -31.676,
+"lon": 118.845,
+"ls": 144.7,
+"res": 7.6,
+"exp": null,
+"over": 0.177,
+"obs": "MEXVMC_2000490001",
+"lit": 0.828,
+"cut": true
+},
+"688": {
+"time": "2017-12-04T03:10:46.000",
+"dist": 13437.331,
+"lat": 15.839,
+"lon": 66.31,
+"ls": 96.2,
+"res": 11.3,
+"exp": null,
+"over": 0.0302,
+"obs": "MEXVMC_1702840001",
+"lit": 0.4,
+"cut": true
+},
+"689": {
+"time": "2025-05-27T14:14:13.000",
+"dist": 11733.474,
+"lat": 14.733,
+"lon": -51.032,
+"ls": 89.0,
+"res": 9.4,
+"exp": null,
+"over": 0.0004,
+"obs": "MEXVMC_2502520001",
+"lit": 0.557,
+"cut": true
+},
+"690": {
+"time": "2020-01-10T08:31:41.000",
+"dist": 9835.539,
+"lat": -42.936,
+"lon": -92.58,
+"ls": 133.3,
+"res": 7.3,
+"exp": null,
+"over": 0.1457,
+"obs": "MEXVMC_2000160001",
+"lit": 0.772,
+"cut": true
+},
+"691": {
+"time": "2023-07-30T19:37:15.000",
+"dist": 9631.261,
+"lat": 2.521,
+"lon": -44.497,
+"ls": 97.9,
+"res": 7.0,
+"exp": null,
+"over": 0.0675,
+"obs": "MEXVMC_2303800001",
+"lit": 0.605,
+"cut": true
+},
+"692": {
+"time": "2023-10-25T02:24:47.000",
+"dist": 12507.068,
+"lat": -17.826,
+"lon": -84.641,
+"ls": 138.2,
+"res": 10.3,
+"exp": null,
+"over": 0.0807,
+"obs": "MEXVMC_2305570001",
+"lit": 0.388,
+"cut": false
+},
+"693": {
+"time": "2025-06-27T06:10:48.000",
+"dist": 13201.939,
+"lat": -13.297,
+"lon": -11.257,
+"ls": 102.6,
+"res": 11.1,
+"exp": null,
+"over": 0.0497,
+"obs": "MEXVMC_2503090001",
+"lit": 0.319,
+"cut": true
+},
+"694": {
+"time": "2021-03-01T21:01:07.000",
+"dist": 12487.731,
+"lat": 47.543,
+"lon": 68.285,
+"ls": 11.0,
+"res": 10.3,
+"exp": null,
+"over": 0.1482,
+"obs": "MEXVMC_2101180001",
+"lit": 0.509,
+"cut": false
+},
+"695": {
+"time": "2025-05-16T20:32:44.000",
+"dist": 13326.389,
+"lat": -7.723,
+"lon": 118.318,
+"ls": 84.2,
+"res": 11.2,
+"exp": null,
+"over": 0.0899,
+"obs": "MEXVMC_2502300001",
+"lit": 0.394,
+"cut": true
+},
+"696": {
+"time": "2019-06-13T18:12:38.000",
+"dist": 13293.445,
+"lat": 18.945,
+"lon": -164.395,
+"ls": 38.8,
+"res": 11.2,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_1901920002",
+"lit": 0.525,
+"cut": false
+},
+"697": {
+"time": "2023-05-31T07:08:49.000",
+"dist": 10753.175,
+"lat": -42.534,
+"lon": -42.168,
+"ls": 71.3,
+"res": 8.3,
+"exp": null,
+"over": 0.0122,
+"obs": "MEXVMC_2302710001",
+"lit": 0.604,
+"cut": true
+},
+"698": {
+"time": "2012-07-16T02:24:02.000",
+"dist": 13464.987,
+"lat": 84.03,
+"lon": 76.716,
+"ls": 140.0,
+"res": 11.4,
+"exp": null,
+"over": 0.0506,
+"obs": "MEXVMC_1200270001",
+"lit": 0.344,
+"cut": false
+},
+"699": {
+"time": "2023-11-07T08:36:07.000",
+"dist": 11053.27,
+"lat": 49.049,
+"lon": -61.844,
+"ls": 144.8,
+"res": 8.6,
+"exp": null,
+"over": 0.0586,
+"obs": "MEXVMC_2305840001",
+"lit": 0.561,
+"cut": false
+},
+"700": {
+"time": "2019-06-03T02:26:19.000",
+"dist": 11250.475,
+"lat": 74.167,
+"lon": -14.441,
+"ls": 34.0,
+"res": 8.9,
+"exp": null,
+"over": 0.1672,
+"obs": "MEXVMC_1901690001",
+"lit": 0.659,
+"cut": false
+},
+"701": {
+"time": "2025-08-30T04:21:20.000",
+"dist": 12272.203,
+"lat": 65.05,
+"lon": -132.296,
+"ls": 132.3,
+"res": 10.0,
+"exp": null,
+"over": 0.061,
+"obs": "MEXVMC_2504000001",
+"lit": 0.373,
+"cut": true
+},
+"702": {
+"time": "2017-11-30T15:13:46.000",
+"dist": 13441.616,
+"lat": 17.861,
+"lon": -145.949,
+"ls": 94.7,
+"res": 11.3,
+"exp": null,
+"over": 0.1189,
+"obs": "MEXVMC_1702800001",
+"lit": 0.416,
+"cut": true
+},
+"703": {
+"time": "2017-12-22T04:52:32.000",
+"dist": 13433.843,
+"lat": 5.139,
+"lon": -156.285,
+"ls": 104.3,
+"res": 11.3,
+"exp": null,
+"over": 0.0671,
+"obs": "MEXVMC_1703120001",
+"lit": 0.311,
+"cut": true
+},
+"704": {
+"time": "2024-01-29T19:52:21.000",
+"dist": 5654.716,
+"lat": 23.857,
+"lon": -11.011,
+"ls": 189.9,
+"res": 2.6,
+"exp": null,
+"over": 0.1253,
+"obs": "MEXVMC_2400470001",
+"lit": 0.933,
+"cut": true
+},
+"705": {
+"time": "2021-09-04T18:08:59.000",
+"dist": 3824.857,
+"lat": 77.515,
+"lon": 12.062,
+"ls": 94.8,
+"res": 0.5,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2104640001",
+"lit": 0.862,
+"cut": true
+},
+"706": {
+"time": "2023-08-30T14:55:16.000",
+"dist": 4454.894,
+"lat": 81.164,
+"lon": 143.99,
+"ls": 111.8,
+"res": 1.2,
+"exp": null,
+"over": 0.035,
+"obs": "MEXVMC_2304580001",
+"lit": 0.548,
+"cut": true
+},
+"707": {
+"time": "2023-07-31T01:28:15.000",
+"dist": 4068.731,
+"lat": 81.103,
+"lon": 68.983,
+"ls": 98.0,
+"res": 0.8,
+"exp": null,
+"over": 0.0008,
+"obs": "MEXVMC_2303820001",
+"lit": 0.83,
+"cut": true
+},
+"708": {
+"time": "2023-08-03T06:20:56.000",
+"dist": 4247.356,
+"lat": 86.92,
+"lon": 77.501,
+"ls": 99.5,
+"res": 1.0,
+"exp": null,
+"over": 0.0008,
+"obs": "MEXVMC_2303900001",
+"lit": 0.744,
+"cut": true
+},
+"709": {
+"time": "2023-06-11T20:58:15.000",
+"dist": 3811.257,
+"lat": 84.605,
+"lon": 65.062,
+"ls": 76.4,
+"res": 0.5,
+"exp": null,
+"over": 0.024,
+"obs": "MEXVMC_2303000001",
+"lit": 0.586,
+"cut": true
+},
+"710": {
+"time": "2020-01-19T07:37:24.000",
+"dist": 3770.997,
+"lat": 78.992,
+"lon": -165.164,
+"ls": 137.7,
+"res": 0.4,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2000310001",
+"lit": 0.854,
+"cut": true
+},
+"711": {
+"time": "2020-01-18T10:40:37.000",
+"dist": 3770.69,
+"lat": 79.672,
+"lon": 142.263,
+"ls": 137.3,
+"res": 0.4,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2000290001",
+"lit": 0.847,
+"cut": true
+},
+"712": {
+"time": "2020-01-08T06:14:59.000",
+"dist": 3796.655,
+"lat": 77.969,
+"lon": 114.106,
+"ls": 132.3,
+"res": 0.5,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2000110001",
+"lit": 0.82,
+"cut": true
+},
+"713": {
+"time": "2023-09-09T12:25:10.000",
+"dist": 4608.684,
+"lat": 80.791,
+"lon": -89.765,
+"ls": 116.4,
+"res": 1.4,
+"exp": null,
+"over": 0.075,
+"obs": "MEXVMC_2304770001",
+"lit": 0.796,
+"cut": true
+},
+"714": {
+"time": "2025-07-21T13:00:33.000",
+"dist": 5843.603,
+"lat": 71.658,
+"lon": -65.944,
+"ls": 113.6,
+"res": 2.8,
+"exp": null,
+"over": 0.079,
+"obs": "MEXVMC_2503470001",
+"lit": 0.872,
+"cut": true
+},
+"715": {
+"time": "2021-12-14T03:41:47.000",
+"dist": 5025.04,
+"lat": 73.963,
+"lon": -146.759,
+"ls": 141.6,
+"res": 1.8,
+"exp": null,
+"over": 0.0782,
+"obs": "MEXVMC_2106170001",
+"lit": 0.895,
+"cut": true
+},
+"716": {
+"time": "2020-02-08T09:36:17.000",
+"dist": 4018.358,
+"lat": 73.892,
+"lon": 140.794,
+"ls": 147.8,
+"res": 0.7,
+"exp": null,
+"over": 0.0893,
+"obs": "MEXVMC_2000580001",
+"lit": 0.946,
+"cut": true
+},
+"717": {
+"time": "2021-10-27T03:17:09.000",
+"dist": 4061.979,
+"lat": 80.779,
+"lon": 136.779,
+"ls": 118.5,
+"res": 0.8,
+"exp": null,
+"over": 0.0878,
+"obs": "MEXVMC_2105620001",
+"lit": 0.923,
+"cut": true
+},
+"718": {
+"time": "2021-12-28T23:58:38.000",
+"dist": 5847.408,
+"lat": 65.943,
+"lon": 46.979,
+"ls": 149.1,
+"res": 2.8,
+"exp": null,
+"over": 0.0027,
+"obs": "MEXVMC_2106380001",
+"lit": 0.939,
+"cut": true
+},
+"719": {
+"time": "2025-08-25T11:21:16.000",
+"dist": 7552.676,
+"lat": 74.931,
+"lon": -83.017,
+"ls": 130.1,
+"res": 4.7,
+"exp": null,
+"over": 0.1467,
+"obs": "MEXVMC_2503890001",
+"lit": 0.86,
+"cut": true
+},
+"720": {
+"time": "2025-08-28T23:11:17.000",
+"dist": 7728.273,
+"lat": 74.826,
+"lon": 131.054,
+"ls": 131.7,
+"res": 4.9,
+"exp": null,
+"over": 0.1038,
+"obs": "MEXVMC_2503970001",
+"lit": 0.855,
+"cut": true
+},
+"721": {
+"time": "2023-10-11T19:59:07.000",
+"dist": 6396.937,
+"lat": 79.833,
+"lon": -125.685,
+"ls": 131.7,
+"res": 3.4,
+"exp": null,
+"over": 0.059,
+"obs": "MEXVMC_2305370001",
+"lit": 0.817,
+"cut": true
+},
+"722": {
+"time": "2025-07-02T15:12:25.000",
+"dist": 6669.438,
+"lat": 83.839,
+"lon": -126.363,
+"ls": 105.0,
+"res": 3.7,
+"exp": null,
+"over": 0.0856,
+"obs": "MEXVMC_2503140001",
+"lit": 0.876,
+"cut": true
+},
+"723": {
+"time": "2010-08-08T23:50:10.000",
+"dist": 7517.142,
+"lat": 70.676,
+"lon": 61.316,
+"ls": 130.2,
+"res": 4.7,
+"exp": null,
+"over": 0.0317,
+"obs": "MEXVMC_1000900001",
+"lit": 0.909,
+"cut": true
+},
+"724": {
+"time": "2022-01-27T16:16:15.000",
+"dist": 5936.355,
+"lat": 81.452,
+"lon": 57.571,
+"ls": 164.7,
+"res": 2.9,
+"exp": null,
+"over": 0.0105,
+"obs": "MEXVMC_2200450001",
+"lit": 0.772,
+"cut": true
+},
+"725": {
+"time": "2025-06-01T11:36:59.000",
+"dist": 5939.591,
+"lat": 77.208,
+"lon": 20.472,
+"ls": 91.1,
+"res": 2.9,
+"exp": null,
+"over": 0.0,
+"obs": "MEXVMC_2502630001",
+"lit": 0.684,
+"cut": true
+},
+"726": {
+"time": "2024-08-25T05:02:49.000",
+"dist": 6397.742,
+"lat": -84.703,
+"lon": -97.535,
+"ls": 317.7,
+"res": 3.4,
+"exp": null,
+"over": 0.0252,
+"obs": "MEXVMC_2403430001",
+"lit": 0.722,
+"cut": true
+},
+"727": {
+"time": "2024-09-15T04:01:53.000",
+"dist": 6850.981,
+"lat": -86.632,
+"lon": 19.413,
+"ls": 329.4,
+"res": 3.9,
+"exp": null,
+"over": 0.0062,
+"obs": "MEXVMC_2403820001",
+"lit": 0.814,
+"cut": true
+}
+}

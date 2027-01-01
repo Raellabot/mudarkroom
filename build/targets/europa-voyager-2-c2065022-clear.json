@@ -1,0 +1,94 @@
+{
+  "id": "europa-voyager-2-c2065022-clear",
+  "name": "Europa from Voyager 2, July 9, 1979, 15:11 UTC",
+  "blurb": "Jupiter's icy moon Europa, about 3,120 kilometers across. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "ice",
+    "ocean",
+    "Europa",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Europa, partly in shadow, about 230,000 kilometers away, 7 hours before Voyager 2's closest approach to Jupiter on July 9, 1979. Each pixel covers about 2.1 kilometers. Some of the dark bands have sides that match each other like pieces of a jigsaw puzzle.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.12,
+        "flip": false,
+        "cache": "v0091",
+        "obs_id": "vg-iss-2-j-c2065022",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2065022",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5214/DATA/C20650XX/C2065022_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      40,
+      961,
+      955
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3,120 kilometers across (JPL: mean radius 1560.8 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "water-ice surface crisscrossed by dark, reddish-brown cracks; strong evidence for an ocean of liquid salty water beneath its icy crust",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "230,000 kilometers from Europa's center (archive geometry: 227,786 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2065022.json"
+      },
+      {
+        "text": "each pixel covers about 2.1 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2065022.json"
+      },
+      {
+        "text": "Some of the dark bands have sides that match each other like pieces of a jigsaw puzzle.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

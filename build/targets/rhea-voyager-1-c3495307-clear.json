@@ -1,0 +1,94 @@
+{
+  "id": "rhea-voyager-1-c3495307-clear",
+  "name": "Rhea from Voyager 1, November 13, 1980, 07:02 UTC",
+  "blurb": "Saturn's moon Rhea, about 1,530 kilometers across. Seen by Voyager 1's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Saturn's moon",
+    "moon",
+    "ice",
+    "craters",
+    "Rhea",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Rhea, partly in shadow, about 87,000 kilometers away, 7 hours after Voyager 1's closest approach to Saturn on November 12, 1980. Each pixel covers about 800 meters. Rhea is so cold that its water ice behaves like rock.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.48,
+        "flip": false,
+        "cache": "v0197",
+        "obs_id": "vg-iss-1-s-c3495307",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-s-c3495307",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6113/DATA/C34953XX/C3495307_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      34,
+      54,
+      966,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 1,530 kilometers across (JPL: mean radius 763.5 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "second largest moon of Saturn; surface largely water ice; more heavily cratered than Dione and Tethys",
+        "source": "https://science.nasa.gov/saturn/moons/rhea/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Saturn: November 12, 1980 23:46 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "87,000 kilometers from Rhea's center (archive geometry: 86,737 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3495307.json"
+      },
+      {
+        "text": "each pixel covers about 800 meters at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3495307.json"
+      },
+      {
+        "text": "Rhea is so cold that its water ice behaves like rock.",
+        "source": "https://science.nasa.gov/saturn/moons/rhea/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

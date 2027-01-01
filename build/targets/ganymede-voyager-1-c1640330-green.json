@@ -1,0 +1,91 @@
+{
+  "id": "ganymede-voyager-1-c1640330-green",
+  "name": "Ganymede from Voyager 1, March 5, 1979, 23:21 UTC",
+  "blurb": "Jupiter's moon Ganymede, the largest moon in the solar system, about 5,260 kilometers across. Seen by Voyager 1's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "largest moon",
+    "Ganymede",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Ganymede, partly in shadow, about 220,000 kilometers away, 11 hours after Voyager 1's closest approach to Jupiter on March 5, 1979. Each pixel covers about 2 kilometers. The same side of Ganymede always faces Jupiter.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 0.72,
+        "flip": false,
+        "cache": "v0098",
+        "obs_id": "vg-iss-1-j-c1640330",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-j-c1640330",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5117/DATA/C16403XX/C1640330_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      32,
+      33,
+      966,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 5,260 kilometers across (JPL: mean radius 2631.2 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "largest moon in our solar system, bigger than the planet Mercury and dwarf planet Pluto",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Jupiter: March 5, 1979 12:05 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "220,000 kilometers from Ganymede's center (archive geometry: 215,530 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1640330.json"
+      },
+      {
+        "text": "each pixel covers about 2 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1640330.json"
+      },
+      {
+        "text": "The same side of Ganymede always faces Jupiter.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

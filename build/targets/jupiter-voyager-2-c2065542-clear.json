@@ -1,0 +1,89 @@
+{
+  "id": "jupiter-voyager-2-c2065542-clear",
+  "name": "Jupiter's Clouds from Voyager 2, July 9, 1979, 19:27 UTC",
+  "blurb": "The largest planet, about 143,000 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Jupiter",
+    "gas giant",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Jupiter, partly in shadow, about 740,000 kilometers from its center, 3 hours before Voyager 2's closest approach to Jupiter on July 9, 1979. The camera was aimed at Jupiter's small moon Amalthea; a small, round dark spot sits near the right edge. Each pixel covers about 6.8 kilometers. Jupiter's stripes are cold, windy clouds of ammonia and water, floating in an atmosphere of hydrogen and helium.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.09,
+        "flip": false,
+        "cache": "v0043",
+        "obs_id": "vg-iss-2-j-c2065542",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2065542",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5214/DATA/C20655XX/C2065542_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      40,
+      968,
+      960
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 143,000 kilometers across at the equator (JPL: equatorial radius 71492 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "largest planet; Great Red Spot is a giant storm bigger than Earth; one day takes 9.9 hours",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "740,000 kilometers from Jupiter's center (archive geometry: 740,433 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2065542.json"
+      },
+      {
+        "text": "each pixel covers about 6.8 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2065542.json"
+      },
+      {
+        "text": "Jupiter's stripes are cold, windy clouds of ammonia and water, floating in an atmosphere of hydrogen and helium.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

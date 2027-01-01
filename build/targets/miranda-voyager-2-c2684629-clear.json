@@ -1,0 +1,86 @@
+{
+  "id": "miranda-voyager-2-c2684629-clear",
+  "name": "Miranda from Voyager 2, January 24, 1986, 16:53 UTC",
+  "blurb": "Uranus's moon Miranda, about 470 kilometers across. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Uranus's moon",
+    "moon",
+    "Miranda",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Miranda, nearly fully lit, about 30,000 kilometers away, 1 hour before Voyager 2's closest approach to Uranus on January 24, 1986. Each pixel covers about 280 meters. Of the five moons of Uranus known before Voyager 2 arrived, Miranda is the smallest and the closest to the planet.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 1.92,
+        "flip": false,
+        "cache": "v0217",
+        "obs_id": "vg-iss-2-u-c2684629",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2684629",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7206/DATA/C26846XX/C2684629_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      36,
+      62,
+      967,
+      960
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 2,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 470 kilometers across (JPL: mean radius 235.8 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "30,000 kilometers from Miranda's center (archive geometry: 30,338 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684629.json"
+      },
+      {
+        "text": "each pixel covers about 280 meters at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684629.json"
+      },
+      {
+        "text": "Of the five moons of Uranus known before Voyager 2 arrived, Miranda is the smallest and the closest to the planet.",
+        "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

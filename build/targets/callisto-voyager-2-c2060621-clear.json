@@ -1,0 +1,93 @@
+{
+  "id": "callisto-voyager-2-c2060621-clear",
+  "name": "Callisto from Voyager 2, July 8, 1979, 03:59 UTC",
+  "blurb": "Jupiter's moon Callisto, about 4,820 kilometers across. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "craters",
+    "Callisto",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Callisto, nearly fully lit, about 390,000 kilometers away, 2 days before Voyager 2's closest approach to Jupiter on July 9, 1979. Each pixel covers about 3.6 kilometers. Callisto is the most heavily cratered object in the solar system.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.36,
+        "flip": false,
+        "cache": "v0109",
+        "obs_id": "vg-iss-2-j-c2060621",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2060621",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5213/DATA/C20606XX/C2060621_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      40,
+      967,
+      952
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 6.4,
+    "black": 1,
+    "white": 14
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4,820 kilometers across (JPL: mean radius 2410.3 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "rocky, icy surface is the oldest and most heavily cratered in our solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "390,000 kilometers from Callisto's center (archive geometry: 387,583 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2060621.json"
+      },
+      {
+        "text": "each pixel covers about 3.6 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2060621.json"
+      },
+      {
+        "text": "Callisto is the most heavily cratered object in the solar system.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

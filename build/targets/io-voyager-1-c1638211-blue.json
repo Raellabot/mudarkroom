@@ -1,0 +1,102 @@
+{
+  "id": "io-voyager-1-c1638211-blue",
+  "name": "Io and the Volcano Pele from Voyager 1, March 5, 1979, 06:18 UTC",
+  "blurb": "Jupiter's moon Io, the most volcanically active world in the solar system, about 3,640 kilometers across. Seen by Voyager 1's narrow-angle camera through the blue filter. One picture, so it is black and white: visible light, centered at 0.48 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "volcanoes",
+    "Io",
+    "Pele",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Io, fully lit, about 380,000 kilometers away, 6 hours before Voyager 1's closest approach to Jupiter on March 5, 1979. The large heart-shaped ring is where the plume of the volcano Pele falls back to the ground. Each pixel covers about 3.5 kilometers. Io is a little larger than Earth's Moon.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "vicar",
+        "center_nm": 480.0,
+        "exposure_s": 0.36,
+        "flip": false,
+        "cache": "v0047",
+        "obs_id": "vg-iss-1-j-c1638211",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-j-c1638211",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5116/DATA/C16382XX/C1638211_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      35,
+      965,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3,640 kilometers across (JPL: mean radius 1821.49 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "most volcanically active world in the solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "Together, the Voyagers observed the eruption of nine volcanoes on Io",
+        "source": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Jupiter: March 5, 1979 12:05 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "380,000 kilometers from Io's center (archive geometry: 377,798 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1638211.json"
+      },
+      {
+        "text": "the large heart-shaped feature is the region where Pele's plume falls to the surface",
+        "source": "https://science.nasa.gov/photojournal/io-pele-plume/"
+      },
+      {
+        "text": "each pixel covers about 3.5 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1638211.json"
+      },
+      {
+        "text": "Io is a little larger than Earth's Moon.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "Voyager's Blue filter is centered at 0.48 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_blue.html"
+      }
+    ]
+  }
+}

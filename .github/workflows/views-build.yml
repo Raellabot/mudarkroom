@@ -1,0 +1,104 @@
+name: Build best views
+
+# Run by hand: builds the picked Voyager, Rosetta and Mars Express frames from the originals kept in the views-originals release, one pack of originals to a job, and keeps the finished files as assets of a stockpile release. Nothing is uploaded to the page.
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Batch file in the repo, one target id per line"
+        default: "build/batches/best-views.txt"
+      release:
+        description: "Release tag that holds the built files (made if missing)"
+        default: "stock-best-views"
+      only:
+        description: "Target ids to build instead of the whole batch, separated by spaces"
+        default: ""
+      camera:
+        description: "Only this camera: voyager, vmc, navcam or osiris"
+        default: ""
+
+concurrency:
+  group: views-build-${{ inputs.release }}-${{ inputs.camera }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    env:
+      BATCH: ${{ inputs.batch }}
+      CAMERA: ${{ inputs.camera }}
+      GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
+      RELEASE: ${{ inputs.release }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the release if it is missing
+        run: |
+          echo "$RELEASE" | grep -Eq '^stock-[a-z0-9-]+$' || { echo "release tag must look like stock-batch-9"; exit 1; }
+          bash scripts/views/room.sh
+          gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "$RELEASE" --notes "Built darkroom subjects waiting to go live (not uploaded yet)."
+      - id: m
+        run: python3 scripts/views/shards.py >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    name: build ${{ matrix.pack }}
+    env:
+      AGAIN: ${{ inputs.only != '' && '-again' || '' }}
+      EXPORT_SIDE: "1600"
+      FRAMES_CACHE: /tmp/cache
+      GH_TOKEN: ${{ github.token }}
+      NUMBERS: ${{ matrix.numbers }}
+      PACK: ${{ matrix.pack }}
+      RELEASE: ${{ inputs.release }}
+      TARGETS: ${{ matrix.targets }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q astropy jsonschema numpy pillow scipy
+      - name: Get the originals
+        run: |
+          mkdir -p /tmp/originals
+          bash scripts/views/room.sh
+          for try in 1 2 3; do gh release download views-originals --pattern "originals-$PACK.tar" --dir /tmp --clobber && break; [ "$try" = 3 ] && exit 1; sleep 20; done
+          tar -xf "/tmp/originals-$PACK.tar" -C /tmp/originals && rm "/tmp/originals-$PACK.tar"
+          python3 scripts/views/cache.py /tmp/originals "$FRAMES_CACHE" $NUMBERS
+      - name: Build and check each subject
+        working-directory: build
+        run: |
+          mkdir -p /tmp/done /tmp/c
+          one() {
+            set -eo pipefail
+            T="$1"; out="/tmp/out/$T"; mkdir -p "$out" "/tmp/b/$T" "/tmp/c/$T"
+            python3 scripts/check_target.py "targets/$T.json"
+            python3 -u scripts/export_planet.py "targets/$T.json" "$out" 2>&1 | tee "/tmp/c/$T/run.log"
+            python3 -c "import json, jsonschema, sys; jsonschema.validate(json.load(open(sys.argv[1])), json.load(open('schema/manifest.schema.json')))" "$out/$T/manifest.json"
+            python3 scripts/check_text.py --strict --manifest "$out/$T/manifest.json" "targets/$T.json"
+            cp -r "$out/$T/." "/tmp/b/$T/"; rm -rf "/tmp/b/$T/check"
+            cp "targets/$T.json" "/tmp/b/$T/target.json"
+            cp -r "$out/$T/check/." "/tmp/c/$T/"
+            tar -C /tmp/b -cf "/tmp/done/$T.tar" "$T"
+            rm -rf "$out" "/tmp/b/$T"
+          }
+          export -f one
+          echo "$TARGETS" | tr ' ' '\n' | xargs -P 4 -I{} bash -c 'one "$1" > "/tmp/$1.log" 2>&1 || { echo "== not built: $1"; tail -5 "/tmp/$1.log"; echo "$1" >> /tmp/bad; }' _ {} || true
+          ls /tmp/done | wc -l
+      - name: Keep them
+        run: |
+          tar -C /tmp/c -cf "/tmp/checks-$PACK${AGAIN}.tar" .
+          NEED=90 bash scripts/views/room.sh
+          for try in 1 2 3; do gh release upload "$RELEASE" /tmp/done/*.tar "/tmp/checks-$PACK${AGAIN}.tar" --clobber && break; [ "$try" = 3 ] && exit 1; sleep 30; done
+          [ ! -s /tmp/bad ] || { echo "not built:"; cat /tmp/bad; exit 1; }

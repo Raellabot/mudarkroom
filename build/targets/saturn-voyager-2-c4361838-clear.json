@@ -1,0 +1,92 @@
+{
+  "id": "saturn-voyager-2-c4361838-clear",
+  "name": "Saturn and Enceladus from Voyager 2, August 13, 1981, 05:48 UTC",
+  "blurb": "The ringed planet, about 120,500 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "ringed planet",
+    "gas giant",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Saturn, fully lit, about 13 million kilometers away, 13 days before Voyager 2's closest approach to Saturn on August 26, 1981. The small dot at left is the moon Enceladus. Each pixel covers about 120 kilometers. A day on Saturn takes only 10.7 hours.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.96,
+        "flip": false,
+        "cache": "v0205",
+        "obs_id": "vg-iss-2-s-c4361838",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-s-c4361838",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6210/DATA/C43618XX/C4361838_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      66,
+      967,
+      953
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 120,500 kilometers across at the equator (JPL: equatorial radius 60268 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Saturn: August 26, 1981 03:24 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "13 million kilometers from Saturn's center (archive geometry: 12,897,060 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4361838.json"
+      },
+      {
+        "text": "each pixel covers about 120 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4361838.json"
+      },
+      {
+        "text": "A day on Saturn takes only 10.7 hours.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

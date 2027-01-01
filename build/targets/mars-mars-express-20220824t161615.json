@@ -1,0 +1,121 @@
+{
+  "id": "mars-mars-express-20220824t161615",
+  "name": "Mars from Mars Express, August 24, 2022, 16:16 UTC",
+  "blurb": "Mars, seen by the small Visual Monitoring Camera on Mars Express, the Mars Webcam. One color snapshot in red, green and blue, all visible light between about 0.40 and 0.65 µm. The colors are approximate and made stronger than the camera's own, and the picture is shown twice as large as the camera took it. The brightest parts are overexposed in the original.",
+  "type": "Planets",
+  "aliases": [
+    "Mars",
+    "Red Planet",
+    "Mars Express",
+    "VMC",
+    "Mars Webcam",
+    "ESA"
+  ],
+  "missions": [
+    "Mars Express"
+  ],
+  "story": "Mars Express was over latitude 48 degrees north, about 9,700 kilometers above the ground. It was winter in the north of Mars and summer in the south. Straight below the spacecraft, each pixel covers about 11 kilometers. Dust storms can cover much of Mars, and the dust can take months to settle.",
+  "source": {
+    "kind": "frames",
+    "mission": "Mars Express",
+    "instrument": "VMC",
+    "view": "scene",
+    "arcsec_per_pixel": 223.59,
+    "aligned": true,
+    "upscale": 2,
+    "first_look": {
+      "id": "approximate-color",
+      "name": "Approximate color",
+      "colors": {
+        "Blue": "#0000ff",
+        "Green": "#00ff00",
+        "Red": "#ff0000"
+      }
+    },
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "fits",
+        "center_nm": 450.0,
+        "gain": 1.02,
+        "flip": false,
+        "cache": "v0651-blue",
+        "obs_id": "MEXVMC_2203580001",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=MEX-M-VMC-3-RDR-EXT8-V1.0:DATA:MEXVMC_2203580001"
+      },
+      {
+        "name": "Green",
+        "format": "fits",
+        "center_nm": 550.0,
+        "gain": 1,
+        "flip": false,
+        "cache": "v0651-green",
+        "obs_id": "MEXVMC_2203580001",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=MEX-M-VMC-3-RDR-EXT8-V1.0:DATA:MEXVMC_2203580001"
+      },
+      {
+        "name": "Red",
+        "format": "fits",
+        "center_nm": 620.0,
+        "gain": 1.09,
+        "flip": false,
+        "cache": "v0651-red",
+        "obs_id": "MEXVMC_2203580001",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=MEX-M-VMC-3-RDR-EXT8-V1.0:DATA:MEXVMC_2203580001"
+      }
+    ],
+    "window": [
+      4,
+      4,
+      636,
+      476
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA (Mars Express), CC BY-SA 3.0 IGO (creativecommons.org/licenses/by-sa/3.0/igo). Developed, with stronger colors, by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA.",
+    "sources": [
+      {
+        "name": "Mars Express Visual Monitoring Camera images, ESA Planetary Science Archive (CC BY-SA 3.0 IGO)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "low",
+    "reach": 25,
+    "sky_percentile": 0
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12,
+    "saturation": 2.0,
+    "top": 240.0
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 9,700 kilometers above the ground, over latitude 48.2 degrees (this frame's own label: 13,113 km from the center of Mars, whose radius is 3,390 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=MEX-M-VMC-3-RDR-EXT8-V1.0:DATA:MEXVMC_2203580001"
+      },
+      {
+        "text": "nadir resolution about 11 kilometers (label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=MEX-M-VMC-3-RDR-EXT8-V1.0:DATA:MEXVMC_2203580001"
+      },
+      {
+        "text": "solar longitude 291.3 degrees: northern winter",
+        "source": "https://www-mars.lmd.jussieu.fr/mars/time/solar_longitude.html"
+      },
+      {
+        "text": "Dust storms can cover much of Mars, and the dust can take months to settle.",
+        "source": "https://science.nasa.gov/mars/facts/"
+      },
+      {
+        "text": "color version, 400 to 650 nm, 640 by 480 pixels behind red, green and blue filters; the archive gives no center for each color, so the layers' wavelengths here are approximate",
+        "source": "https://archives.esac.esa.int/psa/ftp/MARS-EXPRESS/VMC/MEX-M-VMC-3-RDR-EXT8-V1.0/DOCUMENT/EAICD_VMC.ASC"
+      }
+    ]
+  }
+}

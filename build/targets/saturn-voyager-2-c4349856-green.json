@@ -1,0 +1,92 @@
+{
+  "id": "saturn-voyager-2-c4349856-green",
+  "name": "Saturn and Tethys from Voyager 2, August 9, 1981, 06:03 UTC",
+  "blurb": "The ringed planet, about 120,500 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "ringed planet",
+    "gas giant",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Saturn, fully lit, about 17 million kilometers away, 17 days before Voyager 2's closest approach to Saturn on August 26, 1981. The small dot above the planet is the moon Tethys. Each pixel covers about 150 kilometers. Saturn has no true surface: it is mostly swirling gases, with liquids deeper down.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 1.92,
+        "flip": false,
+        "cache": "v0123",
+        "obs_id": "vg-iss-2-s-c4349856",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-s-c4349856",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6208/DATA/C43498XX/C4349856_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      38,
+      967,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 120,500 kilometers across at the equator (JPL: equatorial radius 60268 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Saturn: August 26, 1981 03:24 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "17 million kilometers from Saturn's center (archive geometry: 16,658,244 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4349856.json"
+      },
+      {
+        "text": "each pixel covers about 150 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4349856.json"
+      },
+      {
+        "text": "Saturn has no true surface: it is mostly swirling gases, with liquids deeper down.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "titan-voyager-1-c3496515-violet",
+  "name": "Crescent Titan from Voyager 1, November 13, 1980, 16:45 UTC",
+  "blurb": "Saturn's moon Titan, about 5,150 kilometers across. Seen by Voyager 1's narrow-angle camera through the violet filter. One picture, so it is black and white: visible light, centered at 0.40 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Saturn's moon",
+    "moon",
+    "haze",
+    "Titan",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Titan, as a crescent, about 2.3 million kilometers away, 17 hours after Voyager 1's closest approach to Saturn on November 12, 1980. Each pixel covers about 21 kilometers. Titan is the only moon in the solar system with a thick atmosphere.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 400.0,
+        "exposure_s": 1.44,
+        "flip": false,
+        "cache": "v0188",
+        "obs_id": "vg-iss-1-s-c3496515",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-s-c3496515",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6113/DATA/C34965XX/C3496515_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      34,
+      34,
+      965,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 1.7,
+    "black": 1,
+    "white": 31
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 5,150 kilometers across (JPL: mean radius 2574.76 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "second largest moon in our solar system; thick, orange-colored haze makes the surface difficult to view from space",
+        "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Saturn: November 12, 1980 23:46 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "2.3 million kilometers from Titan's center (archive geometry: 2,318,322 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3496515.json"
+      },
+      {
+        "text": "each pixel covers about 21 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3496515.json"
+      },
+      {
+        "text": "Titan is the only moon in the solar system with a thick atmosphere.",
+        "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      },
+      {
+        "text": "Voyager's Violet filter is centered at 0.4 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_violet.html"
+      }
+    ]
+  }
+}

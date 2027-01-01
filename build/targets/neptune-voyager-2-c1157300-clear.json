@@ -1,0 +1,91 @@
+{
+  "id": "neptune-voyager-2-c1157300-clear",
+  "name": "Neptune and Triton from Voyager 2, August 31, 1989, 06:06 UTC",
+  "blurb": "The windiest planet in the solar system, about 49,500 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Neptune",
+    "blue planet",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Neptune, as a crescent, about 8.9 million kilometers away, 6 days after Voyager 2's closest approach to Neptune on August 25, 1989. The tiny second crescent at the bottom is the moon Triton. Each pixel covers about 83 kilometers. Neptune has at least five main rings and four prominent ring arcs.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 5.76,
+        "flip": false,
+        "cache": "v0227",
+        "obs_id": "vg-iss-2-n-c1157300",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-n-c1157300",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_8xxx/VGISS_8208/DATA/C11573XX/C1157300_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      42,
+      962,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 49,500 kilometers across at the equator (JPL: equatorial radius 24764 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "windiest world; Voyager 2 first spacecraft to fly by in 1989; Great Dark Spot in 1989, since disappeared",
+        "source": "https://science.nasa.gov/neptune/neptune-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Neptune: August 25, 1989 03:56 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "8.9 million kilometers from Neptune's center (archive geometry: 8,927,583 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1157300.json"
+      },
+      {
+        "text": "each pixel covers about 83 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1157300.json"
+      },
+      {
+        "text": "Neptune has at least five main rings and four prominent ring arcs.",
+        "source": "https://science.nasa.gov/neptune/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

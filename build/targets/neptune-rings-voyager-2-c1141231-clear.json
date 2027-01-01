@@ -1,0 +1,78 @@
+{
+  "id": "neptune-rings-voyager-2-c1141231-clear",
+  "name": "Neptune's Rings from Voyager 2, August 25, 1989, 21:42 UTC",
+  "blurb": "One of Neptune's faint rings. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Neptune",
+    "rings",
+    "Neptune Rings",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A ring of Neptune, 18 hours after Voyager 2's closest approach to Neptune on August 25, 1989. One thin ring crosses a grainy, long exposure of dark sky. In Neptune's outermost ring, the material strangely clumps into arcs.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 61.44,
+        "flip": false,
+        "cache": "v0231",
+        "obs_id": "vg-iss-2-n-c1141231",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-n-c1141231",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_8xxx/VGISS_8208/DATA/C11412XX/C1141231_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      43,
+      968,
+      960
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 3.1,
+    "black": 2,
+    "white": 23
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "at least five main rings",
+        "source": "https://science.nasa.gov/neptune/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Neptune: August 25, 1989 03:56 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "In Neptune's outermost ring, the material strangely clumps into arcs.",
+        "source": "https://science.nasa.gov/neptune/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

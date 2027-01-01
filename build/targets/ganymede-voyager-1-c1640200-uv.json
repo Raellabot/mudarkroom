@@ -1,0 +1,93 @@
+{
+  "id": "ganymede-voyager-1-c1640200-uv",
+  "name": "Ganymede from Voyager 1, March 5, 1979, 22:09 UTC",
+  "blurb": "Jupiter's moon Ganymede, the largest moon in the solar system, about 5,260 kilometers across. Seen by Voyager 1's narrow-angle camera through the ultraviolet filter. One picture, so it is black and white: ultraviolet light, centered at 0.33 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "largest moon",
+    "Ganymede",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Ganymede, nearly fully lit, about 280,000 kilometers away, 10 hours after Voyager 1's closest approach to Jupiter on March 5, 1979. Each pixel covers about 2.6 kilometers. Ganymede is the only moon known to have its own magnetic field.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Ultraviolet",
+        "format": "vicar",
+        "center_nm": 325.0,
+        "exposure_s": 1.44,
+        "flip": false,
+        "cache": "v0105",
+        "obs_id": "vg-iss-1-j-c1640200",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-j-c1640200",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5117/DATA/C16402XX/C1640200_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      32,
+      32,
+      966,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 5,260 kilometers across (JPL: mean radius 2631.2 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "largest moon in our solar system, bigger than the planet Mercury and dwarf planet Pluto",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Jupiter: March 5, 1979 12:05 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "280,000 kilometers from Ganymede's center (archive geometry: 283,479 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1640200.json"
+      },
+      {
+        "text": "each pixel covers about 2.6 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1640200.json"
+      },
+      {
+        "text": "Ganymede is the only moon known to have its own magnetic field.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "Voyager's UV filter is centered at 0.325 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_uv.html"
+      }
+    ]
+  }
+}

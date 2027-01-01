@@ -1,0 +1,97 @@
+{
+  "id": "io-voyager-2-c2066450-clear",
+  "name": "Crescent Io from Voyager 2, July 10, 1979, 02:46 UTC",
+  "blurb": "Jupiter's moon Io, the most volcanically active world in the solar system, about 3,640 kilometers across. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "volcanoes",
+    "Io",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "Part of Io, as a crescent, about 1.1 million kilometers away, 4 hours after Voyager 2's closest approach to Jupiter on July 9, 1979. Sunlight catches only the left edge. Each pixel covers about 11 kilometers. Tides make Io's solid surface bulge in and out by as much as 100 meters.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.18,
+        "flip": false,
+        "cache": "v0045",
+        "obs_id": "vg-iss-2-j-c2066450",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2066450",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5214/DATA/C20664XX/C2066450_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      40,
+      967,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.9,
+    "black": 1,
+    "white": 39
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3,640 kilometers across (JPL: mean radius 1821.49 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "most volcanically active world in the solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "Together, the Voyagers observed the eruption of nine volcanoes on Io",
+        "source": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "1.1 million kilometers from Io's center (archive geometry: 1,148,869 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2066450.json"
+      },
+      {
+        "text": "each pixel covers about 11 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-j-c2066450.json"
+      },
+      {
+        "text": "Tides make Io's solid surface bulge in and out by as much as 100 meters.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

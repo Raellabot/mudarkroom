@@ -1,0 +1,88 @@
+{
+  "id": "oberon-voyager-2-c2683627-violet",
+  "name": "Oberon from Voyager 2, January 24, 1986, 08:51 UTC",
+  "blurb": "Uranus's moon Oberon, about 1,520 kilometers across. Seen by Voyager 2's narrow-angle camera through the violet filter. One picture, so it is black and white: visible light, centered at 0.40 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Uranus's moon",
+    "moon",
+    "Oberon",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Oberon, nearly fully lit, about 660,000 kilometers away, 9 hours before Voyager 2's closest approach to Uranus on January 24, 1986. Each pixel covers about 6.1 kilometers. Oberon is the second largest moon of Uranus, and it is heavily cratered.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 400.0,
+        "exposure_s": 3.84,
+        "flip": false,
+        "cache": "v0223",
+        "obs_id": "vg-iss-2-u-c2683627",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2683627",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7206/DATA/C26836XX/C2683627_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      84,
+      966,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.3,
+    "black": 1,
+    "white": 54
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 1,520 kilometers across (JPL: mean radius 761.4 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "660,000 kilometers from Oberon's center (archive geometry: 661,595 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2683627.json"
+      },
+      {
+        "text": "each pixel covers about 6.1 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2683627.json"
+      },
+      {
+        "text": "Oberon is the second largest moon of Uranus, and it is heavily cratered.",
+        "source": "https://science.nasa.gov/uranus/moons/oberon/"
+      },
+      {
+        "text": "Voyager's Violet filter is centered at 0.4 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_violet.html"
+      }
+    ]
+  }
+}

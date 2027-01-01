@@ -1,0 +1,82 @@
+{
+  "id": "saturn-rings-voyager-2-c4400649-clear",
+  "name": "Saturn's F Ring from Voyager 2, August 26, 1981, 04:21 UTC",
+  "blurb": "Saturn's rings, made of billions of chunks of ice and rock. Seen by Voyager 2's wide-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "rings",
+    "ringed planet",
+    "Saturn Rings",
+    "F ring",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "Saturn's rings, 1 hour after Voyager 2's closest approach to Saturn on August 26, 1981. The narrow F ring is seen almost edge on, where it turns back. The main rings are typically only about 10 meters thick.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.36,
+        "flip": false,
+        "cache": "v0134",
+        "obs_id": "vg-iss-2-s-c4400649",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-s-c4400649",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6214/DATA/C44006XX/C4400649_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      65,
+      962,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 45
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Saturn: August 26, 1981 03:24 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "The main rings are typically only about 10 meters thick.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

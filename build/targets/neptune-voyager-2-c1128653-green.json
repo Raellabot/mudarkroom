@@ -1,0 +1,96 @@
+{
+  "id": "neptune-voyager-2-c1128653-green",
+  "name": "Neptune from Voyager 2, August 21, 1989, 17:12 UTC",
+  "blurb": "The windiest planet in the solar system, about 49,500 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Neptune",
+    "blue planet",
+    "Great Dark Spot",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Neptune, fully lit, about 5.1 million kilometers away, 3 days before Voyager 2's closest approach to Neptune on August 25, 1989. The dark oval at left is the Great Dark Spot, and a smaller dark spot with a bright center sits near the bottom. Each pixel covers about 47 kilometers. Voyager 2 came closest to Neptune on August 25, 1989.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 11.52,
+        "flip": false,
+        "cache": "v0230",
+        "obs_id": "vg-iss-2-n-c1128653",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-n-c1128653",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_8xxx/VGISS_8207/DATA/C11286XX/C1128653_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      43,
+      43,
+      968,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 49,500 kilometers across at the equator (JPL: equatorial radius 24764 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "windiest world; Voyager 2 first spacecraft to fly by in 1989; Great Dark Spot in 1989, since disappeared",
+        "source": "https://science.nasa.gov/neptune/neptune-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Neptune: August 25, 1989 03:56 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "5.1 million kilometers from Neptune's center (archive geometry: 5,089,533 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1128653.json"
+      },
+      {
+        "text": "a huge storm called the Great Dark Spot swirled in Neptune's southern hemisphere in 1989",
+        "source": "https://science.nasa.gov/neptune/facts/"
+      },
+      {
+        "text": "each pixel covers about 47 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1128653.json"
+      },
+      {
+        "text": "Voyager 2 came closest to Neptune on August 25, 1989.",
+        "source": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

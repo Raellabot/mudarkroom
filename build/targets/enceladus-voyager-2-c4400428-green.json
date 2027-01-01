@@ -1,0 +1,94 @@
+{
+  "id": "enceladus-voyager-2-c4400428-green",
+  "name": "Enceladus from Voyager 2, August 26, 1981, 02:28 UTC",
+  "blurb": "Saturn's small moon Enceladus, about 500 kilometers across. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Saturn's moon",
+    "moon",
+    "ice",
+    "ocean",
+    "Enceladus",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "Part of Enceladus, nearly fully lit, about 110,000 kilometers away, 1 hour before Voyager 2's closest approach to Saturn on August 26, 1981. Each pixel covers about 1 kilometer. Enceladus has geysers, and they feed Saturn's E ring.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 0.24,
+        "flip": false,
+        "cache": "v0204",
+        "obs_id": "vg-iss-2-s-c4400428",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-s-c4400428",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6214/DATA/C44004XX/C4400428_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      42,
+      967,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 500 kilometers across (JPL: mean radius 252.1 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Enceladus has a global ocean under a thick, icy shell",
+        "source": "https://science.nasa.gov/saturn/moons/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Saturn: August 26, 1981 03:24 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "110,000 kilometers from Enceladus's center (archive geometry: 111,852 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4400428.json"
+      },
+      {
+        "text": "each pixel covers about 1 kilometer at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-s-c4400428.json"
+      },
+      {
+        "text": "Enceladus has geysers, and they feed Saturn's E ring.",
+        "source": "https://science.nasa.gov/saturn/moons/dione/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

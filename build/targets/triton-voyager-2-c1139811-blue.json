@@ -1,0 +1,93 @@
+{
+  "id": "triton-voyager-2-c1139811-blue",
+  "name": "Crescent Triton from Voyager 2, August 25, 1989, 10:15 UTC",
+  "blurb": "Neptune's moon Triton, about 2,710 kilometers across. Seen by Voyager 2's wide-angle camera through the blue filter. One picture, so it is black and white: visible light, centered at 0.48 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Neptune's moon",
+    "moon",
+    "geysers",
+    "Triton",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Triton, as a thin crescent, about 81,000 kilometers away, 6 hours after Voyager 2's closest approach to Neptune on August 25, 1989. Each pixel covers about 5.6 kilometers. Triton is the only large moon in the solar system that circles the opposite way from its planet's spin.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "vicar",
+        "center_nm": 480.0,
+        "exposure_s": 0.24,
+        "flip": false,
+        "cache": "v0232",
+        "obs_id": "vg-iss-2-n-c1139811",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-n-c1139811",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_8xxx/VGISS_8207/DATA/C11398XX/C1139811_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      30,
+      961,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.3,
+    "black": 1,
+    "white": 54
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 2,710 kilometers across (JPL: mean radius 1352.6 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "only large moon that orbits opposite its planet's rotation; one of the coolest objects; Voyager 2 found active geysers",
+        "source": "https://science.nasa.gov/neptune/moons/triton/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Neptune: August 25, 1989 03:56 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "81,000 kilometers from Triton's center (archive geometry: 81,138 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1139811.json"
+      },
+      {
+        "text": "each pixel covers about 5.6 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1139811.json"
+      },
+      {
+        "text": "Triton is the only large moon in the solar system that circles the opposite way from its planet's spin.",
+        "source": "https://science.nasa.gov/neptune/moons/triton/"
+      },
+      {
+        "text": "Voyager's Blue filter is centered at 0.48 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_blue.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "triton-voyager-2-c1139323-green",
+  "name": "Triton from Voyager 2, August 25, 1989, 06:24 UTC",
+  "blurb": "Neptune's moon Triton, about 2,710 kilometers across. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Neptune's moon",
+    "moon",
+    "geysers",
+    "Triton",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Triton, partly in shadow, about 190,000 kilometers away, 2 hours after Voyager 2's closest approach to Neptune on August 25, 1989. Each pixel covers about 1.7 kilometers. Voyager 2 found active geysers on Triton.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 11.52,
+        "flip": false,
+        "cache": "v0236",
+        "obs_id": "vg-iss-2-n-c1139323",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-n-c1139323",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_8xxx/VGISS_8207/DATA/C11393XX/C1139323_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      104,
+      968,
+      866
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 2,710 kilometers across (JPL: mean radius 1352.6 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "only large moon that orbits opposite its planet's rotation; one of the coolest objects; Voyager 2 found active geysers",
+        "source": "https://science.nasa.gov/neptune/moons/triton/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Neptune: August 25, 1989 03:56 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "190,000 kilometers from Triton's center (archive geometry: 185,171 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1139323.json"
+      },
+      {
+        "text": "each pixel covers about 1.7 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-n-c1139323.json"
+      },
+      {
+        "text": "Voyager 2 found active geysers on Triton.",
+        "source": "https://science.nasa.gov/neptune/moons/triton/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

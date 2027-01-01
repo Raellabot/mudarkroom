@@ -1,0 +1,88 @@
+{
+  "id": "miranda-voyager-2-c2684413-green",
+  "name": "Miranda from Voyager 2, January 24, 1986, 15:04 UTC",
+  "blurb": "Uranus's moon Miranda, about 470 kilometers across. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Uranus's moon",
+    "moon",
+    "Miranda",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Miranda, fully lit, about 140,000 kilometers away, 3 hours before Voyager 2's closest approach to Uranus on January 24, 1986. Each pixel covers about 1.3 kilometers. Miranda looks as if it had been pieced together from parts that didn't quite fit.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 2.88,
+        "flip": false,
+        "cache": "v0214",
+        "obs_id": "vg-iss-2-u-c2684413",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2684413",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7206/DATA/C26844XX/C2684413_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      82,
+      965,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.3,
+    "black": 1,
+    "white": 54
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 470 kilometers across (JPL: mean radius 235.8 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "140,000 kilometers from Miranda's center (archive geometry: 143,203 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684413.json"
+      },
+      {
+        "text": "each pixel covers about 1.3 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684413.json"
+      },
+      {
+        "text": "Miranda looks as if it had been pieced together from parts that didn't quite fit.",
+        "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

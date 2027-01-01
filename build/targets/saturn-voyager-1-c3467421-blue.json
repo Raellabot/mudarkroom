@@ -1,0 +1,96 @@
+{
+  "id": "saturn-voyager-1-c3467421-blue",
+  "name": "Saturn from Voyager 1, November 4, 1980, 00:02 UTC",
+  "blurb": "The ringed planet, about 120,500 kilometers across at the equator. Seen by Voyager 1's narrow-angle camera through the blue filter. One picture, so it is black and white: visible light, centered at 0.48 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "ringed planet",
+    "gas giant",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Saturn, fully lit, about 12 million kilometers away, 9 days before Voyager 1's closest approach to Saturn on November 12, 1980. Each pixel covers about 110 kilometers. The moon Enceladus is in the field of view too, as small as a dot. Saturn is a massive ball made mostly of hydrogen and helium.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "vicar",
+        "center_nm": 480.0,
+        "exposure_s": 1.44,
+        "flip": false,
+        "cache": "v0124",
+        "obs_id": "vg-iss-1-s-c3467421",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-s-c3467421",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6110/DATA/C34674XX/C3467421_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      37,
+      34,
+      966,
+      963
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 120,500 kilometers across at the equator (JPL: equatorial radius 60268 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Saturn: November 12, 1980 23:46 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "12 million kilometers from Saturn's center (archive geometry: 12,318,137 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3467421.json"
+      },
+      {
+        "text": "each pixel covers about 110 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3467421.json"
+      },
+      {
+        "text": "bodies in the field of view: Calypso, Enceladus, Saturn",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3467421.json"
+      },
+      {
+        "text": "Saturn is a massive ball made mostly of hydrogen and helium.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Blue filter is centered at 0.48 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_blue.html"
+      }
+    ]
+  }
+}

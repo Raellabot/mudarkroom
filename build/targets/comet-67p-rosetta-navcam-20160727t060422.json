@@ -1,0 +1,92 @@
+{
+  "id": "comet-67p-rosetta-navcam-20160727t060422",
+  "name": "Comet 67P from Rosetta, July 27, 2016, 06:04 UTC",
+  "blurb": "The nucleus of comet 67P/Churyumov-Gerasimenko, seen by the Rosetta spacecraft's navigation camera from about 8.6 kilometers away. One picture with no color filter, so it is black and white: visible light and a little near infrared, strongest at about 0.64 µm.",
+  "type": "Comets",
+  "aliases": [
+    "comet",
+    "67P",
+    "Churyumov-Gerasimenko",
+    "Chury",
+    "rubber duck comet",
+    "Rosetta",
+    "NAVCAM",
+    "ESA"
+  ],
+  "missions": [
+    "Rosetta"
+  ],
+  "story": "Seen from about 8.6 kilometers away, 349 days after the comet came closest to the Sun. Each pixel covers about 71 centimeters at the middle of the comet. The comet was 519 million kilometers from the Sun. The comet's regions are named after Egyptian gods.",
+  "source": {
+    "kind": "frames",
+    "mission": "Rosetta",
+    "instrument": "NAVCAM",
+    "view": "scene",
+    "arcsec_per_pixel": 17.0,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "zip",
+        "center_nm": 635.0,
+        "exposure_s": 0.01,
+        "flip": true,
+        "cache": "v0492",
+        "obs_id": "ROS_CAM1_20160727T060422",
+        "link": "https://archives.esac.esa.int/psa/",
+        "url": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-EXT3-MTP032-V1.1:DATA:ROS_CAM1_20160727T060422"
+      }
+    ],
+    "window": [
+      6,
+      6,
+      1018,
+      1018
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: ESA/Rosetta/NAVCAM, CC BY-SA 3.0 IGO (creativecommons.org/licenses/by-sa/3.0/igo). Cropped and developed by RRR + Claude; this version is shared under the same license. Not made or endorsed by ESA.",
+    "sources": [
+      {
+        "name": "Rosetta navigation camera images, ESA Planetary Science Archive (CC BY-SA 3.0 IGO)",
+        "url": "https://archives.esac.esa.int/psa/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25,
+    "stripes": true
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 8.6 kilometers from the center of the comet (this frame's own label: 8.6 km)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-EXT3-MTP032-V1.1:DATA:ROS_CAM1_20160727T060422"
+      },
+      {
+        "text": "the comet came closest to the Sun on August 13, 2015, at 02:03 GMT",
+        "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+      },
+      {
+        "text": "each pixel covers about 71 centimeters (distance times the camera's pixel angle)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-EXT3-MTP032-V1.1:DATA:ROS_CAM1_20160727T060422"
+      },
+      {
+        "text": "519 million kilometers from the Sun (this frame's own label)",
+        "source": "https://psa.esa.int/psa-tap/data?retrieval_access=DIRECT&retrieval_type=PRODUCT&tapclient=EPN-TAP&id=RO-C-NAVCAM-2-EXT3-MTP032-V1.1:DATA:ROS_CAM1_20160727T060422"
+      },
+      {
+        "text": "The comet's regions are named after Egyptian gods.",
+        "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+      },
+      {
+        "text": "the navigation camera is most sensitive between 620 and 650 nm, with a half width of about 505 to 865 nm",
+        "source": "https://spiftp.esac.esa.int/temp/ess/NAVCAM_DATA/documents/stx1589.pdf"
+      }
+    ]
+  }
+}

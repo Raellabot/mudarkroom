@@ -1,0 +1,88 @@
+{
+  "id": "ariel-voyager-2-c2684342-green",
+  "name": "Ariel from Voyager 2, January 24, 1986, 14:39 UTC",
+  "blurb": "Uranus's moon Ariel, about 1,160 kilometers across. Seen by Voyager 2's narrow-angle camera through the green filter. One picture, so it is black and white: visible light, centered at 0.58 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Uranus's moon",
+    "moon",
+    "Ariel",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A close view of part of Ariel, nearly fully lit, about 160,000 kilometers away, 3 hours before Voyager 2's closest approach to Uranus on January 24, 1986. Each pixel covers about 1.5 kilometers. Ariel has the brightest surface of the five largest moons of Uranus.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Green",
+        "format": "vicar",
+        "center_nm": 585.0,
+        "exposure_s": 3.84,
+        "flip": false,
+        "cache": "v0222",
+        "obs_id": "vg-iss-2-u-c2684342",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2684342",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7206/DATA/C26843XX/C2684342_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      79,
+      968,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 1,160 kilometers across (JPL: mean radius 578.9 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "160,000 kilometers from Ariel's center (archive geometry: 164,212 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684342.json"
+      },
+      {
+        "text": "each pixel covers about 1.5 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2684342.json"
+      },
+      {
+        "text": "Ariel has the brightest surface of the five largest moons of Uranus.",
+        "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      },
+      {
+        "text": "Voyager's Green filter is centered at 0.585 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_green.html"
+      }
+    ]
+  }
+}

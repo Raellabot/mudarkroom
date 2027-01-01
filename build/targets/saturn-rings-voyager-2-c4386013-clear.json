@@ -1,0 +1,81 @@
+{
+  "id": "saturn-rings-voyager-2-c4386013-clear",
+  "name": "Saturn's Rings from Voyager 2, August 21, 1981, 07:04 UTC",
+  "blurb": "Saturn's rings, made of billions of chunks of ice and rock. Seen by Voyager 2's narrow-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "rings",
+    "ringed planet",
+    "Saturn Rings",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "Saturn's rings, 5 days before Voyager 2's closest approach to Saturn on August 26, 1981. The wide dark gap called the Cassini Division separates the A and B rings.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.96,
+        "flip": false,
+        "cache": "v0172",
+        "obs_id": "vg-iss-2-s-c4386013",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-s-c4386013",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6212/DATA/C43860XX/C4386013_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      41,
+      967,
+      960
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Saturn: August 26, 1981 03:24 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "The wide dark gap called the Cassini Division separates the A and B rings.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

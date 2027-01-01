@@ -1,0 +1,93 @@
+{
+  "id": "callisto-voyager-1-c1642649-clear",
+  "name": "Callisto from Voyager 1, March 6, 1979, 18:00 UTC",
+  "blurb": "Jupiter's moon Callisto, about 4,820 kilometers across. Seen by Voyager 1's wide-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "craters",
+    "Callisto",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Callisto, half in night, about 140,000 kilometers away, 1 day after Voyager 1's closest approach to Jupiter on March 5, 1979. Each pixel covers about 9.3 kilometers. Callisto is the third largest moon in the solar system.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 0.09,
+        "flip": false,
+        "cache": "v0110",
+        "obs_id": "vg-iss-1-j-c1642649",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-j-c1642649",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5117/DATA/C16426XX/C1642649_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      34,
+      28,
+      971,
+      964
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 3.9,
+    "black": 1,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4,820 kilometers across (JPL: mean radius 2410.3 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "rocky, icy surface is the oldest and most heavily cratered in our solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Jupiter: March 5, 1979 12:05 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "140,000 kilometers from Callisto's center (archive geometry: 135,009 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1642649.json"
+      },
+      {
+        "text": "each pixel covers about 9.3 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-j-c1642649.json"
+      },
+      {
+        "text": "Callisto is the third largest moon in the solar system.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

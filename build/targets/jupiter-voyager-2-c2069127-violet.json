@@ -1,0 +1,83 @@
+{
+  "id": "jupiter-voyager-2-c2069127-violet",
+  "name": "Jupiter's Night Side and Ring from Voyager 2, July 11, 1979, 00:02 UTC",
+  "blurb": "The largest planet, about 143,000 kilometers across at the equator. Seen by Voyager 2's wide-angle camera through the violet filter. One picture, so it is black and white: visible light, centered at 0.40 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Jupiter",
+    "gas giant",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A view of Jupiter, 1 day after Voyager 2's closest approach to Jupiter on July 9, 1979. With the Sun behind the planet, the edge of Jupiter's air glows, and the thin ring shows as two bright lines at the top. The dark stripes are called belts and the lighter bands zones, and they flow east and west in opposite directions.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 400.0,
+        "exposure_s": 96.0,
+        "flip": false,
+        "cache": "v0002",
+        "obs_id": "vg-iss-2-j-c2069127",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2069127",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5214/DATA/C20691XX/C2069127_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      30,
+      962,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 0.3,
+    "black": 1,
+    "white": 54
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 143,000 kilometers across at the equator (JPL: equatorial radius 71492 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "largest planet; Great Red Spot is a giant storm bigger than Earth; one day takes 9.9 hours",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "The dark stripes are called belts and the lighter bands zones, and they flow east and west in opposite directions.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+      },
+      {
+        "text": "Voyager's Violet filter is centered at 0.4 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_violet.html"
+      }
+    ]
+  }
+}

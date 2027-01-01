@@ -1,0 +1,85 @@
+{
+  "id": "callisto-voyager-2-c2061330-violet",
+  "name": "Callisto from Voyager 2, July 8, 1979, 09:42 UTC",
+  "blurb": "Jupiter's moon Callisto, about 4,820 kilometers across. Seen by Voyager 2's narrow-angle camera through the violet filter. One picture, so it is black and white: visible light, centered at 0.40 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Jupiter's moon",
+    "moon",
+    "craters",
+    "Callisto",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "A view of Callisto, 2 days before Voyager 2's closest approach to Jupiter on July 9, 1979. Callisto may hold a salty ocean beneath its surface.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 400.0,
+        "exposure_s": 0.48,
+        "flip": false,
+        "cache": "v0108",
+        "obs_id": "vg-iss-2-j-c2061330",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-j-c2061330",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_5xxx/VGISS_5213/DATA/C20613XX/C2061330_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      42,
+      39,
+      961,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 3.9,
+    "black": 1,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4,820 kilometers across (JPL: mean radius 2410.3 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "rocky, icy surface is the oldest and most heavily cratered in our solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Jupiter: July 9, 1979 22:29 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "Callisto may hold a salty ocean beneath its surface.",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/"
+      },
+      {
+        "text": "Voyager's Violet filter is centered at 0.4 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_violet.html"
+      }
+    ]
+  }
+}

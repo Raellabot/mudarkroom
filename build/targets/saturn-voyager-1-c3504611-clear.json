@@ -1,0 +1,92 @@
+{
+  "id": "saturn-voyager-1-c3504611-clear",
+  "name": "Saturn from Voyager 1, November 16, 1980, 09:30 UTC",
+  "blurb": "The ringed planet, about 120,500 kilometers across at the equator. Seen by Voyager 1's wide-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Saturn",
+    "ringed planet",
+    "gas giant",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Saturn, as a crescent, about 4.8 million kilometers away, 3 days after Voyager 1's closest approach to Saturn on November 12, 1980. Each pixel covers about 340 kilometers. A day on Saturn takes only 10.7 hours.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 2.88,
+        "flip": false,
+        "cache": "v0117",
+        "obs_id": "vg-iss-1-s-c3504611",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-s-c3504611",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6114/DATA/C35046XX/C3504611_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      34,
+      29,
+      970,
+      964
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 2.0,
+    "black": 1,
+    "white": 29
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 120,500 kilometers across at the equator (JPL: equatorial radius 60268 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "rings made of billions of small chunks of ice and rock, dust-sized grains to chunks as big as a house",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Saturn: November 12, 1980 23:46 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "4.8 million kilometers from Saturn's center (archive geometry: 4,849,493 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3504611.json"
+      },
+      {
+        "text": "each pixel covers about 340 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3504611.json"
+      },
+      {
+        "text": "A day on Saturn takes only 10.7 hours.",
+        "source": "https://science.nasa.gov/saturn/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

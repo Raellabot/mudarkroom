@@ -1,0 +1,88 @@
+{
+  "id": "mimas-voyager-1-c3494425-violet",
+  "name": "Mimas from Voyager 1, November 13, 1980, 00:05 UTC",
+  "blurb": "Saturn's small moon Mimas, about 400 kilometers across. Seen by Voyager 1's narrow-angle camera through the violet filter. One picture, so it is black and white: visible light, centered at 0.40 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Saturn's moon",
+    "moon",
+    "Mimas",
+    "Voyager",
+    "Voyager 1"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Mimas, partly in shadow, about 130,000 kilometers away, within the hour of Voyager 1's closest approach to Saturn on November 12, 1980. Each pixel covers about 1.2 kilometers. Mimas is made almost entirely of water ice, and it has one of the most heavily cratered surfaces in the solar system.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Violet",
+        "format": "vicar",
+        "center_nm": 400.0,
+        "exposure_s": 0.48,
+        "flip": false,
+        "cache": "v0206",
+        "obs_id": "vg-iss-1-s-c3494425",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-1-s-c3494425",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_6xxx/VGISS_6113/DATA/C34944XX/C3494425_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      33,
+      966,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 400 kilometers across (JPL: mean radius 198.2 km)",
+        "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "text": "Voyager 1 closest approach to Saturn: November 12, 1980 23:46 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "130,000 kilometers from Mimas's center (archive geometry: 125,555 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3494425.json"
+      },
+      {
+        "text": "each pixel covers about 1.2 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-1-s-c3494425.json"
+      },
+      {
+        "text": "Mimas is made almost entirely of water ice, and it has one of the most heavily cratered surfaces in the solar system.",
+        "source": "https://science.nasa.gov/saturn/moons/mimas/"
+      },
+      {
+        "text": "Voyager's Violet filter is centered at 0.4 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_violet.html"
+      }
+    ]
+  }
+}

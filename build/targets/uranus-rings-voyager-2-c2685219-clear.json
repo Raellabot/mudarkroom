@@ -1,0 +1,78 @@
+{
+  "id": "uranus-rings-voyager-2-c2685219-clear",
+  "name": "Uranus's Rings from Voyager 2, January 24, 1986, 21:31 UTC",
+  "blurb": "The narrow, dark rings of Uranus. Seen by Voyager 2's wide-angle camera through the clear filter. One picture, so it is black and white: visible and some ultraviolet light, centered at 0.46 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Uranus",
+    "rings",
+    "Uranus Rings",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The rings of Uranus, 4 hours after Voyager 2's closest approach to Uranus on January 24, 1986. With the Sun almost behind them, the rings show wide belts of fine dust. The short bright streaks are stars. The inner nine rings of Uranus are mostly narrow and dark gray.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS WAC",
+    "view": "scene",
+    "arcsec_per_pixel": 14.3,
+    "frames": [
+      {
+        "name": "Clear",
+        "format": "vicar",
+        "center_nm": 460.0,
+        "exposure_s": 96.0,
+        "flip": false,
+        "cache": "v0208",
+        "obs_id": "vg-iss-2-u-c2685219",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2685219",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7206/DATA/C26852XX/C2685219_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      33,
+      74,
+      962,
+      961
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 2.0,
+    "black": 2,
+    "white": 29
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "mostly narrow, dark gray rings",
+        "source": "https://science.nasa.gov/uranus/facts/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "The inner nine rings of Uranus are mostly narrow and dark gray.",
+        "source": "https://science.nasa.gov/uranus/facts/"
+      },
+      {
+        "text": "Voyager's Clear filter is centered at 0.46 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_clear.html"
+      }
+    ]
+  }
+}

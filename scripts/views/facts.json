@@ -1,0 +1,551 @@
+{
+ "facts": {
+  "Jupiter": [
+   {
+    "text": "Jupiter's stripes are cold, windy clouds of ammonia and water, floating in an atmosphere of hydrogen and helium.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "The dark stripes are called belts and the lighter bands zones, and they flow east and west in opposite directions.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "A day on Jupiter takes only about 9.9 hours, the shortest in the solar system.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "The top clouds of Jupiter are probably made of ammonia ice.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "Jupiter's fast spin creates strong jet streams that separate its clouds into dark belts and bright zones.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "Strong winds blowing east and west in opposite directions keep the bands apart.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   }
+  ],
+  "Spot": [
+   {
+    "text": "The Great Red Spot is a giant storm, bigger than Earth, that has been watched for more than 300 years.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   },
+   {
+    "text": "Juno later found that the Great Red Spot reaches about 500 kilometers below the cloud tops.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   }
+  ],
+  "Io": [
+   {
+    "text": "Io is caught in a tug-of-war between Jupiter's powerful gravity and the smaller, precisely timed pulls of Europa and Ganymede, and that keeps its volcanoes going.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Tides make Io's solid surface bulge in and out by as much as 100 meters.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Lava keeps filling in any impact craters, so Io's surface is always renewing itself.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Io is a little larger than Earth's Moon.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Io has hundreds of volcanoes, some with lava fountains dozens of kilometers high.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Io has almost no water, unlike Jupiter's other, colder large moons.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Sulfur dioxide makes up most of Io's thin atmosphere.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   },
+   {
+    "text": "Between them, the two Voyagers watched nine volcanoes erupting on Io.",
+    "source": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+   }
+  ],
+  "Europa": [
+   {
+    "text": "Europa's surface is brighter than that of Earth's Moon, crisscrossed with bands and ridges.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+   },
+   {
+    "text": "The lack of large craters told scientists that Europa's surface is fairly young.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+   },
+   {
+    "text": "Some of the dark bands have sides that match each other like pieces of a jigsaw puzzle.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+   },
+   {
+    "text": "Scientists think an ocean of salty water lies under the ice.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+   }
+  ],
+  "Ganymede": [
+   {
+    "text": "Ganymede is the largest moon in the solar system, bigger than the planet Mercury.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   },
+   {
+    "text": "Ganymede is the only moon known to have its own magnetic field.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   },
+   {
+    "text": "Scientists think it hides an ocean under a crust made mostly of ice.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   },
+   {
+    "text": "Every time Ganymede circles Jupiter once, Europa goes around twice and Io four times.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   },
+   {
+    "text": "The same side of Ganymede always faces Jupiter.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   }
+  ],
+  "Callisto": [
+   {
+    "text": "Callisto is the third largest moon in the solar system.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/"
+   },
+   {
+    "text": "Callisto may hold a salty ocean beneath its surface.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/"
+   },
+   {
+    "text": "Callisto is the most heavily cratered object in the solar system.",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   }
+  ],
+  "Saturn": [
+   {
+    "text": "Saturn is a massive ball made mostly of hydrogen and helium.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "A day on Saturn takes only 10.7 hours.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "Saturn is so light for its size that it could float in water, if there were a bathtub big enough.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "Saturn has no true surface: it is mostly swirling gases, with liquids deeper down.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   }
+  ],
+  "Saturn Rings": [
+   {
+    "text": "The rings are thought to be pieces of comets, asteroids or shattered moons, torn apart by Saturn's gravity.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "The ring pieces range from dust-sized grains of ice to chunks as big as a house.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "The main rings are typically only about 10 meters thick.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "Each ring moves around the planet at its own speed.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "The wide dark gap called the Cassini Division separates the A and B rings.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   },
+   {
+    "text": "The rings were named in the order they were found: outward from Saturn come the D, C, B, A, F, G and E rings.",
+    "source": "https://science.nasa.gov/saturn/facts/"
+   }
+  ],
+  "Titan": [
+   {
+    "text": "Titan is the only moon in the solar system with a thick atmosphere.",
+    "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+   },
+   {
+    "text": "Below the haze, rivers, lakes and seas of methane and ethane cover parts of its surface.",
+    "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+   },
+   {
+    "text": "Titan is larger than the planet Mercury.",
+    "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+   },
+   {
+    "text": "Titan's air is mostly nitrogen, like Earth's.",
+    "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+   }
+  ],
+  "Rhea": [
+   {
+    "text": "Rhea seems to be about three quarters ice and one quarter rock, a frozen dirty snowball.",
+    "source": "https://science.nasa.gov/saturn/moons/rhea/"
+   },
+   {
+    "text": "The same side of Rhea always faces Saturn.",
+    "source": "https://science.nasa.gov/saturn/moons/rhea/"
+   },
+   {
+    "text": "Before the Voyagers arrived, Rhea was only a tiny dot to astronomers.",
+    "source": "https://science.nasa.gov/saturn/moons/rhea/"
+   },
+   {
+    "text": "Rhea is so cold that its water ice behaves like rock.",
+    "source": "https://science.nasa.gov/saturn/moons/rhea/"
+   },
+   {
+    "text": "Rhea is more heavily cratered than its sister moons Dione and Tethys.",
+    "source": "https://science.nasa.gov/saturn/moons/rhea/"
+   }
+  ],
+  "Dione": [
+   {
+    "text": "The bright wisps are walls of ice along canyons, as Cassini showed from 2005 on.",
+    "source": "https://science.nasa.gov/saturn/moons/dione/"
+   },
+   {
+    "text": "Fine ice powder from Saturn's E ring constantly hits Dione.",
+    "source": "https://science.nasa.gov/saturn/moons/dione/"
+   },
+   {
+    "text": "The same side of Dione always faces Saturn.",
+    "source": "https://science.nasa.gov/saturn/moons/dione/"
+   }
+  ],
+  "Enceladus": [
+   {
+    "text": "Enceladus has geysers, and they feed Saturn's E ring.",
+    "source": "https://science.nasa.gov/saturn/moons/dione/"
+   }
+  ],
+  "Tethys": [
+   {
+    "text": "Tethys is made almost entirely of water ice, with a little rock.",
+    "source": "https://science.nasa.gov/saturn/moons/tethys/"
+   }
+  ],
+  "Mimas": [
+   {
+    "text": "Mimas is made almost entirely of water ice, and it has one of the most heavily cratered surfaces in the solar system.",
+    "source": "https://science.nasa.gov/saturn/moons/mimas/"
+   }
+  ],
+  "Uranus": [
+   {
+    "text": "Uranus has 13 faint rings.",
+    "source": "https://science.nasa.gov/uranus/facts/"
+   }
+  ],
+  "Uranus Rings": [
+   {
+    "text": "The inner nine rings of Uranus are mostly narrow and dark gray.",
+    "source": "https://science.nasa.gov/uranus/facts/"
+   },
+   {
+    "text": "Some of the larger rings are surrounded by belts of fine dust.",
+    "source": "https://science.nasa.gov/uranus/facts/"
+   }
+  ],
+  "Miranda": [
+   {
+    "text": "Miranda looks as if it had been pieced together from parts that didn't quite fit.",
+    "source": "https://science.nasa.gov/uranus/moons/miranda/"
+   },
+   {
+    "text": "Miranda's giant canyons are as much as 12 times as deep as the Grand Canyon.",
+    "source": "https://science.nasa.gov/uranus/moons/miranda/"
+   },
+   {
+    "text": "Three large features called coronae mark its surface, and nothing else known in the solar system looks like them.",
+    "source": "https://science.nasa.gov/uranus/moons/miranda/"
+   },
+   {
+    "text": "Of the five moons of Uranus known before Voyager 2 arrived, Miranda is the smallest and the closest to the planet.",
+    "source": "https://science.nasa.gov/uranus/moons/miranda/"
+   }
+  ],
+  "Ariel": [
+   {
+    "text": "Ariel's surface seems to be the youngest of all the moons of Uranus.",
+    "source": "https://science.nasa.gov/uranus/moons/ariel/"
+   },
+   {
+    "text": "Ariel is crossed by valleys with faults along their sides.",
+    "source": "https://science.nasa.gov/uranus/moons/ariel/"
+   },
+   {
+    "text": "Ariel has the brightest surface of the five largest moons of Uranus.",
+    "source": "https://science.nasa.gov/uranus/moons/ariel/"
+   }
+  ],
+  "Titania": [
+   {
+    "text": "Titania is the largest moon of Uranus, and long fault valleys show near the edge of the night.",
+    "source": "https://science.nasa.gov/uranus/moons/titania/"
+   }
+  ],
+  "Oberon": [
+   {
+    "text": "Oberon is the second largest moon of Uranus, and it is heavily cratered.",
+    "source": "https://science.nasa.gov/uranus/moons/oberon/"
+   }
+  ],
+  "Neptune": [
+   {
+    "text": "Neptune has at least five main rings and four prominent ring arcs.",
+    "source": "https://science.nasa.gov/neptune/facts/"
+   },
+   {
+    "text": "Voyager 2 came closest to Neptune on August 25, 1989.",
+    "source": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+   }
+  ],
+  "Neptune Rings": [
+   {
+    "text": "In Neptune's outermost ring, the material strangely clumps into arcs.",
+    "source": "https://science.nasa.gov/neptune/facts/"
+   }
+  ],
+  "Triton": [
+   {
+    "text": "Triton is the only large moon in the solar system that circles the opposite way from its planet's spin.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Scientists think Triton came from the Kuiper Belt and was captured by Neptune's gravity.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Triton's crust is frozen nitrogen, over a mantle of ice.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Voyager 2 measured a surface temperature of about minus 235 degrees Celsius.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Voyager 2 found active geysers on Triton.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Nitrogen frost gives Triton an icy sheen that reflects 70 percent of the sunlight that hits it.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   },
+   {
+    "text": "Voyager 2 is still the only spacecraft to have flown past Neptune and Triton.",
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+   }
+  ],
+  "Comet": [
+   {
+    "text": "The comet has two lobes joined by a neck, and they are made of much the same material.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "Inside, it is 70 to 80 percent empty space.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "A day on the comet lasts 12.4 hours.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "The comet goes around the Sun once every 6.5 years.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "The comet's regions are named after Egyptian gods.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "In some places the dust that covers its northern half may be several meters deep.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "Bright jets have been seen rising from pits in its surface as well as from the neck.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "Many of its cliffs are covered in cracks made by heating and cooling.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "A crack about 500 meters long runs along the neck.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "The comet weighs about 10 billion tonnes.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "Almost no ice shows on the surface, which is mostly dust and carbon-rich material.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "The small bright patches are probably rich in ice.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Getting_to_know_Rosetta_s_comet"
+   },
+   {
+    "text": "The comet only looks bright here: it is as dark as charcoal and reflects about 4 to 6 percent of the light that falls on it.",
+    "source": "https://blogs.esa.int/rosetta/2014/10/17/navcams-shades-of-grey/"
+   },
+   {
+    "text": "Near the Sun, the comet gave off up to 300 kilograms of water vapor and up to 1,000 kilograms of dust every second.",
+    "source": "https://sci.esa.int/web/rosetta/-/56337-rosettas-big-day-in-the-sun"
+   },
+   {
+    "text": "Rosetta was the first spacecraft to orbit a comet.",
+    "source": "https://science.nasa.gov/mission/rosetta-philae/"
+   },
+   {
+    "text": "Rosetta's lander, Philae, touched down on the comet in November 2014.",
+    "source": "https://science.nasa.gov/mission/rosetta-philae/"
+   }
+  ],
+  "MarsExpress": [
+   {
+    "text": "This small camera was put on Mars Express only to watch the Beagle 2 lander leave, and it came back to life in 2007 as the Mars Webcam.",
+    "source": "https://esa.int/Enabling_Support/Operations/About_the_Visual_Monitoring_Camera_VMC"
+   },
+   {
+    "text": "The little camera became an official science instrument in 2016, years after its first job was done.",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2020/10/Explore_the_data_behind_ESA_s_Mars_webcam"
+   },
+   {
+    "text": "The camera is about as sharp as an ordinary computer webcam from 2003, but it sees a wide view.",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_unlocks_the_secrets_of_curious_cloud"
+   },
+   {
+    "text": "Mars looks red because the iron in its rocks and dust has rusted.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "Mars is about half the size of Earth.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "A day on Mars lasts 24.6 hours, almost the same as ours.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "Dust storms can cover much of Mars, and the dust can take months to settle.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "Mars is tilted much like Earth, so it has seasons too, and they last longer.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "The air on Mars is thin and mostly carbon dioxide.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "A year on Mars lasts 687 Earth days.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   },
+   {
+    "text": "Mars has nearly as much surface as Earth has dry land.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   }
+  ],
+  "Moon": [
+   {
+    "text": "The Moon is less than a third as wide as Earth.",
+    "source": "https://science.nasa.gov/moon/facts/"
+   }
+  ],
+  "Mars": [
+   {
+    "text": "Mars is about half the size of Earth.",
+    "source": "https://science.nasa.gov/mars/facts/"
+   }
+  ]
+ },
+ "bodies": {
+  "Mimas": {
+   "radius_km": 198.2,
+   "lead": "Saturn's small moon Mimas, about 400 kilometers across.",
+   "claims": [
+    {
+     "text": "about 400 kilometers across (JPL: mean radius 198.2 km)",
+     "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "type": "Moons",
+   "aliases": [
+    "Saturn's moon",
+    "moon"
+   ]
+  },
+  "Miranda": {
+   "radius_km": 235.8,
+   "lead": "Uranus's moon Miranda, about 470 kilometers across.",
+   "claims": [
+    {
+     "text": "about 470 kilometers across (JPL: mean radius 235.8 km)",
+     "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "type": "Moons",
+   "aliases": [
+    "Uranus's moon",
+    "moon"
+   ]
+  },
+  "Ariel": {
+   "radius_km": 578.9,
+   "lead": "Uranus's moon Ariel, about 1,160 kilometers across.",
+   "claims": [
+    {
+     "text": "about 1,160 kilometers across (JPL: mean radius 578.9 km)",
+     "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "type": "Moons",
+   "aliases": [
+    "Uranus's moon",
+    "moon"
+   ]
+  },
+  "Titania": {
+   "radius_km": 788.9,
+   "lead": "Uranus's largest moon, Titania, about 1,580 kilometers across.",
+   "claims": [
+    {
+     "text": "about 1,580 kilometers across (JPL: mean radius 788.9 km)",
+     "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "type": "Moons",
+   "aliases": [
+    "Uranus's moon",
+    "moon"
+   ]
+  },
+  "Oberon": {
+   "radius_km": 761.4,
+   "lead": "Uranus's moon Oberon, about 1,520 kilometers across.",
+   "claims": [
+    {
+     "text": "about 1,520 kilometers across (JPL: mean radius 761.4 km)",
+     "source": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "type": "Moons",
+   "aliases": [
+    "Uranus's moon",
+    "moon"
+   ]
+  }
+ }
+}

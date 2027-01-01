@@ -1,0 +1,95 @@
+{
+  "id": "uranus-voyager-2-c2663801-blue",
+  "name": "Uranus from Voyager 2, January 17, 1986, 18:07 UTC",
+  "blurb": "A planet that spins tipped on its side, about 51,100 kilometers across at the equator. Seen by Voyager 2's narrow-angle camera through the blue filter. One picture, so it is black and white: visible light, centered at 0.48 µm.",
+  "type": "Planets",
+  "aliases": [
+    "Uranus",
+    "tilted planet",
+    "Voyager",
+    "Voyager 2"
+  ],
+  "missions": [
+    "Voyager"
+  ],
+  "story": "The whole of Uranus, fully lit, about 9 million kilometers away, 7 days before Voyager 2's closest approach to Uranus on January 24, 1986. Each pixel covers about 83 kilometers. Uranus has 13 faint rings.",
+  "source": {
+    "kind": "frames",
+    "mission": "Voyager",
+    "instrument": "ISS NAC",
+    "view": "scene",
+    "arcsec_per_pixel": 1.9099,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "vicar",
+        "center_nm": 480.0,
+        "exposure_s": 5.76,
+        "flip": false,
+        "cache": "v0212",
+        "obs_id": "vg-iss-2-u-c2663801",
+        "link": "https://opus.pds-rings.seti.org/opus/#/opusid=vg-iss-2-u-c2663801",
+        "url": "https://pds-rings.seti.org/holdings/volumes/VGISS_7xxx/VGISS_7205/DATA/C26638XX/C2663801_GEOMED.IMG"
+      }
+    ],
+    "window": [
+      41,
+      42,
+      967,
+      959
+    ],
+    "turn": 0,
+    "spike": 8,
+    "credit": "Data: NASA/JPL-Caltech (Voyager). Developed by RRR + Claude. Not made or endorsed by NASA or JPL.",
+    "sources": [
+      {
+        "name": "Voyager ISS images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ],
+    "sky": "body",
+    "reach": 25
+  },
+  "finish": {
+    "stretch": 8.0,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 51,100 kilometers across at the equator (JPL: equatorial radius 25559 km)",
+        "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      },
+      {
+        "text": "rotates at a nearly 90-degree angle from the plane of its orbit",
+        "source": "https://science.nasa.gov/uranus/"
+      },
+      {
+        "text": "Jan. 24, 1986: Voyager 2 made the first and so far only visit to Uranus",
+        "source": "https://science.nasa.gov/uranus/exploration/"
+      },
+      {
+        "text": "Voyager 2 closest approach to Uranus: January 24, 1986 17:59 UTC",
+        "source": "https://nssdc.gsfc.nasa.gov/planetary/voyager-periapse.html"
+      },
+      {
+        "text": "9 million kilometers from Uranus's center (archive geometry: 9,007,890 km)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2663801.json"
+      },
+      {
+        "text": "each pixel covers about 83 kilometers at the center or nearest point (archive geometry)",
+        "source": "https://opus.pds-rings.seti.org/opus/api/metadata/vg-iss-2-u-c2663801.json"
+      },
+      {
+        "text": "Uranus has 13 faint rings.",
+        "source": "https://science.nasa.gov/uranus/facts/"
+      },
+      {
+        "text": "Voyager's Blue filter is centered at 0.48 micron",
+        "source": "https://pds-rings.seti.org/voyager/iss/inst_cal/vg1_na_blue.html"
+      }
+    ]
+  }
+}
