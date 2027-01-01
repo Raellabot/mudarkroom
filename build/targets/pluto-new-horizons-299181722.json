@@ -1,0 +1,81 @@
+{
+  "id": "pluto-new-horizons-299181722",
+  "name": "Pluto's Backlit Haze from New Horizons, July 14, 2015, 12:10 UTC",
+  "blurb": "Pluto from its night side, seen by New Horizons' wide scanning camera, MVIC. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.69 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Pluto's Backlit Haze",
+    "New Horizons",
+    "MVIC"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "The Sun is behind Pluto, and the haze in its thin air glows as a ring. The camera was looking back from about 24,000 kilometers from Pluto, 20 minutes after New Horizons came closest to Pluto on July 14, 2015. The haze reaches more than 200 kilometers up. Sunlight makes it out of methane and other gases, the way smog forms over a city.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "MVIC",
+    "view": "scene",
+    "arcsec_per_pixel": 4.085,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "mp2_0299181722",
+        "center_nm": 692.0,
+        "obs_id": "mp2_0299181722_0x530_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029918/mp2_0299181722_0x530_sci.fit",
+        "window": [
+          16,
+          5800,
+          5008,
+          12100
+        ]
+      }
+    ],
+    "sky": "body",
+    "turn": 270,
+    "reach": 100,
+    "mask": 0.1,
+    "lit": 0.05,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons MVIC images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "black": 1,
+    "stretch": 1.5,
+    "white": 32
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 24,000 kilometers from Pluto, July 14, 2015, 12:10:10 UTC (archive label: 23,773 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029918/mp2_0299181722_0x530_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "haze extends more than 200 kilometers in altitude; thought to be photochemical smog made by sunlight acting on methane and other molecules",
+        "source": "https://www.jpl.nasa.gov/images/pia21590-blue-rays-new-horizons-high-res-farewell-to-pluto/"
+      },
+      {
+        "text": "MVIC pivot wavelengths: blue 492, red 624, near infrared 861, methane 883, panchromatic 692 nm",
+        "source": "https://arxiv.org/pdf/1603.08940"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "jupiter-rings-new-horizons-35124544",
+  "name": "Jupiter's Rings from New Horizons, March 2, 2007, 06:57 UTC",
+  "blurb": "Jupiter's rings, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. Light scattered inside the camera has been dimmed, and some faint arcs of it remain.",
+  "type": "Planets",
+  "aliases": [
+    "Jupiter",
+    "rings",
+    "Jupiter's Rings",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Jupiter's rings, seen from about 4.2 million kilometers from Jupiter, 2 days after New Horizons came closest to Jupiter on February 28, 2007. The main ring is mostly gravel and boulders, kept in line by small moons that shepherd it.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 12,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0035124544",
+        "center_nm": 607.6,
+        "obs_id": "lor_0035124544_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070302_003512/lor_0035124544_0x630_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "window": [
+      130,
+      0,
+      1024,
+      1016
+    ],
+    "glow": 96,
+    "sky": "low",
+    "sky_percentile": 92,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4.2 million kilometers from Jupiter, March 2, 2007, 06:57:03 UTC (archive label: 4,184,708 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070302_003512/lor_0035124544_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "gravel- to boulder-sized material composes the bulk of the rings; narrow rings confined by small shepherding moons",
+        "source": "https://science.nasa.gov/photojournal/jupiters-rings-sharpest-view/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

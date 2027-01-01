@@ -16,23 +16,36 @@
   "missions": [
     "New Horizons"
   ],
-  "story": "The pale heart at lower right is about 1,600 kilometers across. Its left half is a plain of frozen nitrogen where no crater has been found: the ice keeps turning over, very slowly, and folds its own past back under.",
+  "story": "The pale heart is about 1,600 kilometers across. Its left half is a plain of frozen nitrogen where no crater has been found: the ice keeps turning over, very slowly, and folds its own past back under.",
   "source": {
     "kind": "frames",
     "mission": "New Horizons",
     "instrument": "LORRI",
-    "view": "body",
-    "margin": 0.09,
-    "arcsec_per_pixel": 1.02,
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
     "frames": [
       {
         "name": "Panchromatic",
         "format": "fits",
+        "flip": true,
+        "cache": "lor_0299127143",
         "center_nm": 607.6,
         "obs_id": "lor_0299127143_0x630_sci",
         "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150713_029912/lor_0299127143_0x630_sci.fit"
       }
     ],
+    "turn": 201.5,
+    "crop": [
+      -426,
+      -361,
+      299,
+      364
+    ],
+    "upscale": 1,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
     "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
     "sources": [
       {
@@ -42,9 +55,10 @@
     ]
   },
   "finish": {
-    "stretch": 2,
+    "stretch": 8,
     "black": 1,
-    "white": 29
+    "top_percentile": 99.9,
+    "white": 12
   },
   "facts": {
     "checked": "2026-12-27",

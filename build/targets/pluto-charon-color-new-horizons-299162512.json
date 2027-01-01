@@ -1,0 +1,159 @@
+{
+  "id": "pluto-charon-color-new-horizons-299162512",
+  "name": "Pluto and Charon from New Horizons, July 14, 2015, 06:50 UTC",
+  "blurb": "Pluto and Charon, seen by New Horizons' wide scanning camera, MVIC, in one scan through four filters: blue, red, near infrared and a narrow methane band, centered from 0.49 to 0.88 µm. In the first look the near infrared is shown as red, red as green and blue as blue, so the colors are real differences, stronger than the eye would see.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Charon",
+    "Pluto and Charon",
+    "New Horizons",
+    "MVIC"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Pluto and its largest moon, Charon, in one frame, taken about 250,000 kilometers from Pluto, 5 hours before New Horizons came closest to Pluto on July 14, 2015. North is to the left. Charon is about half the size of Pluto, and the two always keep the same faces turned toward each other.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "MVIC",
+    "view": "scene",
+    "arcsec_per_pixel": 4.085,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc1_0299162512",
+        "center_nm": 492.0,
+        "obs_id": "mc1_0299162512_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029916/mc1_0299162512_0x536_sci.fit",
+        "window": [
+          400,
+          30,
+          3760,
+          830
+        ],
+        "scale": 3.30253
+      },
+      {
+        "name": "Red",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc0_0299162512",
+        "center_nm": 624.0,
+        "obs_id": "mc0_0299162512_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029916/mc0_0299162512_0x536_sci.fit",
+        "window": [
+          400,
+          134,
+          3760,
+          934
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "Near infrared",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc2_0299162512",
+        "center_nm": 861.0,
+        "obs_id": "mc2_0299162512_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029916/mc2_0299162512_0x536_sci.fit",
+        "window": [
+          400,
+          334,
+          3760,
+          1134
+        ],
+        "scale": 1.187
+      },
+      {
+        "name": "Methane band",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc3_0299162512",
+        "center_nm": 883.0,
+        "obs_id": "mc3_0299162512_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029916/mc3_0299162512_0x536_sci.fit",
+        "window": [
+          400,
+          238,
+          3760,
+          1038
+        ],
+        "scale": 5.05854
+      }
+    ],
+    "sky": "body",
+    "turn": 0,
+    "upscale": 1,
+    "warp": 64,
+    "reach": 30,
+    "crop": [
+      0,
+      0,
+      3360,
+      800
+    ],
+    "stripes": true,
+    "reference": 1,
+    "search": 60,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "Blue": "#0000ff",
+        "Red": "#00ff00",
+        "Near infrared": "#ff0000",
+        "Methane band": "#ff0000"
+      },
+      "weights": {
+        "Near infrared": 0.5,
+        "Methane band": 0.5
+      }
+    },
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons MVIC images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "black": 1,
+    "stretch": 8,
+    "top_percentile": 99.9,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 250,000 kilometers from Pluto, July 14, 2015, 06:50:00 UTC (archive label: 246,927 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029916/mc0_0299162512_0x536_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "Charon is about half the size of Pluto",
+        "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+      },
+      {
+        "text": "Pluto and Charon constantly face each other",
+        "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+      },
+      {
+        "text": "MVIC pivot wavelengths: blue 492, red 624, near infrared 861, methane 883, panchromatic 692 nm",
+        "source": "https://arxiv.org/pdf/1603.08940"
+      }
+    ]
+  }
+}

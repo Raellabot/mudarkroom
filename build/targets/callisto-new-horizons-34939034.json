@@ -1,0 +1,88 @@
+{
+  "id": "callisto-new-horizons-34939034",
+  "name": "Callisto from New Horizons, February 28, 2007, 03:25 UTC",
+  "blurb": "Callisto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Callisto is only about 233 pixels wide, so it is shown 3 times larger here and looks soft.",
+  "type": "Moons",
+  "aliases": [
+    "Callisto",
+    "Jupiter's moon",
+    "moon",
+    "craters",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Callisto half in night, seen from about 4.2 million kilometers away, 2 hours before New Horizons came closest to Jupiter on February 28, 2007. Callisto's surface is the oldest and most heavily cratered in the solar system. The bright dots are thought to be crater peaks capped with water ice.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0034939034",
+        "center_nm": 607.6,
+        "obs_id": "lor_0034939034_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070228_003493/lor_0034939034_0x630_sci.fit"
+      }
+    ],
+    "turn": 91.55,
+    "crop": [
+      -113,
+      43,
+      152,
+      308
+    ],
+    "upscale": 3,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "disc": [
+      336.0,
+      526.5,
+      116.5
+    ],
+    "disc_reach": 1.1,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4.2 million kilometers from Callisto, February 28, 2007, 03:25:16 UTC (archive label: 4,167,658 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070228_003493/lor_0034939034_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "oldest and most heavily cratered surface; bright white dots thought to be the peaks of craters capped with water ice",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

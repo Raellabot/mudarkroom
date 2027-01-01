@@ -1,0 +1,77 @@
+{
+  "id": "pluto-new-horizons-299177267",
+  "name": "Sunset on Pluto from New Horizons, July 14, 2015, 10:55 UTC",
+  "blurb": "Pluto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Sunset on Pluto",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Taken about 46,000 kilometers from Pluto's center, 54 minutes before New Horizons came closest to Pluto on July 14, 2015. Each pixel covers about 230 meters. A day on Pluto lasts about 153 hours, so its sunsets take their time.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299177267",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299177267_0x636_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299177267_0x636_sci.fit"
+      }
+    ],
+    "turn": 270,
+    "sky": "low",
+    "sky_percentile": 5,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 3,
+    "black": 1,
+    "white": 23
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 46,000 kilometers from Pluto, July 14, 2015, 10:55:48 UTC (archive label: 45,628 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299177267_0x636_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "one day on Pluto takes about 153 hours",
+        "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+      },
+      {
+        "text": "each pixel covers about 230 meters (distance times the camera's pixel angle)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299177267_0x636_sci.lbl"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

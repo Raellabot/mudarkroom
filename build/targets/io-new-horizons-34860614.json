@@ -1,0 +1,82 @@
+{
+  "id": "io-new-horizons-34860614",
+  "name": "Io from New Horizons, February 27, 2007, 05:38 UTC",
+  "blurb": "Io, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Io is only about 277 pixels wide, so it is shown 2 times larger here and looks soft.",
+  "type": "Moons",
+  "aliases": [
+    "Io",
+    "Jupiter's moon",
+    "moon",
+    "volcanoes",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Io mostly in sunlight, seen from about 2.6 million kilometers away, 24 hours before New Horizons came closest to Jupiter on February 28, 2007. Io is the most volcanically active world in the solar system, and it keeps repainting itself.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0034860614",
+        "center_nm": 607.6,
+        "obs_id": "lor_0034860614_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003486/lor_0034860614_0x630_sci.fit"
+      }
+    ],
+    "turn": 90.91,
+    "crop": [
+      -218,
+      -123,
+      136,
+      231
+    ],
+    "upscale": 2,
+    "sky": "body",
+    "stripes": true,
+    "reach": 70,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 2.6 million kilometers from Io, February 27, 2007, 05:38:16 UTC (archive label: 2,647,710 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003486/lor_0034860614_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "most volcanically active world in the solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

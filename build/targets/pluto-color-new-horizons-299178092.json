@@ -1,0 +1,158 @@
+{
+  "id": "pluto-color-new-horizons-299178092",
+  "name": "Pluto in Color from New Horizons, July 14, 2015, 11:09 UTC",
+  "blurb": "Pluto, seen by New Horizons' wide scanning camera, MVIC, in one scan through four filters: blue, red, near infrared and a narrow methane band, centered from 0.49 to 0.88 µm. In the first look the near infrared is shown as red, red as green and blue as blue, so the colors are real differences, stronger than the eye would see.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Pluto in Color",
+    "New Horizons",
+    "MVIC"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Pluto mostly in sunlight, seen from about 34,000 kilometers away, 40 minutes before New Horizons came closest to Pluto on July 14, 2015. The pale heart is about 1,600 kilometers across, and its left half is a plain of frozen nitrogen.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "MVIC",
+    "view": "scene",
+    "arcsec_per_pixel": 4.085,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Blue",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc1_0299178092",
+        "center_nm": 492.0,
+        "obs_id": "mc1_0299178092_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mc1_0299178092_0x536_sci.fit",
+        "window": [
+          680,
+          1650,
+          4480,
+          5450
+        ],
+        "scale": 3.30253
+      },
+      {
+        "name": "Red",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc0_0299178092",
+        "center_nm": 624.0,
+        "obs_id": "mc0_0299178092_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mc0_0299178092_0x536_sci.fit",
+        "window": [
+          680,
+          1754,
+          4480,
+          5554
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "Near infrared",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc2_0299178092",
+        "center_nm": 861.0,
+        "obs_id": "mc2_0299178092_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mc2_0299178092_0x536_sci.fit",
+        "window": [
+          680,
+          1954,
+          4480,
+          5754
+        ],
+        "scale": 1.187
+      },
+      {
+        "name": "Methane band",
+        "format": "fits",
+        "flip": true,
+        "cache": "mc3_0299178092",
+        "center_nm": 883.0,
+        "obs_id": "mc3_0299178092_0x536_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mc3_0299178092_0x536_sci.fit",
+        "window": [
+          680,
+          1858,
+          4480,
+          5658
+        ],
+        "scale": 5.05854
+      }
+    ],
+    "sky": "body",
+    "turn": 38.2,
+    "warp": 96,
+    "warp_reach": 12,
+    "reach": 60,
+    "crop": [
+      -1960,
+      -1960,
+      2040,
+      2040
+    ],
+    "stripes": true,
+    "reference": 1,
+    "search": 60,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "Blue": "#0000ff",
+        "Red": "#00ff00",
+        "Near infrared": "#ff0000",
+        "Methane band": "#ff0000"
+      },
+      "weights": {
+        "Near infrared": 0.5,
+        "Methane band": 0.5
+      }
+    },
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons MVIC images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "black": 1,
+    "stretch": 8,
+    "top_percentile": 99.9,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 34,000 kilometers from Pluto, July 14, 2015, 11:09:40 UTC (archive label: 33,958 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mc0_0299178092_0x536_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "the heart is about 1,600 kilometers across",
+        "source": "https://science.nasa.gov/photojournal/plutos-big-heart-in-color"
+      },
+      {
+        "text": "Sputnik Planitia is the heart's western lobe, mostly nitrogen ice",
+        "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+      },
+      {
+        "text": "MVIC pivot wavelengths: blue 492, red 624, near infrared 861, methane 883, panchromatic 692 nm",
+        "source": "https://arxiv.org/pdf/1603.08940"
+      }
+    ]
+  }
+}

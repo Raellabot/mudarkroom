@@ -1,0 +1,83 @@
+{
+  "id": "pluto-new-horizons-299453379",
+  "name": "Pluto's Backlit Haze from New Horizons, July 17, 2015, 15:37 UTC",
+  "blurb": "Pluto from its night side, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Pluto is only about 127 pixels wide, so it is shown 4 times larger here and looks soft.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Pluto's Backlit Haze",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "The Sun is behind Pluto, and the haze in its thin air glows as a ring. The camera was looking back from about 3.8 million kilometers from Pluto, 3 days after New Horizons came closest to Pluto on July 14, 2015. The glow is haze, hanging in many thin layers one above the other.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299453379",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299453379_0x636_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150717_029945/lor_0299453379_0x636_sci.fit"
+      }
+    ],
+    "turn": 219.72,
+    "crop": [
+      -109,
+      -183,
+      54,
+      -20
+    ],
+    "upscale": 4,
+    "sky": "body",
+    "stripes": false,
+    "reach": 30,
+    "mask": 0.1,
+    "lit": 0.05,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1.5,
+    "black": 1,
+    "white": 32
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3.8 million kilometers from Pluto, July 17, 2015, 15:37:40 UTC (archive label: 3,771,759 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150717_029945/lor_0299453379_0x636_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "several distinct haze layers, 12 seen in one picture",
+        "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

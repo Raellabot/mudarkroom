@@ -1,0 +1,77 @@
+{
+  "id": "arrokoth-new-horizons-408626330",
+  "name": "Arrokoth from New Horizons, January 1, 2019, 05:26 UTC",
+  "blurb": "Arrokoth, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Kuiper belt objects",
+  "aliases": [
+    "Arrokoth",
+    "Ultima Thule",
+    "2014 MU69",
+    "Kuiper belt",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Arrokoth, seen from about 6,700 kilometers away, 6 minutes before New Horizons came closest to Arrokoth on January 1, 2019. Arrokoth is about 35 kilometers long, and it is the most distant object a spacecraft has ever explored.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0408626330",
+        "center_nm": 607.6,
+        "obs_id": "lor_0408626330_0x636_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20190101_040862/lor_0408626330_0x636_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "sky": "body",
+    "stripes": true,
+    "reach": 12,
+    "mask": 0.3,
+    "lit": 0.15,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 6,700 kilometers from Arrokoth, January 1, 2019, 05:26:52 UTC (archive label: 6,653 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20190101_040862/lor_0408626330_0x636_sci.lbl"
+      },
+      {
+        "text": "closest to Arrokoth on January 1, 2019 (05:33 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "about 35 kilometers long; the most distant object ever explored by a spacecraft",
+        "source": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

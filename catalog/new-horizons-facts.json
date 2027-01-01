@@ -1,0 +1,437 @@
+{
+ "jupiter-day": {
+  "story": "Jupiter turns once in under ten hours, so no two of these pictures show quite the same face.",
+  "claims": [
+   {
+    "text": "one day on Jupiter takes 9.9 hours",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   }
+  ]
+ },
+ "jupiter-size": {
+  "story": "Jupiter is about 143,000 kilometers across at the equator, and all you can ever see of it is weather.",
+  "claims": [
+   {
+    "text": "about 143,000 kilometers across at the equator (JPL: equatorial radius 71492 km)",
+    "source": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+   }
+  ]
+ },
+ "red-spot": {
+  "story": "The Great Red Spot, a storm bigger than Earth, is the pale oval in the southern clouds.",
+  "claims": [
+   {
+    "text": "Great Red Spot is a giant storm bigger than Earth",
+    "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+   }
+  ]
+ },
+ "little-red-spot": {
+  "story": "The great swirl is the Little Red Spot, the second-largest storm on Jupiter, made when three smaller storms ran together.",
+  "claims": [
+   {
+    "text": "second-largest storm on Jupiter, formed from three smaller storms merging",
+    "source": "https://science.nasa.gov/photojournal/the-little-red-spot-closest-view-yet/"
+   }
+  ]
+ },
+ "rings": {
+  "story": "The main ring is mostly gravel and boulders, kept in line by small moons that shepherd it.",
+  "claims": [
+   {
+    "text": "gravel- to boulder-sized material composes the bulk of the rings; narrow rings confined by small shepherding moons",
+    "source": "https://science.nasa.gov/photojournal/jupiters-rings-sharpest-view/"
+   }
+  ]
+ },
+ "rings-dust": {
+  "story": "Fine dust surrounds the boulders of the main ring and catches the light like a dirty windshield at sunset.",
+  "claims": [
+   {
+    "text": "a cloud of dust-sized particles surrounds the rings, lit like a dirty windshield when driving toward a low Sun",
+    "source": "https://science.nasa.gov/photojournal/jupiters-rings-sharpest-view/"
+   }
+  ]
+ },
+ "io": {
+  "story": "Io is the most volcanically active world in the solar system, and it keeps repainting itself.",
+  "claims": [
+   {
+    "text": "most volcanically active world in the solar system",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   }
+  ]
+ },
+ "plume": {
+  "story": "It belongs to Tvashtar, which New Horizons caught throwing material about 290 kilometers high.",
+  "claims": [
+   {
+    "text": "a plume 290 kilometers high from the volcano Tvashtar, seen by LORRI on February 28, 2007; smaller plumes from Prometheus and Masubi",
+    "source": "https://science.nasa.gov/photojournal/tvashtars-plume/"
+   },
+   {
+    "text": "most volcanically active world in the solar system",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+   }
+  ]
+ },
+ "europa": {
+  "story": "Europa's ice is crossed by dark cracks, and there is strong evidence for a salty ocean underneath.",
+  "claims": [
+   {
+    "text": "water-ice surface crisscrossed by dark, reddish-brown cracks; strong evidence for an ocean of liquid salty water beneath its icy crust",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+   }
+  ]
+ },
+ "ganymede": {
+  "story": "Ganymede is the largest moon in the solar system, bigger than Mercury.",
+  "claims": [
+   {
+    "text": "largest moon in our solar system, bigger than the planet Mercury and dwarf planet Pluto",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+   }
+  ]
+ },
+ "callisto": {
+  "story": "Callisto's surface is the oldest and most heavily cratered in the solar system. The bright dots are thought to be crater peaks capped with water ice.",
+  "claims": [
+   {
+    "text": "oldest and most heavily cratered surface; bright white dots thought to be the peaks of craters capped with water ice",
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+   }
+  ]
+ },
+ "pluto-size": {
+  "story": "Pluto is about 2,377 kilometers across.",
+  "claims": [
+   {
+    "text": "equatorial diameter of about 2,377 kilometers",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+   }
+  ]
+ },
+ "pluto-day": {
+  "story": "A day on Pluto lasts about 153 hours, so its sunsets take their time.",
+  "claims": [
+   {
+    "text": "one day on Pluto takes about 153 hours",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+   }
+  ]
+ },
+ "pluto-far": {
+  "story": "Out here the Sun is about 39 times farther away than it is from Earth, and it still casts shadows.",
+  "claims": [
+   {
+    "text": "Pluto is about 39 times farther away than the Earth is from the Sun",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+   }
+  ]
+ },
+ "pluto-heart": {
+  "story": "The pale heart is about 1,600 kilometers across, and its left half is a plain of frozen nitrogen.",
+  "claims": [
+   {
+    "text": "the heart is about 1,600 kilometers across",
+    "source": "https://science.nasa.gov/photojournal/plutos-big-heart-in-color"
+   },
+   {
+    "text": "Sputnik Planitia is the heart's western lobe, mostly nitrogen ice",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ },
+ "pair": {
+  "story": "Charon is about half the size of Pluto, and the two always keep the same faces turned toward each other.",
+  "claims": [
+   {
+    "text": "Charon is about half the size of Pluto",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+   },
+   {
+    "text": "Pluto and Charon constantly face each other",
+    "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+   }
+  ]
+ },
+ "haze": {
+  "story": "The haze reaches more than 200 kilometers up. Sunlight makes it out of methane and other gases, the way smog forms over a city.",
+  "claims": [
+   {
+    "text": "haze extends more than 200 kilometers in altitude; thought to be photochemical smog made by sunlight acting on methane and other molecules",
+    "source": "https://www.jpl.nasa.gov/images/pia21590-blue-rays-new-horizons-high-res-farewell-to-pluto/"
+   }
+  ]
+ },
+ "haze-layers": {
+  "story": "The glow is haze, hanging in many thin layers one above the other.",
+  "claims": [
+   {
+    "text": "several distinct haze layers, 12 seen in one picture",
+    "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+   }
+  ]
+ },
+ "sputnik": {
+  "story": "The smooth plain is mostly nitrogen ice, and no crater has been found anywhere on it.",
+  "claims": [
+   {
+    "text": "Sputnik Planitia: mainly nitrogen ice; no craters were detectable by New Horizons",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ },
+ "sputnik-young": {
+  "story": "No crater has been found on the nitrogen plain, which means its surface is less than 10 million years old.",
+  "claims": [
+   {
+    "text": "no craters detectable, implying a surface less than 10 million years old",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ },
+ "flow": {
+  "story": "Cold as it is, this ice is soft enough to flow like a glacier. In the north of the plain it has run around obstacles and into low ground.",
+  "claims": [
+   {
+    "text": "in northern Sputnik Planum a surface layer of exotic ices has flowed around obstacles and into depressions, much like glaciers on Earth",
+    "source": "https://www.nasa.gov/www.nasa.gov/feature/new-horizons-discovers-flowing-ices-on-pluto"
+   }
+  ]
+ },
+ "cells": {
+  "story": "The nitrogen ice rises and sinks in cells that average about 33 kilometers across, always turning itself over.",
+  "claims": [
+   {
+    "text": "the polygons average about 33 kilometers across; convection cells",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ },
+ "pits": {
+  "story": "The little pits form where the nitrogen ice turns straight into gas and drifts away.",
+  "claims": [
+   {
+    "text": "sublimation pits gather along convection-cell margins and are more numerous where cells are not visible",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ },
+ "burney": {
+  "story": "Burney is a worn old crater about 296 kilometers across. It is named for Venetia Burney, who suggested the name Pluto when she was eleven.",
+  "claims": [
+   {
+    "text": "Burney: 45.68 N, 133.79 E, 296 kilometers across (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   },
+   {
+    "text": "Burney crater honors Venetia Burney, who as an 11-year-old schoolgirl suggested the name Pluto",
+    "source": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names"
+   }
+  ]
+ },
+ "elliot": {
+  "story": "Elliot, the sharp crater near the dark land, is about 96 kilometers across.",
+  "claims": [
+   {
+    "text": "Elliot: 12.04 N, 138.86 E, 96 kilometers across (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "djanggawul": {
+  "story": "The long troughs of Djanggawul Fossae spread over about 585 kilometers of Pluto's north.",
+  "claims": [
+   {
+    "text": "Djanggawul Fossae: 41 N, 84.31 E, 585 kilometers (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "virgil": {
+  "story": "Virgil Fossae is a set of long cracks that spreads over about 710 kilometers of dark ground.",
+  "claims": [
+   {
+    "text": "Virgil Fossae: 5.23 N, 122.76 E, 710 kilometers (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "voyager-terra": {
+  "story": "This is the edge of Voyager Terra, a northern land named after the two Voyager spacecraft.",
+  "claims": [
+   {
+    "text": "Voyager Terra: 60.08 N, 153.52 E, 843 km (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   },
+   {
+    "text": "Voyager Terra honors the pair of NASA spacecraft launched in 1977",
+    "source": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names"
+   }
+  ]
+ },
+ "idrisi": {
+  "story": "These jumbled blocks are mountains, probably of water ice, standing at the shore of the nitrogen plain.",
+  "claims": [
+   {
+    "text": "isolated mountains by the nitrogen plains are probably also made of water ice",
+    "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+   },
+   {
+    "text": "al-Idrisi Montes: 33.99 N, 156.01 E, 383 km (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "hillary": {
+  "story": "Hillary Montes rise about 3.5 kilometers from base to peak. They are named for Edmund Hillary, who climbed Everest with Tenzing Norgay.",
+  "claims": [
+   {
+    "text": "Hillary Montes rise to 3.5 kilometers high from base to peak",
+    "source": "https://en.wikipedia.org/wiki/Hillary_Montes"
+   },
+   {
+    "text": "Tenzing Montes and Hillary Montes honor Tenzing Norgay and Sir Edmund Hillary",
+    "source": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names"
+   },
+   {
+    "text": "Hillary Montes: 3.26 N, 169.58 E (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "tenzing": {
+  "story": "Tenzing Montes are the highest mountains on Pluto, with icy peaks up to about 6.2 kilometers tall. They are named for Tenzing Norgay, who climbed Everest with Edmund Hillary.",
+  "claims": [
+   {
+    "text": "Tenzing Montes: icy mountains with peaks reaching 6.2 kilometers, the highest mountain range on Pluto",
+    "source": "https://en.wikipedia.org/wiki/Tenzing_Montes"
+   },
+   {
+    "text": "Tenzing Montes and Hillary Montes honor Tenzing Norgay and Sir Edmund Hillary",
+    "source": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names"
+   },
+   {
+    "text": "Tenzing Montes: 15.61 S, 177.38 E (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+   }
+  ]
+ },
+ "belton": {
+  "story": "The dark land is Belton Regio, thought to be stained by a tar that sunlight and cosmic rays make out of methane and nitrogen.",
+  "claims": [
+   {
+    "text": "Belton Regio: dark region along the equator; the dark color is thought to be tholins, formed when methane and nitrogen react with ultraviolet light and cosmic rays",
+    "source": "https://en.wikipedia.org/wiki/Belton_Regio"
+   }
+  ]
+ },
+ "belton-east": {
+  "story": "Dark, tar-stained Belton Regio on the left meets the bright nitrogen plain on the right.",
+  "claims": [
+   {
+    "text": "Belton Regio lies west of Sputnik Planitia; its dark color is thought to be tholins",
+    "source": "https://en.wikipedia.org/wiki/Belton_Regio"
+   }
+  ]
+ },
+ "charon-size": {
+  "story": "Charon is about 1,214 kilometers across, more than half as wide as Pluto.",
+  "claims": [
+   {
+    "text": "Charon has a diameter of 1,214 kilometers; more than half the size of Pluto",
+    "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+   }
+  ]
+ },
+ "charon-cap": {
+  "story": "The dark stain at the north pole is reddish. It may have begun as gas that escaped from Pluto and froze there.",
+  "claims": [
+   {
+    "text": "a distinctly red polar cap",
+    "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+   },
+   {
+    "text": "gases escaping from Pluto's atmosphere condensed on Charon's north pole and turned into reddish tholins",
+    "source": "https://en.wikipedia.org/wiki/Geology_of_Charon"
+   }
+  ]
+ },
+ "chasms": {
+  "story": "A belt of canyons crosses Charon for at least 1,800 kilometers. An ocean inside may have frozen, swelled and split the crust.",
+  "claims": [
+   {
+    "text": "a system of chasms at least 1,800 kilometers long and 7.5 kilometers deep; a subsurface ocean that froze and expanded",
+    "source": "https://www.jpl.nasa.gov/images/pia20467-plutos-hulk-like-moon-charon-a-possible-ancient-ocean"
+   }
+  ]
+ },
+ "vulcan": {
+  "story": "The smooth ground is Vulcan Planitia, thought to have been paved over by slush from ice volcanoes.",
+  "claims": [
+   {
+    "text": "Vulcan Planitia: a large plain interpreted as resurfaced by cryovolcanism",
+    "source": "https://en.wikipedia.org/wiki/Vulcan_Planitia"
+   }
+  ]
+ },
+ "kubrick": {
+  "story": "Kubrick Mons stands in its own moat on the plain called Vulcan Planitia.",
+  "claims": [
+   {
+    "text": "Kubrick Mons, an isolated mountain surrounded by a depression on Vulcan Planitia",
+    "source": "https://en.wikipedia.org/wiki/Vulcan_Planitia"
+   },
+   {
+    "text": "Kubrick Mons: 3.60 N, 30.80 E (USGS names table)",
+    "source": "https://fourmilab.ch/earthview/features/CHARON_nomenclature.html"
+   }
+  ]
+ },
+ "nix": {
+  "story": "Nix is about 50 kilometers long and tumbles as it goes around Pluto.",
+  "claims": [
+   {
+    "text": "Nix measures about 50 kilometers long (49.8 x 33.2 x 31.1 km) and tumbles chaotically",
+    "source": "https://en.wikipedia.org/wiki/Nix_(moon)"
+   }
+  ]
+ },
+ "hydra": {
+  "story": "Hydra is about 51 kilometers long, coated in clean water ice.",
+  "claims": [
+   {
+    "text": "Hydra is about 51 kilometers long (50.9 x 36.1 x 30.9 km), with water ice on its surface",
+    "source": "https://en.wikipedia.org/wiki/Hydra_(moon)"
+   }
+  ]
+ },
+ "arrokoth": {
+  "story": "Arrokoth is about 35 kilometers long, and it is the most distant object a spacecraft has ever explored.",
+  "claims": [
+   {
+    "text": "about 35 kilometers long; the most distant object ever explored by a spacecraft",
+    "source": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts"
+   }
+  ]
+ },
+ "arrokoth-join": {
+  "story": "Its two lobes came together gently, no faster than two cars in a fender-bender, close to the beginning of the solar system.",
+  "claims": [
+   {
+    "text": "the two lobes joined while colliding no faster than two cars in a fender-bender, as early as 99% of the way back to the formation of the solar system",
+    "source": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-mission-reveals-entirely-new-kind-of-world/"
+   }
+  ]
+ },
+ "uplands": {
+  "story": "This ground is full of craters. On the nitrogen plain next door, New Horizons could not find a single one.",
+  "claims": [
+   {
+    "text": "no craters were detectable by New Horizons on Sputnik Planitia",
+    "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+   }
+  ]
+ }
+}

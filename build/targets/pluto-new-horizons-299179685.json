@@ -1,0 +1,75 @@
+{
+  "id": "pluto-new-horizons-299179685",
+  "name": "Ice Cells in Sputnik Planitia, Pluto from New Horizons, July 14, 2015, 11:36 UTC",
+  "blurb": "Pluto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Ice Cells in Sputnik Planitia Pluto",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Taken about 17,000 kilometers from Pluto's center, 14 minutes before New Horizons came closest to Pluto on July 14, 2015. Each pixel covers about 80 meters. The nitrogen ice rises and sinks in cells that average about 33 kilometers across, always turning itself over.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299179685",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299179685_0x636_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299179685_0x636_sci.fit"
+      }
+    ],
+    "turn": 90,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 17,000 kilometers from Pluto, July 14, 2015, 11:36:06 UTC (archive label: 17,072 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299179685_0x636_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "the polygons average about 33 kilometers across; convection cells",
+        "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+      },
+      {
+        "text": "each pixel covers about 80 meters (distance times the camera's pixel angle)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299179685_0x636_sci.lbl"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

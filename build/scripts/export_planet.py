@@ -257,7 +257,9 @@ def build_frames(cfg, outdir):
         hues = lambda p: [color.RANKED[p](3)[1]]
     else:
         true = {"Red": "#ff0000", "Green": "#00ff00", "Violet": "#0000ff"}
-        presets = [{"id": "approximate-color", "name": "Approximate color", "colors": {i: true[l["label"]] for i, l in zip(ids, layers)}, "weights": dict(zip(ids, wts)), **base}]
+        first = src.get("first_look") or {"id": "approximate-color", "name": "Approximate color", "colors": true}   # filters that reach past visible light name their own first look
+        part = first.get("weights", {})
+        presets = [{"id": first["id"], "name": first["name"], "colors": {i: first["colors"][l["label"]] for i, l in zip(ids, layers)}, "weights": {i: round(w * part.get(l["label"], 1), 4) for i, l, w in zip(ids, layers, wts)}, **base}]
         hues = lambda p: color.RANKED[p](len(ids))
     for pname in PRESET_PALETTES:
         presets.append({"id": pname, "name": color.PALETTE_NAMES[pname], "colors": {i: color.hexof(c) for i, c in zip(ids, hues(pname))}, "weights": {i: fin.get("weight", 1) for i in ids}, **base})

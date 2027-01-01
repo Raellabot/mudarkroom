@@ -1,0 +1,81 @@
+{
+  "id": "hydra-new-horizons-299165695",
+  "name": "Hydra from New Horizons, July 14, 2015, 07:42 UTC",
+  "blurb": "Hydra, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Hydra is only about 48 pixels long, so it is shown 4 times larger here and looks soft.",
+  "type": "Moons",
+  "aliases": [
+    "Hydra",
+    "Pluto's moon",
+    "moon",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Hydra, seen from about 230,000 kilometers away, 4 hours before New Horizons came closest to Pluto on July 14, 2015. Hydra is about 51 kilometers long, coated in clean water ice.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299165695",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299165695_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299165695_0x630_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "crop": [
+      133,
+      39,
+      193,
+      99
+    ],
+    "upscale": 4,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 230,000 kilometers from Hydra, July 14, 2015, 07:42:56 UTC (archive label: 227,381 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299165695_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "Hydra is about 51 kilometers long (50.9 x 36.1 x 30.9 km), with water ice on its surface",
+        "source": "https://en.wikipedia.org/wiki/Hydra_(moon)"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

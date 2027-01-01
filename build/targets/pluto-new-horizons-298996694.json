@@ -1,0 +1,85 @@
+{
+  "id": "pluto-new-horizons-298996694",
+  "name": "Pluto from New Horizons, July 12, 2015, 08:46 UTC",
+  "blurb": "Pluto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Pluto is only about 189 pixels wide, so it is shown 3 times larger here and looks soft.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Pluto in full sunlight, seen from about 2.5 million kilometers away, 2 days before New Horizons came closest to Pluto on July 14, 2015. The pale heart is about 1,600 kilometers across, and its left half is a plain of frozen nitrogen.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0298996694",
+        "center_nm": 607.6,
+        "obs_id": "lor_0298996694_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150712_029899/lor_0298996694_0x630_sci.fit"
+      }
+    ],
+    "turn": 229.0,
+    "crop": [
+      -57,
+      -231,
+      159,
+      -15
+    ],
+    "upscale": 3,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "top_percentile": 99.9,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 2.5 million kilometers from Pluto, July 12, 2015, 08:46:15 UTC (archive label: 2,533,758 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150712_029899/lor_0298996694_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "the heart is about 1,600 kilometers across",
+        "source": "https://science.nasa.gov/photojournal/plutos-big-heart-in-color"
+      },
+      {
+        "text": "Sputnik Planitia is the heart's western lobe, mostly nitrogen ice",
+        "source": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

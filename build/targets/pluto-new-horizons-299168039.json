@@ -1,0 +1,78 @@
+{
+  "id": "pluto-new-horizons-299168039",
+  "name": "Djanggawul Fossae, Pluto from New Horizons, July 14, 2015, 08:22 UTC",
+  "blurb": "Pluto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Djanggawul Fossae Pluto",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Taken about 170,000 kilometers from Pluto's center, 3 hours before New Horizons came closest to Pluto on July 14, 2015. Each pixel covers about 850 meters. The long troughs of Djanggawul Fossae spread over about 585 kilometers of Pluto's north.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299168039",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299168039_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168039_0x630_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "sky": "body",
+    "reach": 40,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "top_percentile": 99.9,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 170,000 kilometers from Pluto, July 14, 2015, 08:22:00 UTC (archive label: 171,201 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168039_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "Djanggawul Fossae: 41 N, 84.31 E, 585 kilometers (USGS names table)",
+        "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+      },
+      {
+        "text": "each pixel covers about 850 meters (distance times the camera's pixel angle)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168039_0x630_sci.lbl"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

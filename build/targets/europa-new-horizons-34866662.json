@@ -1,0 +1,82 @@
+{
+  "id": "europa-new-horizons-34866662",
+  "name": "Europa from New Horizons, February 27, 2007, 07:19 UTC",
+  "blurb": "Europa, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Europa is only about 200 pixels wide, so it is shown 3 times larger here and looks soft. The brightest parts are overexposed in the original.",
+  "type": "Moons",
+  "aliases": [
+    "Europa",
+    "Jupiter's moon",
+    "moon",
+    "ice",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Europa mostly in sunlight, seen from about 3.1 million kilometers away, 22 hours before New Horizons came closest to Jupiter on February 28, 2007. Europa's ice is crossed by dark cracks, and there is strong evidence for a salty ocean underneath.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0034866662",
+        "center_nm": 607.6,
+        "obs_id": "lor_0034866662_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003486/lor_0034866662_0x630_sci.fit"
+      }
+    ],
+    "turn": 90.34,
+    "crop": [
+      -133,
+      -31,
+      95,
+      197
+    ],
+    "upscale": 3,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3.1 million kilometers from Europa, February 27, 2007, 07:19:04 UTC (archive label: 3,144,351 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003486/lor_0034866662_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "water-ice surface crisscrossed by dark, reddish-brown cracks; strong evidence for an ocean of liquid salty water beneath its icy crust",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

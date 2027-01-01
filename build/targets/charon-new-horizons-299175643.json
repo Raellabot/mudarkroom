@@ -1,0 +1,75 @@
+{
+  "id": "charon-new-horizons-299175643",
+  "name": "Charon's Great Chasms from New Horizons, July 14, 2015, 10:28 UTC",
+  "blurb": "Charon, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Charon",
+    "Pluto's moon",
+    "moon",
+    "Charon's Great Chasms",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Taken about 83,000 kilometers from Charon's center, 81 minutes before New Horizons came closest to Pluto on July 14, 2015. Each pixel covers about 410 meters. A belt of canyons crosses Charon for at least 1,800 kilometers. An ocean inside may have frozen, swelled and split the crust.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299175643",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299175643_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299175643_0x630_sci.fit"
+      }
+    ],
+    "turn": 270,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 83,000 kilometers from Charon, July 14, 2015, 10:28:44 UTC (archive label: 83,254 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299175643_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "a system of chasms at least 1,800 kilometers long and 7.5 kilometers deep; a subsurface ocean that froze and expanded",
+        "source": "https://www.jpl.nasa.gov/images/pia20467-plutos-hulk-like-moon-charon-a-possible-ancient-ocean"
+      },
+      {
+        "text": "each pixel covers about 410 meters (distance times the camera's pixel angle)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029917/lor_0299175643_0x630_sci.lbl"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

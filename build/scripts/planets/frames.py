@@ -1,5 +1,5 @@
 # Single spacecraft frames for the darkroom: downloads each named frame (FITS, PDS3, VICAR, a zipped PDS3 product, a day bundle, or a raw JPEG), takes off the dark sky, lines the layers up, crops around the body and returns linear channels.
-import io, re, tarfile, time, urllib.error, urllib.parse, urllib.request, zipfile
+import io, os, re, tarfile, time, urllib.error, urllib.parse, urllib.request, zipfile
 import numpy as np
 from PIL import Image
 from scipy import ndimage
@@ -9,7 +9,7 @@ HOSTS = ("sbnarchive.psi.edu", "opus.pds-rings.seti.org", "psa.esa.int", "data.d
 EDGE = 4
 
 
-def get(url, tries=4):
+def get(url, tries=3):
     if urllib.parse.urlparse(url).hostname not in HOSTS:
         raise ValueError("host not on the list: " + url)
     for i in range(tries):
@@ -228,6 +228,8 @@ def blemishes(chans, mask, limit=0.12):
 
 # Returns the layers' arrays, the body mask (None for a whole-frame view) and notes. src["view"] is "body" (crop around it with src["margin"]) or "frame" (keep the whole picture).
 def layers(src):
+    if src["view"] == "scene":
+        return scene(src)
     chans, notes = [], {"spikes": []}
     for fr in src["frames"]:
         x, bad = read(fr)
@@ -236,6 +238,141 @@ def layers(src):
         notes["spikes"].append(n)
         chans.append(x)
     return develop(chans, src, notes)
+
+
+# A frame from the local copy of the archive's originals (FRAMES_CACHE, one npz with the image and its quality flags), or from the archive itself. Rows are turned over when the label says the first one is the bottom.
+def original(frame):
+    path = os.path.join(os.environ.get("FRAMES_CACHE", ""), frame["cache"] + ".npz") if frame.get("cache") else ""
+    if os.environ.get("FRAMES_CACHE") and os.path.exists(path):
+        z = np.load(path)
+        a, flags = np.asarray(z["image"], np.float32), z["quality"]
+    else:
+        a = np.asarray(fits(get(frame["url"])), np.float32)
+        flags = np.zeros(a.shape, np.int32)
+    a = a[0] if a.ndim > 2 else a
+    bad = ~np.isfinite(a) | (np.abs(a) >= 1e30) | ((flags < 0) | (flags & 32 > 0) if flags.shape == a.shape else False)   # overexposed pixels (flag 16) keep their level
+    a = np.where(bad, 0, a) * float(frame.get("scale", 1))
+    return (a[::-1].copy(), bad[::-1].copy()) if frame.get("flip") else (a, bad)
+
+
+# Cosmic rays and hot pixels in a whole frame: spikes well above the pixels around them, with the local roughness measured in blocks.
+def despike(x, bad, spike, block=16):
+    x = x.copy()
+    ring = np.ones((3, 3), bool)
+    ring[1, 1] = False
+    med = ndimage.median_filter(x, footprint=ring)
+    if bad.any():
+        x[bad] = ndimage.median_filter(x, 5)[bad] if bad.mean() > 0.001 else med[bad]
+    off = np.abs(x - med)
+    h, w = x.shape[0] // block, x.shape[1] // block
+    rough = np.median(off[:h * block, :w * block].reshape(h, block, w, block).transpose(0, 2, 1, 3).reshape(h, w, -1), axis=-1)
+    rough = ndimage.zoom(ndimage.maximum_filter(rough, 3), (x.shape[0] / h, x.shape[1] / w), order=1, mode="nearest")
+    hot = off > spike * 1.4826 * rough + 0.03 * max(float(np.percentile(x, 99.5)), 0)
+    x[hot] = med[hot]
+    return x, int(hot.sum())
+
+
+# The light the camera adds around the picture: a level per column, per row and for the whole sky, taken from pixels away from everything bright.
+def sky_off(x, src):
+    s = ndimage.gaussian_filter(x, 1.5)
+    top = np.percentile(s, 99.7)
+    lit = s > np.median(s[s < 0.5 * top]) + src.get("mask", 0.04) * top if (s < 0.5 * top).any() else s > 0
+    near = ndimage.binary_dilation(ndimage.binary_opening(lit, iterations=2), iterations=int(src.get("reach", 40)))
+    if src.get("disc"):   # a body with a night side: its whole disc counts, not only the lit part
+        cx, cy, r = src["disc"]
+        yy, xx = np.ogrid[:x.shape[0], :x.shape[1]]
+        near |= (xx - cx) ** 2 + (yy - cy) ** 2 < (r * src.get("disc_reach", 1.15)) ** 2
+    sky = ~near
+    if sky.mean() < 0.02:
+        return x, 0.0
+    if src.get("stripes") and sky.mean() > 0.3:
+        for axis in (0, 1):
+            m = np.ma.median(np.ma.array(x, mask=~sky), axis=axis).filled(np.nan)
+            few = sky.sum(axis=axis) < 80
+            m[few] = np.nan
+            good = np.isfinite(m)
+            if good.sum() > 50:
+                m = np.interp(np.arange(m.size), np.where(good)[0], m[good])
+                x = x - (m[None, :] if axis == 0 else m[:, None])
+    level = float(np.median(x[sky]))
+    noise = 1.4826 * float(np.median(np.abs(x[sky] - level)))
+    return x - level - src.get("sky_sigma", 1.0) * noise, noise
+
+
+# Stray light inside the camera: a smooth glow measured around the thing in the picture and taken off.
+def glow_off(x, size, keep):
+    k = 8
+    h, w = x.shape[0] // k * k, x.shape[1] // k * k
+    small = np.median(x[:h, :w].reshape(h // k, k, w // k, k).transpose(0, 2, 1, 3).reshape(h // k, w // k, -1), axis=-1)
+    thick = ndimage.median_filter(small, size // k | 1)
+    ring = small - thick
+    mask = ndimage.binary_dilation(ring > keep * 1.4826 * np.median(np.abs(ring - np.median(ring))), iterations=2)
+    wt = (~mask).astype(np.float32)
+    back = ndimage.gaussian_filter(small * wt, size / k / 3, mode="nearest") / np.maximum(ndimage.gaussian_filter(wt, size / k / 3, mode="nearest"), 1e-3)
+    back = ndimage.zoom(back, (x.shape[0] / back.shape[0], x.shape[1] / back.shape[1]), order=1, mode="nearest")
+    return x - back
+
+
+# Frames shown as the camera framed them: sky level off, layers lined up, turned (degrees, counterclockwise) and cropped to src["crop"] (x0, y0, x1, y1 in the turned picture).
+def scene(src):
+    chans, notes = [], {"spikes": [], "noise": []}
+    for fr in src["frames"]:
+        x, bad = original(fr)
+        x0, y0, x1, y1 = fr.get("window") or src.get("window") or [0, 0, x.shape[1], x.shape[0]]
+        x, bad = x[y0:y1, x0:x1], bad[y0:y1, x0:x1]
+        x, n = despike(x, bad, src.get("spike", 8))
+        notes["spikes"].append(n)
+        noise = 0.0
+        if src.get("glow"):
+            x = glow_off(x, src["glow"], src.get("glow_keep", 3))
+        if src.get("sky") == "body":
+            x, noise = sky_off(x, src)
+        elif src.get("sky") == "low":
+            x = x - float(np.percentile(x, src.get("sky_percentile", 2)))
+        notes["noise"].append(round(noise, 3))
+        if src.get("bin", 1) > 1:
+            b = src["bin"]
+            h, w = x.shape[0] // b * b, x.shape[1] // b * b
+            x = x[:h, :w].reshape(h // b, b, w // b, b).mean((1, 3))
+        chans.append(x)
+    ref = src.get("reference", len(chans) // 2)
+    if len(chans) > 1:
+        notes["shifts"], notes["warp"] = [], []
+        for i, x in enumerate(chans):
+            if i != ref:
+                d = shift_to(chans[ref], x, src.get("search", 80))
+                notes["shifts"].append([round(float(v), 2) for v in d])
+                chans[i] = ndimage.shift(x, d, order=3, mode="constant", cval=0)
+        mask = body(np.maximum.reduce([c / max(np.percentile(c, 99.7), 1e-6) for c in chans]), src.get("mask", 0.04))
+        for i in range(len(chans)):
+            if i != ref and src.get("warp"):
+                for _ in range(3):
+                    chans[i], left = warp_to(chans[ref], chans[i], mask, tile=src["warp"], step=src["warp"] // 2, reach=src.get("warp_reach", 4))
+                notes["warp"].append(left)
+    turn, k = float(src.get("turn", 0)), int(src.get("upscale", 1))
+    if turn % 90 == 0:
+        chans = [np.rot90(x, int(turn // 90) % 4) for x in chans]
+        cx0, cy0, cx1, cy1 = src.get("crop", [0, 0, chans[0].shape[1], chans[0].shape[0]])
+        pad = max(0, -cx0, -cy0, cx1 - chans[0].shape[1], cy1 - chans[0].shape[0])
+        chans = [np.pad(x, pad)[cy0 + pad:cy1 + pad, cx0 + pad:cx1 + pad] for x in chans]
+        if k > 1:
+            chans = [ndimage.zoom(x, k, order=3, mode="nearest", grid_mode=True) for x in chans]
+    else:   # turned, cropped and enlarged in one step, so the picture is resampled once; the crop is measured from the frame's center
+        cx0, cy0, cx1, cy1 = src["crop"]
+        t = np.radians(turn)
+        yy, xx = np.mgrid[0:(cy1 - cy0) * k, 0:(cx1 - cx0) * k].astype(np.float64)
+        xx, yy = (xx + 0.5) / k + cx0, (yy + 0.5) / k + cy0
+        h, w = chans[0].shape
+        sx, sy = xx * np.cos(t) - yy * np.sin(t) + w / 2 - 0.5, xx * np.sin(t) + yy * np.cos(t) + h / 2 - 0.5
+        chans = [ndimage.map_coordinates(x, [sy, sx], order=3, mode="constant", cval=0) for x in chans]
+    chans = [np.clip(x, 0, None).astype(np.float32) for x in chans]
+    mask = None
+    if src.get("sky") in ("body", "low"):   # percentiles and the black point are measured over what is lit
+        s = ndimage.gaussian_filter(np.maximum.reduce([c / max(float(np.percentile(c, 99.7)), 1e-6) for c in chans]), 1.0 * k)
+        mask = s > src.get("lit", 0.03)
+        if mask.mean() < 0.002 or mask.mean() > 0.98:
+            mask = None
+    return chans, mask, notes
 
 
 def develop(chans, src, notes):

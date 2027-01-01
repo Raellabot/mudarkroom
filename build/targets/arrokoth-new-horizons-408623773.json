@@ -1,0 +1,82 @@
+{
+  "id": "arrokoth-new-horizons-408623773",
+  "name": "Arrokoth from New Horizons, January 1, 2019, 04:44 UTC",
+  "blurb": "Arrokoth, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Arrokoth is only about 170 pixels long, so it is shown 4 times larger here and looks soft.",
+  "type": "Kuiper belt objects",
+  "aliases": [
+    "Arrokoth",
+    "Ultima Thule",
+    "2014 MU69",
+    "Kuiper belt",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Arrokoth, seen from about 43,000 kilometers away, 49 minutes before New Horizons came closest to Arrokoth on January 1, 2019. Its two lobes came together gently, no faster than two cars in a fender-bender, close to the beginning of the solar system.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0408623773",
+        "center_nm": 607.6,
+        "obs_id": "lor_0408623773_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20190101_040862/lor_0408623773_0x630_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "crop": [
+      81,
+      519,
+      242,
+      680
+    ],
+    "upscale": 4,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 43,000 kilometers from Arrokoth, January 1, 2019, 04:44:15 UTC (archive label: 42,691 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHKELO_2001/data/20190101_040862/lor_0408623773_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Arrokoth on January 1, 2019 (05:33 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "the two lobes joined while colliding no faster than two cars in a fender-bender, as early as 99% of the way back to the formation of the solar system",
+        "source": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-mission-reveals-entirely-new-kind-of-world/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

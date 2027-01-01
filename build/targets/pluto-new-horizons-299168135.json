@@ -1,0 +1,83 @@
+{
+  "id": "pluto-new-horizons-299168135",
+  "name": "Al-Idrisi Montes and Elliot Crater, Pluto from New Horizons, July 14, 2015, 08:23 UTC",
+  "blurb": "Pluto, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Al-Idrisi Montes and Elliot Crater Pluto",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Taken about 170,000 kilometers from Pluto's center, 3 hours before New Horizons came closest to Pluto on July 14, 2015. Each pixel covers about 840 meters. These jumbled blocks are mountains, probably of water ice, standing at the shore of the nitrogen plain. Elliot, the sharp crater near the dark land, is about 96 kilometers across.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0299168135",
+        "center_nm": 607.6,
+        "obs_id": "lor_0299168135_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168135_0x630_sci.fit"
+      }
+    ],
+    "turn": 0,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 8,
+    "black": 1,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 170,000 kilometers from Pluto, July 14, 2015, 08:23:36 UTC (archive label: 169,883 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168135_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "isolated mountains by the nitrogen plains are probably also made of water ice",
+        "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+      },
+      {
+        "text": "al-Idrisi Montes: 33.99 N, 156.01 E, 383 km (USGS names table)",
+        "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+      },
+      {
+        "text": "Elliot: 12.04 N, 138.86 E, 96 kilometers across (USGS names table)",
+        "source": "https://fourmilab.ch/earthview/features/PLUTO_nomenclature.html"
+      },
+      {
+        "text": "each pixel covers about 840 meters (distance times the camera's pixel angle)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150714_029916/lor_0299168135_0x630_sci.lbl"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

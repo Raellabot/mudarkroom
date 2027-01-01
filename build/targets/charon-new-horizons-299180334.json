@@ -1,0 +1,85 @@
+{
+  "id": "charon-new-horizons-299180334",
+  "name": "Charon at High Resolution from New Horizons, July 14, 2015, 11:47 UTC",
+  "blurb": "Charon, seen by New Horizons' wide scanning camera, MVIC. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.69 µm.",
+  "type": "Moons",
+  "aliases": [
+    "Charon",
+    "Pluto's moon",
+    "moon",
+    "Charon at High Resolution",
+    "New Horizons",
+    "MVIC"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Charon half in night, seen from about 32,000 kilometers away, 3 minutes before New Horizons came closest to Pluto on July 14, 2015. A belt of canyons crosses Charon for at least 1,800 kilometers. An ocean inside may have frozen, swelled and split the crust.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "MVIC",
+    "view": "scene",
+    "arcsec_per_pixel": 4.085,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "mp1_0299180334",
+        "center_nm": 692.0,
+        "obs_id": "mp1_0299180334_0x530_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029918/mp1_0299180334_0x530_sci.fit",
+        "window": [
+          1400,
+          6300,
+          3760,
+          8200
+        ]
+      }
+    ],
+    "sky": "body",
+    "turn": 213.98,
+    "reach": 60,
+    "crop": [
+      -1050,
+      -750,
+      1250,
+      1150
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons MVIC images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "black": 1,
+    "stretch": 4,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 32,000 kilometers from Charon, July 14, 2015, 11:47:02 UTC (archive label: 31,533 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029918/mp1_0299180334_0x530_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "a system of chasms at least 1,800 kilometers long and 7.5 kilometers deep; a subsurface ocean that froze and expanded",
+        "source": "https://www.jpl.nasa.gov/images/pia20467-plutos-hulk-like-moon-charon-a-possible-ancient-ocean"
+      },
+      {
+        "text": "MVIC pivot wavelengths: blue 492, red 624, near infrared 861, methane 883, panchromatic 692 nm",
+        "source": "https://arxiv.org/pdf/1603.08940"
+      }
+    ]
+  }
+}

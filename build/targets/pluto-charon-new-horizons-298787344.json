@@ -1,0 +1,87 @@
+{
+  "id": "pluto-charon-new-horizons-298787344",
+  "name": "Pluto and Charon from New Horizons, July 9, 2015, 22:37 UTC",
+  "blurb": "Pluto and Charon, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. The frame is shown 2 times larger here, so both look soft.",
+  "type": "Moons",
+  "aliases": [
+    "Charon",
+    "Pluto's moon",
+    "moon",
+    "Pluto and Charon",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Pluto and its largest moon, Charon, in one frame, taken about 5.4 million kilometers from Charon, 5 days before New Horizons came closest to Pluto on July 14, 2015. Charon is about half the size of Pluto, and the two always keep the same faces turned toward each other.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0298787344",
+        "center_nm": 607.6,
+        "obs_id": "lor_0298787344_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150709_029878/lor_0298787344_0x630_sci.fit"
+      }
+    ],
+    "turn": 169.18,
+    "crop": [
+      -480,
+      -301,
+      184,
+      251
+    ],
+    "upscale": 2,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "lit": 0.02,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 5.4 million kilometers from Charon, July 9, 2015, 22:37:05 UTC (archive label: 5,409,990 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHPELO_2001/data/20150709_029878/lor_0298787344_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "Charon is about half the size of Pluto",
+        "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+      },
+      {
+        "text": "Pluto and Charon constantly face each other",
+        "source": "https://openstax.org/books/astronomy/pages/12-4-pluto-and-charon"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

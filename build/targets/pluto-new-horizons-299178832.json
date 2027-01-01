@@ -1,0 +1,86 @@
+{
+  "id": "pluto-new-horizons-299178832",
+  "name": "Pluto at High Resolution from New Horizons, July 14, 2015, 11:22 UTC",
+  "blurb": "Pluto, seen by New Horizons' wide scanning camera, MVIC. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.69 µm.",
+  "type": "Dwarf planets",
+  "aliases": [
+    "Pluto",
+    "dwarf planet",
+    "Kuiper belt",
+    "Pluto at High Resolution",
+    "New Horizons",
+    "MVIC"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Pluto mostly in sunlight, seen from about 25,000 kilometers away, 28 minutes before New Horizons came closest to Pluto on July 14, 2015. Pluto is about 2,377 kilometers across.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "MVIC",
+    "view": "scene",
+    "arcsec_per_pixel": 4.085,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "mp1_0299178832",
+        "center_nm": 692.0,
+        "obs_id": "mp1_0299178832_0x530_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mp1_0299178832_0x530_sci.fit",
+        "window": [
+          16,
+          4160,
+          5008,
+          9560
+        ]
+      }
+    ],
+    "sky": "body",
+    "turn": 216.12,
+    "reach": 60,
+    "crop": [
+      -2700,
+      -2850,
+      2700,
+      2550
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons MVIC images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "black": 1,
+    "stretch": 8,
+    "top_percentile": 99.9,
+    "white": 12
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 25,000 kilometers from Pluto, July 14, 2015, 11:22:00 UTC (archive label: 24,961 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxMV_xxxx/NHPEMV_2001/data/20150714_029917/mp1_0299178832_0x530_sci.lbl"
+      },
+      {
+        "text": "closest to Pluto on July 14, 2015 (11:49 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "equatorial diameter of about 2,377 kilometers",
+        "source": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+      },
+      {
+        "text": "MVIC pivot wavelengths: blue 492, red 624, near infrared 861, methane 883, panchromatic 692 nm",
+        "source": "https://arxiv.org/pdf/1603.08940"
+      }
+    ]
+  }
+}

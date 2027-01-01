@@ -1,0 +1,88 @@
+{
+  "id": "ganymede-new-horizons-34876394",
+  "name": "Ganymede from New Horizons, February 27, 2007, 10:01 UTC",
+  "blurb": "Ganymede, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Ganymede is only about 305 pixels wide, so it is shown 2 times larger here and looks soft.",
+  "type": "Moons",
+  "aliases": [
+    "Ganymede",
+    "Jupiter's moon",
+    "moon",
+    "largest moon",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Ganymede half in night, seen from about 3.5 million kilometers away, 20 hours before New Horizons came closest to Jupiter on February 28, 2007. Ganymede is the largest moon in the solar system, bigger than Mercury.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0034876394",
+        "center_nm": 607.6,
+        "obs_id": "lor_0034876394_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003487/lor_0034876394_0x630_sci.fit"
+      }
+    ],
+    "turn": 91.52,
+    "crop": [
+      -199,
+      -150,
+      144,
+      193
+    ],
+    "upscale": 2,
+    "sky": "body",
+    "stripes": true,
+    "reach": 25,
+    "disc": [
+      491.0,
+      484.3,
+      152.3
+    ],
+    "disc_reach": 1.1,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 4,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 20
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 3.5 million kilometers from Ganymede, February 27, 2007, 10:01:16 UTC (archive label: 3,480,806 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070227_003487/lor_0034876394_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "largest moon in our solar system, bigger than the planet Mercury and dwarf planet Pluto",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}

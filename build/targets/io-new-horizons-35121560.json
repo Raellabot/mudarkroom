@@ -1,0 +1,94 @@
+{
+  "id": "io-new-horizons-35121560",
+  "name": "Io and a Volcanic Plume from New Horizons, March 2, 2007, 06:07 UTC",
+  "blurb": "Io, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm. In the original frame Io is only about 163 pixels wide, so it is shown 4 times larger here and looks soft.",
+  "type": "Moons",
+  "aliases": [
+    "Io",
+    "Jupiter's moon",
+    "moon",
+    "volcanoes",
+    "Io and a Volcanic Plume",
+    "New Horizons",
+    "LORRI"
+  ],
+  "missions": [
+    "New Horizons"
+  ],
+  "story": "Io as a crescent, seen from about 4.5 million kilometers away, 2 days after New Horizons came closest to Jupiter on February 28, 2007. A volcano's plume rises over the edge at the top. It belongs to Tvashtar, which New Horizons caught throwing material about 290 kilometers high.",
+  "source": {
+    "kind": "frames",
+    "mission": "New Horizons",
+    "instrument": "LORRI",
+    "view": "scene",
+    "arcsec_per_pixel": 1.024,
+    "spike": 8,
+    "frames": [
+      {
+        "name": "Panchromatic",
+        "format": "fits",
+        "flip": true,
+        "cache": "lor_0035121560",
+        "center_nm": 607.6,
+        "obs_id": "lor_0035121560_0x630_sci",
+        "url": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070302_003512/lor_0035121560_0x630_sci.fit"
+      }
+    ],
+    "turn": 0.82,
+    "crop": [
+      -147,
+      -124,
+      64,
+      88
+    ],
+    "upscale": 4,
+    "sky": "body",
+    "stripes": true,
+    "reach": 70,
+    "disc": [
+      470.5,
+      493.5,
+      81.3
+    ],
+    "disc_reach": 1.35,
+    "lit": 0.004,
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (New Horizons). Developed by RRR + Claude. Not made or endorsed by NASA, APL or SwRI.",
+    "sources": [
+      {
+        "name": "New Horizons LORRI images, PDS Ring-Moon Systems Node (SETI Institute)",
+        "url": "https://opus.pds-rings.seti.org/opus/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 1,
+    "black": 1,
+    "top_percentile": 99.7,
+    "white": 38
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "about 4.5 million kilometers from Io, March 2, 2007, 06:07:22 UTC (archive label: 4,511,163 km to the center)",
+        "source": "https://opus.pds-rings.seti.org/holdings/volumes/NHxxLO_xxxx/NHJULO_2001/data/20070302_003512/lor_0035121560_0x630_sci.lbl"
+      },
+      {
+        "text": "closest to Jupiter on February 28, 2007 (05:43 UTC)",
+        "source": "https://en.wikipedia.org/wiki/Timeline_of_New_Horizons"
+      },
+      {
+        "text": "a plume 290 kilometers high from the volcano Tvashtar, seen by LORRI on February 28, 2007; smaller plumes from Prometheus and Masubi",
+        "source": "https://science.nasa.gov/photojournal/tvashtars-plume/"
+      },
+      {
+        "text": "most volcanically active world in the solar system",
+        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      },
+      {
+        "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",
+        "source": "https://www.arxiv.org/pdf/0709.4278"
+      }
+    ]
+  }
+}
