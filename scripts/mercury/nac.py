@@ -26,7 +26,7 @@ if __name__=="__main__":
     x=((np.arange(n)+.5-n/2)*KM/k0+n0/2-.5); REF=map_coordinates(np.nan_to_num(z["749"]),np.meshgrid(x,x,indexing="ij"),order=1,output=np.float32); G=G.astype(np.float64)
     A=np.zeros(ok.shape,np.float32); W=np.zeros(ok.shape,np.float32)
     import concurrent.futures as cf
-    with cf.ProcessPoolExecutor(4,mp_context=mp.get_context("fork")) as p:
+    with cf.ProcessPoolExecutor(4,mp_context=mp.get_context("fork"),initializer=geo.furnish) as p:
         for o in p.map(one,load(SEQ)):
             if not o: continue
             b,v,w,i=o; print(*i,flush=True)

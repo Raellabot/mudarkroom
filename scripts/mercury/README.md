@@ -7,6 +7,7 @@ Builds Mercury pictures from MESSENGER data (PDS Imaging Node), one layer per fi
 - `full.py`: nine pointings by eleven filters into one planet. `one.py`: a single pointing. `nac.py`: a sharper gray layer.
 - `glow.py`: takes the camera's stray light off the night side. `tie.py`: evens out broad color drifts against the orbital map (about half a percent).
 - `maps.py`, `globe.py`, `caloris.py`: globes and regions from the color map tiles.
+- `pole.py`: smooths the ragged edge of a globe at the poles.
 - `regional.py`: turns a regional mosaic upright and crops it to the ground every filter saw.
 - `present.py`, `finish.py`: pictures as the darkroom page draws them, plus black-point strips.
 

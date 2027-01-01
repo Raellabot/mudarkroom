@@ -5,8 +5,8 @@ from mos import grid
 OUT="/mnt/project-files/cosmic-darkroom/mercury-mosaics/"; R,G,B=(1,0,0),(0,1,0),(0,0,1)
 S={ # name: stack, title, saturation, black
  "mercury-flyby-1":("m1t.npz","Mercury from MESSENGER, January 14, 2008",2.5),"mercury-flyby-2":("m2t.npz","Mercury from MESSENGER, October 6, 2008",2.5),
- "mercury-globe-caloris-side":("H150.npz","Mercury color globe, Caloris side",2.0),"mercury-globe-kuiper-side":("H330.npz","Mercury color globe, Kuiper side",2.0),
- "mercury-globe-60-east":("H60.npz","Mercury color globe, centered on 60 degrees east",2.0),"mercury-globe-240-east":("H240.npz","Mercury color globe, centered on 240 degrees east",2.0),
+ "mercury-globe-caloris-side":("P150.npz","Mercury color globe, Caloris side",2.0),"mercury-globe-kuiper-side":("P330.npz","Mercury color globe, Kuiper side",2.0),
+ "mercury-globe-60-east":("P60.npz","Mercury color globe, centered on 60 degrees east",2.0),"mercury-globe-240-east":("P240.npz","Mercury color globe, centered on 240 degrees east",2.0),
  "caloris-basin":("cal3.npz","Caloris basin, Mercury",1.8),"kuiper-crater":("rtm/MDIS_RTM_W08_000525_0708128_1_crop.npz","Kuiper crater, Mercury",1.8),
  "bartok-crater":("rtm/MDIS_RTM_W11_006647_4134437_1_crop.npz","Bartók crater, Mercury",1.8),"picasso-crater":("rtm/MDIS_RTM_W11_006350_4480580_1_crop.npz","Picasso crater, Mercury",1.8),"degas-crater":("rtm/MDIS_RTM_W08_005749_5002822_1_crop.npz","Degas crater, Mercury",1.8)}
 os.makedirs(OUT+"black-point-strips",exist_ok=True); os.makedirs(OUT+"near-to-eye",exist_ok=True)
