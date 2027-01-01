@@ -1,20 +1,23 @@
 {
   "id": "io-new-horizons-31303982",
-  "name": "Io from New Horizons, January 17, 2007, 01:41 UTC",
-  "blurb": "Io, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
-  "type": "Moons",
+  "name": "Jupiter, Io and Ganymede from New Horizons, January 17, 2007, 01:41 UTC",
+  "blurb": "Jupiter with Io and Ganymede, seen by New Horizons' long-range camera, LORRI. One picture with no color filter, so it is black and white: visible light and a little beyond, centered at 0.61 µm.",
+  "type": "Planets",
   "aliases": [
     "Io",
     "Jupiter's moon",
     "moon",
     "volcanoes",
+    "Jupiter",
+    "Ganymede",
+    "Jupiter Io and Ganymede",
     "New Horizons",
     "LORRI"
   ],
   "missions": [
     "New Horizons"
   ],
-  "story": "Io in full sunlight, seen from about 68 million kilometers away, 42 days before New Horizons came closest to Jupiter on February 28, 2007. Io is the bright dot beside Jupiter, Ganymede the larger one at upper right, and a moon's small round shadow sits on Jupiter's clouds. Io is the most volcanically active world in the solar system, and it keeps repainting itself.",
+  "story": "Jupiter and two of its moons, taken about 68 million kilometers from Io, 42 days before New Horizons came closest to Jupiter on February 28, 2007. Io is the bright dot beside Jupiter, Ganymede the larger one at upper right, and a moon's small round shadow sits on Jupiter's clouds. Jupiter turns once in under ten hours, so the face it shows keeps changing.",
   "source": {
     "kind": "frames",
     "mission": "New Horizons",
@@ -67,8 +70,8 @@
         "source": "https://opus.pds-rings.seti.org/opus/api/metadata/nh-lorri-lor_0031303982.json"
       },
       {
-        "text": "most volcanically active world in the solar system",
-        "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+        "text": "one day on Jupiter takes 9.9 hours",
+        "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
       },
       {
         "text": "LORRI: panchromatic, about 350 to 850 nm, pivot wavelength 607.6 nm",

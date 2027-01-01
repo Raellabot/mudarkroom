@@ -26,7 +26,8 @@ put(range(17, 21), "A Quarter of Jupiter", "jupiter-day")
 put([21, 22], "Jupiter's Little Red Spot", "little-red-spot")
 put(range(23, 28), "Jupiter's Clouds", "jupiter-size")
 put([133, 134, 135], "Pluto's Northern Edge", "pluto-size")
-put([136, 142, 146, 147], "Sputnik Planitia on Pluto", "sputnik")
+put([142], "Sputnik Planitia on Pluto", "sputnik")
+put([136, 146, 147], "The Eastern Shore of Sputnik Planitia, Pluto", "sputnik")
 put([137], "The North Shore of Sputnik Planitia, Pluto", "sputnik")
 put([148], "Ice Flowing into Sputnik Planitia, Pluto", "flow")
 put([138], "Burney Crater and Voyager Terra, Pluto", "burney")
@@ -46,8 +47,9 @@ put([154, 166], "Hillary Montes, Pluto", "hillary")
 put([155, 163, 164, 165], "The Western Shore of Sputnik Planitia, Pluto", "belton-east")
 put([156, 161, 162, 159, 160], "Pluto's Cratered Uplands", "uplands")
 put([168], "Sunset on Pluto", "pluto-day")
-put([169, 170, 171], "Pluto's High Northern Plains", "pluto-far")
-put([172, 173, 174, 175, 192, 193, 194], "Inside and Around Burney Crater, Pluto", "burney")
+put([169, 170, 171], "Pluto's Northern Lands", "pluto-far")
+put([172], "Near Burney Crater, Pluto", "burney")
+put([173, 174, 175, 192, 193, 194], "Inside and Around Burney Crater, Pluto", "burney")
 put([191], "Pluto's Horizon", "pluto-far")
 put([176, 177, 195], "Between Burney Crater and al-Idrisi Montes, Pluto", "uplands")
 put([218, 219], "Low Sun on Pluto", "pluto-day")
@@ -109,6 +111,8 @@ def describe(i, r, kind, src, facts):
         title, keys = "Pluto's Backlit Haze", ("haze",) if i % 2 else ("haze-layers",)
     if 43 <= i <= 55:
         title, keys = ("Io and a Volcanic Plume", ("plume",))
+    if i == 28:
+        title, keys = "Jupiter, Io and Ganymede", ("jupiter-day",)
     if i in (61, 62):
         title = "Europa Beside Jupiter"
     if i in (320, 326):
@@ -127,8 +131,10 @@ def describe(i, r, kind, src, facts):
         lead = f"The Sun is behind Pluto, and the haze in its thin air glows as a ring. The camera was looking back from {dist}, {when(system, t)}."
     elif 43 <= i <= 55:
         lead = f"Io{light(r['phase'])}, seen from {dist.replace(' from Io', ' away')}, {when(system, t)}. A volcano's plume rises over the edge at the top."
+    elif i == 28:
+        lead = f"Jupiter and two of its moons, taken {dist}, {when(system, t)}."
     elif body == "Jupiter Rings":
-        lead = f"Jupiter's rings, seen from {dist}, {when(system, t)}."
+        lead = f"Jupiter's rings, seen from {dist.replace(' from Jupiter', ' away')}, {when(system, t)}."
     elif i in VIEW:
         lead = f"Taken {dist}{chr(39)}s center, {when(system, t)}."
         lead = lead.replace(f"from {about}'s center's center", f"from {about}'s center")
@@ -152,7 +158,7 @@ def describe(i, r, kind, src, facts):
         claims.append({"text": f"each pixel covers about {scale} (distance times the camera's pixel angle)", "source": r["url"][:-4] + ".lbl"})
     instrument = src["instrument"]
     camera = "long-range camera, LORRI" if instrument == "LORRI" else "wide scanning camera, MVIC"
-    subject = {"Pluto and Charon": "Pluto and Charon", "Pluto's Backlit Haze": "Pluto from its night side"}.get(title, what)
+    subject = {"Pluto and Charon": "Pluto and Charon", "Jupiter, Io and Ganymede": "Jupiter with Io and Ganymede", "Pluto's Backlit Haze": "Pluto from its night side"}.get(title, what)
     if len(src["frames"]) == 4:
         blurb = f"{subject}, seen by New Horizons' {camera}, in one scan through four filters: blue, red, near infrared and a narrow methane band, centered from 0.49 to 0.88 µm. In the first look the near infrared is shown as red, red as green and blue as blue, so the colors are real differences, stronger than the eye would see."
         claims.append(MVIC_FACT)
@@ -174,6 +180,8 @@ def describe(i, r, kind, src, facts):
         blurb += " Light scattered inside the camera has been dimmed, and some faint arcs of it remain."
     if i in (35, 43, 44, 51, 52, 59, 63, 64):
         blurb += " The brightest parts are overexposed in the original."
+    if i in (316, 320, 326):
+        blurb += " The camera built it up line by line as it swept across, so the disk is a little out of round."
     if i in (220,):
         blurb += " The faint curved marks at left are light scattered inside the camera."
     return title, blurb, " ".join(story), claims, t
@@ -251,23 +259,28 @@ def scan_of(i, T):
 
 def main(frames, plan, facts, outdir, batchdir, review):
     T, P, F = json.load(open(frames)), {int(k): v for k, v in json.load(open(plan)).items()}, json.load(open(facts))
-    rows, names = [], set()
+    rows, names, made, minute = [], set(), {}, {}
+    for i, r in enumerate(T):
+        if i not in SKIP:
+            src, fin = scan_of(i, T) if i >= 312 else source_of(i, r, P[i])
+            made[i] = src, fin, describe(i, r, P[i]["kind"], src, F)
+            key = made[i][2][0], r["time"][:16]
+            minute[key] = minute.get(key, 0) + 1
     for i, r in enumerate(T):
         if i in SKIP:
             continue
-        src, fin = scan_of(i, T) if i >= 312 else source_of(i, r, P[i])
-        title, blurb, story, claims, t = describe(i, r, P[i]["kind"], src, F)
+        src, fin, (title, blurb, story, claims, t) = made[i]
         slug = {"Pluto and Charon": "pluto-charon"}.get(title, r["shows"].lower().replace(" ", "-"))
         slug += "-color" if i in COLOR else ""
         tid = "pluto-new-horizons" if i == LIVE else f"{slug}-new-horizons-{int(r['frame'].split('_')[1])}"
         name = f"{title} from New Horizons, {t:%B} {t.day}, {t.year}, {t:%H:%M} UTC"
-        if name in names:
+        if minute[title, r["time"][:16]] > 1:   # several in one minute: all of them get the seconds
             name = name.replace(f"{t:%H:%M} UTC", f"{t:%H:%M:%S} UTC")
         assert name not in names, name
         names.add(name)
         src.update(credit=CREDIT, sources=[{"name": ARCHIVE[src["instrument"]], "url": "https://opus.pds-rings.seti.org/opus/"}])
         words = [w for w in title.replace(",", "").split(" from ")[0:1]]
-        cfg = {"id": tid, "name": name, "blurb": blurb, "type": TYPES.get(r["shows"], "Moons"), "aliases": list(dict.fromkeys(ALIAS[r["shows"]] + (["Charon"] if "Charon" in title else []) + words + ["New Horizons", src["instrument"]])),
+        cfg = {"id": tid, "name": name, "blurb": blurb, "type": "Planets" if i == 28 else TYPES.get(r["shows"], "Moons"), "aliases": list(dict.fromkeys(ALIAS[r["shows"]] + (["Jupiter", "Ganymede"] if i == 28 else []) + (["Charon"] if "Charon" in title else []) + words + ["New Horizons", src["instrument"]])),
                "missions": ["New Horizons"], "story": story, "source": src, "finish": fin, "facts": {"checked": CHECKED, "claims": claims}}
         status = "live" if i == LIVE else "out" if i in OUT else "repeat" if i in REPEAT else "new"
         rows.append({"n": i, "id": tid, "name": name, "status": status, "lead": REPEAT.get(i), "note": OUT.get(i) or WEAK.get(i, ""), "body": r["shows"], "frames": [T[j]["frame"] for j in COLOR.get(i, [i])]})
