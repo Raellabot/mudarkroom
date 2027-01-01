@@ -1,0 +1,124 @@
+name: Build Mercury subjects
+
+# Run by hand: builds the Mercury subjects of a batch file from the finished mosaics kept in the mercury-layers release (or, the first time, on the mercury-layers branch), several to a job, and keeps the finished files as assets of a stockpile release. Nothing is uploaded to the page.
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Batch file in the repo, one target id per line"
+        default: "build/batches/mercury-1.txt"
+      release:
+        description: "Release tag that holds the built files (made if missing)"
+        default: "stock-mercury"
+      only:
+        description: "Target ids to build instead of the whole batch, separated by spaces"
+        default: ""
+      max_side:
+        description: "Longest side of the largest exported layer, in pixels"
+        default: "3600"
+      shards:
+        description: "How many jobs share the batch"
+        default: "10"
+
+concurrency:
+  group: mercury-build-${{ inputs.release }}-${{ inputs.batch }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    env:
+      BATCH: ${{ inputs.batch }}
+      GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
+      RELEASE: ${{ inputs.release }}
+      SHARDS: ${{ inputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the release if it is missing
+        run: |
+          echo "$RELEASE" | grep -Eq '^stock-[a-z0-9-]+$' || { echo "release tag must look like stock-batch-9"; exit 1; }
+          gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "$RELEASE" --notes "Built darkroom subjects waiting to go live (not uploaded yet)."
+      - name: Copy the mosaics from the branch to the release, if they are not there yet
+        run: |
+          gh release view mercury-layers >/dev/null 2>&1 || gh release create mercury-layers --title mercury-layers --notes "Mercury mosaics from MESSENGER with every filter apart, for the subject builder. Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington."
+          have=$(gh release view mercury-layers --json assets --jq '.assets[].name')
+          git fetch -q --depth 1 origin mercury-layers || { echo "no branch, using the release"; exit 0; }
+          git archive FETCH_HEAD | tar -x -C /tmp
+          for f in /tmp/mercury-layers/*.npz; do
+            echo "$have" | grep -qx "$(basename "$f")" && continue
+            for try in 1 2 3; do gh release upload mercury-layers "$f" --clobber && break; [ "$try" = 3 ] && exit 1; sleep 10; done
+          done
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          ids = os.environ["ONLY"].split() or [l.strip() for l in open(os.environ["BATCH"]) if l.strip() and not l.startswith("#")]
+          for t in ids:
+              assert re.fullmatch(r"[a-z0-9-]+", t), "bad target id: " + t
+              assert os.path.isfile(f"build/targets/{t}.json"), "no build/targets/" + t + ".json"
+          n = min(int(os.environ["SHARDS"]), len(ids))
+          print("matrix=" + json.dumps({"include": [{"shard": k + 1, "targets": " ".join(ids[k::n])} for k in range(n)]}))
+          PY
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    name: build ${{ matrix.shard }}
+    env:
+      EXPORT_SIDE: ${{ inputs.max_side }}
+      FRAMES_CACHE: /tmp/originals
+      GH_TOKEN: ${{ github.token }}
+      RELEASE: ${{ inputs.release }}
+      TARGETS: ${{ matrix.targets }}
+    defaults:
+      run:
+        working-directory: build
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install astropy jsonschema numpy pillow scipy
+      - name: Get the mosaics
+        run: |
+          mkdir -p "$FRAMES_CACHE"
+          for T in $TARGETS; do
+            for try in 1 2 3; do gh release download mercury-layers --pattern "$T.npz" --dir "$FRAMES_CACHE" --clobber && break; [ "$try" = 3 ] && exit 1; sleep 20; done
+          done
+          ls -l "$FRAMES_CACHE"
+      - name: Build, check and keep each subject
+        run: |
+          bad=""
+          one() {
+            set -eo pipefail
+            T="$1"; out="/tmp/out/$T"; mkdir -p "$out" "/tmp/b/$T" "/tmp/c/$T"
+            python3 scripts/check_target.py "targets/$T.json"
+            python3 -u scripts/export_planet.py "targets/$T.json" "$out" 2>&1 | tee "/tmp/c/$T/run.log"
+            python3 -c "import json, jsonschema, sys; jsonschema.validate(json.load(open(sys.argv[1])), json.load(open('schema/manifest.schema.json')))" "$out/$T/manifest.json"
+            python3 scripts/check_text.py --strict --manifest "$out/$T/manifest.json" "targets/$T.json"
+            cp -r "$out/$T/." "/tmp/b/$T/"; rm -rf "/tmp/b/$T/check"
+            cp "targets/$T.json" "/tmp/b/$T/target.json"
+            cp -r "$out/$T/check/." "/tmp/c/$T/"
+            tar -C /tmp/b -cf "/tmp/$T.tar" "$T"
+            tar -C /tmp/c -cf "/tmp/$T-check.tar" "$T"
+            for try in 1 2 3; do gh release upload "$RELEASE" "/tmp/$T.tar" "/tmp/$T-check.tar" --clobber && break; [ "$try" = 3 ] && exit 1; sleep 10; done
+            rm -rf "$out" "/tmp/b/$T" "/tmp/c/$T" "/tmp/$T.tar" "/tmp/$T-check.tar"
+          }
+          set +e
+          for T in $TARGETS; do
+            echo "::group::$T"
+            ( one "$T" ); [ $? = 0 ] || bad="$bad $T"
+            echo "::endgroup::"
+          done
+          [ -z "$bad" ] || { echo "not built:$bad"; exit 1; }

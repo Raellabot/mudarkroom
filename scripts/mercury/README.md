@@ -10,5 +10,6 @@ Builds Mercury pictures from MESSENGER data (PDS Imaging Node), one layer per fi
 - `pole.py`: smooths the ragged edge of a globe at the poles.
 - `regional.py`: turns a regional mosaic upright and crops it to the ground every filter saw.
 - `present.py`, `finish.py`: pictures as the darkroom page draws them, plus black-point strips.
+- `stacks.py`, `targets.py`: pack the finished mosaics for the subject builder and write the ten subjects' target files. `.github/workflows/mercury-build.yml` builds them.
 
 Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington.

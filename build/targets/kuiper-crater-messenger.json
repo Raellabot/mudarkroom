@@ -1,0 +1,130 @@
+{
+  "id": "kuiper-crater-messenger",
+  "name": "Kuiper crater, Mercury",
+  "blurb": "A close look from MESSENGER's wide-angle camera, September 2, 2011. Eight color filters, each its own layer, from violet to near-infrared, 0.43 to 1.00 µm. First look: infrared (996 nm) as red, near-infrared (749 nm) as green and violet (433 nm) as blue, with the color turned up a lot. To your eyes Mercury would look gray-brown. The picture is turned to fill the frame: north is toward the upper right, about 18 degrees from straight up.",
+  "type": "Planets",
+  "aliases": [
+    "Mercury",
+    "MESSENGER",
+    "MDIS",
+    "Kuiper",
+    "rayed crater"
+  ],
+  "missions": [
+    "MESSENGER"
+  ],
+  "story": "Kuiper is a bright, fairly young crater, 62 kilometers across. The blanket of rock it threw out looks redder than the land around it, perhaps because the impact dug up a different rock from below. Bright rays spread from it in all directions. It is named for the astronomer Gerard Kuiper, who worked on the Mariner 10 mission.",
+  "source": {
+    "kind": "frames",
+    "mission": "MESSENGER",
+    "instrument": "MDIS WAC",
+    "view": "stack",
+    "cache": "kuiper-crater-messenger",
+    "arcsec_per_pixel": 1.0,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "433 nm": "#0000ff",
+        "480 nm": "#0080ff",
+        "559 nm": "#80ff00",
+        "629 nm": "#80ff00",
+        "749 nm": "#00ff00",
+        "828 nm": "#ff8000",
+        "899 nm": "#ff8000",
+        "996 nm": "#ff0000"
+      },
+      "weights": {
+        "433 nm": 1,
+        "480 nm": 0,
+        "559 nm": 0,
+        "629 nm": 0,
+        "749 nm": 1,
+        "828 nm": 0,
+        "899 nm": 0,
+        "996 nm": 1
+      }
+    },
+    "frames": [
+      {
+        "name": "433 nm",
+        "center_nm": 433,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "480 nm",
+        "center_nm": 480,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "559 nm",
+        "center_nm": 559,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "629 nm",
+        "center_nm": 629,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "749 nm",
+        "center_nm": 749,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "828 nm",
+        "center_nm": 828,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "899 nm",
+        "center_nm": 899,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      },
+      {
+        "name": "996 nm",
+        "center_nm": 996,
+        "obs_id": "MDIS_RTM_W08_000525_0708128_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W08/2011_245/MDIS_RTM_W08_000525_0708128_1.LBL"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington (MESSENGER). Developed by RRR + Claude. Not made or endorsed by NASA, APL or Carnegie.",
+    "sources": [
+      {
+        "name": "MESSENGER MDIS regional targeted mosaics (RTM), PDS Imaging Node",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 60,
+    "saturation": 1.8,
+    "even": true
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "Kuiper: 62 kilometers; bright rays, a relatively young crater; redder ejecta, maybe a different material from depth; acquired September 2, 2011",
+        "source": "https://science.nasa.gov/photojournal/color-close-up-of-kuiper/"
+      },
+      {
+        "text": "named for Gerard Kuiper, a member of the Mariner 10 team",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA11355"
+      },
+      {
+        "text": "infrared, near-infrared and violet pictures shown as red, green and blue; an eye sees about 400 to 700 nm",
+        "source": "https://science.nasa.gov/photojournal/mercury-shows-its-true-colors/"
+      }
+    ]
+  }
+}

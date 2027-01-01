@@ -232,6 +232,8 @@ def blemishes(chans, mask, limit=0.12):
 def layers(src):
     if src["view"] == "scene":
         return scene(src)
+    if src["view"] == "stack":
+        return stack(src)
     chans, notes = [], {"spikes": []}
     for fr in src["frames"]:
         x, bad = read(fr)
@@ -240,6 +242,16 @@ def layers(src):
         notes["spikes"].append(n)
         chans.append(x)
     return develop(chans, src, notes)
+
+
+# A finished mosaic with its filters already lined up (FRAMES_CACHE/<cache>.npz, packed by scripts/mercury/stacks.py), with the part that holds picture.
+def stack(src):
+    z = np.load(os.path.join(os.environ["FRAMES_CACHE"], src["cache"] + ".npz"))
+    def unpack(k):
+        d = z[k]
+        return np.cumsum((d[0].astype(np.uint16) << 8) | d[1], axis=1, dtype=np.uint16).astype(np.float32) * float(z["step"])
+    chans = [unpack("nm" + str(f["center_nm"])) for f in src["frames"]]
+    return chans, z["ok"], {"km_per_pixel": float(z["km"])}
 
 
 # A frame from the local copy of the archive's originals (FRAMES_CACHE, one npz with the image and its quality flags), or from the archive itself. Rows are turned over when the label says the first one is the bottom.

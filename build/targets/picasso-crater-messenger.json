@@ -1,0 +1,155 @@
+{
+  "id": "picasso-crater-messenger",
+  "name": "Picasso crater, Mercury",
+  "blurb": "A close look from MESSENGER's wide-angle camera, July 21, 2013. Eleven color filters, each its own layer, from violet to near-infrared, 0.43 to 1.01 µm. First look: infrared (996 nm) as red, near-infrared (749 nm) as green and violet (433 nm) as blue, with the color turned up a lot. To your eyes Mercury would look gray-brown. The picture is turned to fill the frame: north is toward the upper right, about 36 degrees from straight up.",
+  "type": "Planets",
+  "aliases": [
+    "Mercury",
+    "MESSENGER",
+    "MDIS",
+    "Picasso",
+    "volcanic pit",
+    "vent"
+  ],
+  "missions": [
+    "MESSENGER"
+  ],
+  "story": "Picasso is 133 kilometers across. The bright curved trench in its floor is a pit that may have formed when magma drained away underground and the surface fell in. MESSENGER's scientists also list it as an explosive volcanic vent. The dark blue patch below and to the right is rock that reflects unusually little light.",
+  "source": {
+    "kind": "frames",
+    "mission": "MESSENGER",
+    "instrument": "MDIS WAC",
+    "view": "stack",
+    "cache": "picasso-crater-messenger",
+    "arcsec_per_pixel": 1.0,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "433 nm": "#0000ff",
+        "480 nm": "#0080ff",
+        "559 nm": "#80ff00",
+        "629 nm": "#80ff00",
+        "699 nm": "#80ff00",
+        "749 nm": "#00ff00",
+        "828 nm": "#ff8000",
+        "899 nm": "#ff8000",
+        "947 nm": "#ff8000",
+        "996 nm": "#ff0000",
+        "1013 nm": "#ff8000"
+      },
+      "weights": {
+        "433 nm": 1,
+        "480 nm": 0,
+        "559 nm": 0,
+        "629 nm": 0,
+        "699 nm": 0,
+        "749 nm": 1,
+        "828 nm": 0,
+        "899 nm": 0,
+        "947 nm": 0,
+        "996 nm": 1,
+        "1013 nm": 0
+      }
+    },
+    "frames": [
+      {
+        "name": "433 nm",
+        "center_nm": 433,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "480 nm",
+        "center_nm": 480,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "559 nm",
+        "center_nm": 559,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "629 nm",
+        "center_nm": 629,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "699 nm",
+        "center_nm": 699,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "749 nm",
+        "center_nm": 749,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "828 nm",
+        "center_nm": 828,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "899 nm",
+        "center_nm": 899,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "947 nm",
+        "center_nm": 947,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "996 nm",
+        "center_nm": 996,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      },
+      {
+        "name": "1013 nm",
+        "center_nm": 1013,
+        "obs_id": "MDIS_RTM_W11_006350_4480580_1",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/RTM/MDIS_RTM_W11/2013_202/MDIS_RTM_W11_006350_4480580_1.LBL"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington (MESSENGER). Developed by RRR + Claude. Not made or endorsed by NASA, APL or Carnegie.",
+    "sources": [
+      {
+        "name": "MESSENGER MDIS regional targeted mosaics (RTM), PDS Imaging Node",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_8001/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 60,
+    "saturation": 1.8,
+    "even": true
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "Picasso: 133 kilometers; a large arc-shaped pit on the eastern side of its floor, postulated to have formed when magma subsided or drained and the surface collapsed",
+        "source": "https://science.nasa.gov/photojournal/pits-picasso-and-mercurys-history/"
+      },
+      {
+        "text": "Picasso's arc-shaped pit shown as an example of explosive volcanic vents, next to a patch of low-reflectance material",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA17373"
+      },
+      {
+        "text": "infrared, near-infrared and violet pictures shown as red, green and blue; an eye sees about 400 to 700 nm",
+        "source": "https://science.nasa.gov/photojournal/mercury-shows-its-true-colors/"
+      }
+    ]
+  }
+}

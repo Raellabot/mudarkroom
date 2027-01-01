@@ -1,0 +1,147 @@
+{
+  "id": "mercury-globe-330-east-messenger",
+  "name": "Mercury color globe, Kuiper side",
+  "blurb": "Made from MESSENGER's color map of the whole planet, so it is a view no camera took: the sunlight is evened out and there is no night side. Eight color filters, each its own layer, from violet to near-infrared, 0.43 to 1.00 µm. First look: infrared (996 nm) as red, near-infrared (749 nm) as green and violet (433 nm) as blue, with the color turned up a lot. To your eyes Mercury would look gray-brown. Small gaps near the poles and along their edge were smoothed over.",
+  "type": "Planets",
+  "aliases": [
+    "Mercury",
+    "MESSENGER",
+    "MDIS",
+    "Kuiper crater",
+    "Debussy",
+    "Hokusai"
+  ],
+  "missions": [
+    "MESSENGER"
+  ],
+  "story": "The side of Mercury centered on 330 degrees east. The yellow-white burst just below the center is Kuiper crater, 62 kilometers across. It stands out because it is young: its bright blanket of thrown-out rock will darken over several hundred million years. The white burst at the lower right is Debussy, and the long pale streaks from the top are rays from Hokusai.",
+  "source": {
+    "kind": "frames",
+    "mission": "MESSENGER",
+    "instrument": "MDIS WAC",
+    "view": "stack",
+    "cache": "mercury-globe-330-east-messenger",
+    "arcsec_per_pixel": 1.0,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "433 nm": "#0000ff",
+        "480 nm": "#0080ff",
+        "559 nm": "#80ff00",
+        "629 nm": "#80ff00",
+        "749 nm": "#00ff00",
+        "828 nm": "#ff8000",
+        "899 nm": "#ff8000",
+        "996 nm": "#ff0000"
+      },
+      "weights": {
+        "433 nm": 1,
+        "480 nm": 0,
+        "559 nm": 0,
+        "629 nm": 0,
+        "749 nm": 1,
+        "828 nm": 0,
+        "899 nm": 0,
+        "996 nm": 1
+      }
+    },
+    "frames": [
+      {
+        "name": "433 nm",
+        "center_nm": 433,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "480 nm",
+        "center_nm": 480,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "559 nm",
+        "center_nm": 559,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "629 nm",
+        "center_nm": 629,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "749 nm",
+        "center_nm": 749,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "828 nm",
+        "center_nm": 828,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "899 nm",
+        "center_nm": 899,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      },
+      {
+        "name": "996 nm",
+        "center_nm": 996,
+        "obs_id": "MSGRMDS_5001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington (MESSENGER). Developed by RRR + Claude. Not made or endorsed by NASA, APL or Carnegie.",
+    "sources": [
+      {
+        "name": "MESSENGER MDIS eight-filter map of Mercury (MDR), PDS Imaging Node",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_5001/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 60,
+    "saturation": 2.0,
+    "even": true
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "Kuiper crater is 62 kilometers in diameter; bright and colorful mostly because it is young; its rays will fade over several hundred million years",
+        "source": "https://science.nasa.gov/photojournal/a-close-up-view-of-mercurys-colors-2/"
+      },
+      {
+        "text": "Kuiper at 11.3 S, 328.6 E",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA14863"
+      },
+      {
+        "text": "Debussy's extensive rays; first seen by spacecraft in 2008",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA13471"
+      },
+      {
+        "text": "Hokusai's rays extend over a thousand kilometers",
+        "source": "https://science.nasa.gov/photojournal/hokusai-paints-a-wave-of-rays/"
+      },
+      {
+        "text": "the map: eight narrow-band filters, pictures taken from orbit",
+        "source": "https://science.nasa.gov/photojournal/a-colored-kuiper/"
+      },
+      {
+        "text": "blue tones: low-reflectance material; orange: smooth volcanic plains, in the same three filters",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA19421"
+      },
+      {
+        "text": "young crater rays look light blue or white; the plains formed from very fluid lavas",
+        "source": "https://science.nasa.gov/photojournal/colors-of-the-innermost-planet-view-1/"
+      }
+    ]
+  }
+}

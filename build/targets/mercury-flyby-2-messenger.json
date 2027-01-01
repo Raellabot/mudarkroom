@@ -1,0 +1,164 @@
+{
+  "id": "mercury-flyby-2-messenger",
+  "name": "Mercury from MESSENGER, October 6, 2008",
+  "blurb": "Mercury as MESSENGER flew away from it: a mosaic of nine camera pointings, 99 frames in all. Eleven color filters, each its own layer, from violet to near-infrared, 0.43 to 1.01 µm. First look: infrared (996 nm) as red, near-infrared (749 nm) as green and violet (433 nm) as blue, with the color turned up a lot. To your eyes Mercury would look gray-brown. Stray light in the camera was taken off the night side.",
+  "type": "Planets",
+  "aliases": [
+    "Mercury",
+    "MESSENGER",
+    "MDIS",
+    "second flyby",
+    "Kuiper crater",
+    "Hokusai",
+    "Debussy"
+  ],
+  "missions": [
+    "MESSENGER"
+  ],
+  "story": "MESSENGER took these pictures on October 6, 2008, leaving Mercury after its second flyby. The bright spot just below the center is Kuiper crater, first seen by Mariner 10 in the 1970s. Most of the land to its right had never been seen by a spacecraft. The long pale streaks that run down from the top are rays from a young crater, Hokusai, and reach more than 1,000 kilometers. The other rayed crater, at the lower right, is Debussy.",
+  "source": {
+    "kind": "frames",
+    "mission": "MESSENGER",
+    "instrument": "MDIS WAC",
+    "view": "stack",
+    "cache": "mercury-flyby-2-messenger",
+    "arcsec_per_pixel": 1.0,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "433 nm": "#0000ff",
+        "480 nm": "#0080ff",
+        "559 nm": "#80ff00",
+        "629 nm": "#80ff00",
+        "699 nm": "#80ff00",
+        "749 nm": "#00ff00",
+        "828 nm": "#ff8000",
+        "899 nm": "#ff8000",
+        "947 nm": "#ff8000",
+        "996 nm": "#ff0000",
+        "1013 nm": "#ff8000"
+      },
+      "weights": {
+        "433 nm": 1,
+        "480 nm": 0,
+        "559 nm": 0,
+        "629 nm": 0,
+        "699 nm": 0,
+        "749 nm": 1,
+        "828 nm": 0,
+        "899 nm": 0,
+        "947 nm": 0,
+        "996 nm": 1,
+        "1013 nm": 0
+      }
+    },
+    "frames": [
+      {
+        "name": "433 nm",
+        "center_nm": 433,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "480 nm",
+        "center_nm": 480,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "559 nm",
+        "center_nm": 559,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "629 nm",
+        "center_nm": 629,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "699 nm",
+        "center_nm": 699,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "749 nm",
+        "center_nm": 749,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "828 nm",
+        "center_nm": 828,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "899 nm",
+        "center_nm": 899,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "947 nm",
+        "center_nm": 947,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "996 nm",
+        "center_nm": 996,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      },
+      {
+        "name": "1013 nm",
+        "center_nm": 1013,
+        "obs_id": "08280_DEP_WAC_MOSAIC_2",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington (MESSENGER). Developed by RRR + Claude. Not made or endorsed by NASA, APL or Carnegie.",
+    "sources": [
+      {
+        "name": "MESSENGER MDIS calibrated images, PDS Imaging Node",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_2001/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 60,
+    "saturation": 2.5,
+    "even": true
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "Kuiper just south of center, identified in Mariner 10 images in the 1970s; most of the terrain east of it seen for the first time; rays from a young crater in the north; a rayed crater southeast of Kuiper",
+        "source": "https://science.nasa.gov/photojournal/mercury-as-never-seen-before/"
+      },
+      {
+        "text": "99 frames, 3 columns by 3 rows by 11 filters",
+        "source": "https://science.nasa.gov/photojournal/what-a-difference-a-week-can-make/"
+      },
+      {
+        "text": "Hokusai's rays extend over 1,000 kilometers (source: over a thousand kilometers)",
+        "source": "https://science.nasa.gov/photojournal/hokusai-paints-a-wave-of-rays/"
+      },
+      {
+        "text": "first spacecraft images of Debussy came from the second flyby",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA13471"
+      },
+      {
+        "text": "infrared, near-infrared and violet pictures shown as red, green and blue; an eye sees about 400 to 700 nm",
+        "source": "https://science.nasa.gov/photojournal/mercury-shows-its-true-colors/"
+      }
+    ]
+  }
+}

@@ -211,7 +211,7 @@ SILVER = "#fff4e6"
 # The page's own development steps on one or more layers, for the check pictures: black point, weights and colors, the stretch, the white point.
 def shade(arrs, blacks, weights, colors, preset):
     s = sum((np.clip(a - b, 0, None) / max(1 - b, 1e-6) * w)[..., None] * np.array([int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)], np.float32) for a, b, w, c in zip(arrs, blacks, weights, colors))
-    s = s * 3.0 / max(len(arrs), 3)
+    s = s * 3.0 / max(sum(w > 0 for w in weights), 3)   # the page counts only the layers that are on
     big, q = s.mean(-1), preset["softening"]
     fac = np.where(big > 0, np.arcsinh(big * q / preset["stretch"]) * (0.1 / np.arcsinh(0.1 * q)) / np.maximum(big, 1e-9), 0)
     rgb = s * fac[..., None]
@@ -245,7 +245,7 @@ def build_frames(cfg, outdir):
             "id": lid, "mission": src["mission"], "instrument": src["instrument"], "label": fr["name"], "kind": "optical-ir", "center_nm": fr["center_nm"],
             "file": f"layers/{lid}.f16.gz", "preview_file": f"layers/{lid}.preview.f16.gz",
             "encoding": {"format": "float16-le-gzip", "scale": top, "percentiles": {str(p): round(float(np.percentile(vals, p)), 6) for p in ex.PERCENTILES}},
-            "default_color": "#ffffff", "default_weight": round(fin.get("weight", 1) * top / big, 4), "obs_ids": [fr["obs_id"]], "primary_source": fr.get("link", fr["url"]),
+            "default_color": "#ffffff", "default_weight": round(fin.get("weight", 1) * (1 if fin.get("even") else top / big), 4), "obs_ids": [fr["obs_id"]], "primary_source": fr.get("link", fr["url"]),
         }
         if fr.get("exposure_s"):
             layer["exposure_s"] = fr["exposure_s"]

@@ -1,0 +1,93 @@
+{
+  "id": "caloris-basin-messenger",
+  "name": "Caloris basin, Mercury",
+  "blurb": "The Caloris basin from MESSENGER's sharpest color map. Three color filters, each its own layer: violet, near-infrared and infrared, 0.43 to 1.00 µm. First look: infrared (996 nm) as red, near-infrared (749 nm) as green and violet (433 nm) as blue, with the color turned up a lot. To your eyes Mercury would look gray-brown. The map joins pictures taken under different light, so the soft green patches, strongest near the top right, come from the lighting and not from the ground. North is up.",
+  "type": "Planets",
+  "aliases": [
+    "Mercury",
+    "MESSENGER",
+    "MDIS",
+    "Caloris Planitia",
+    "impact basin",
+    "Munch",
+    "Sander",
+    "Poe"
+  ],
+  "missions": [
+    "MESSENGER"
+  ],
+  "story": "Caloris is an impact basin about 1,550 kilometers across. The plains that fill it, orange here, are volcanic. The bright orange spots just inside the rim are thought to mark volcanic features. The three dark blue craters near the top left are Munch, Sander and Poe, which dug up darker rock from below the plains.",
+  "source": {
+    "kind": "frames",
+    "mission": "MESSENGER",
+    "instrument": "MDIS WAC",
+    "view": "stack",
+    "cache": "caloris-basin-messenger",
+    "arcsec_per_pixel": 1.0,
+    "first_look": {
+      "id": "enhanced-color",
+      "name": "Enhanced color",
+      "colors": {
+        "433 nm": "#0000ff",
+        "749 nm": "#00ff00",
+        "996 nm": "#ff0000"
+      },
+      "weights": {
+        "433 nm": 1,
+        "749 nm": 1,
+        "996 nm": 1
+      }
+    },
+    "frames": [
+      {
+        "name": "433 nm",
+        "center_nm": 433,
+        "obs_id": "MSGRMDS_6001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_6001/"
+      },
+      {
+        "name": "749 nm",
+        "center_nm": 749,
+        "obs_id": "MSGRMDS_6001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_6001/"
+      },
+      {
+        "name": "996 nm",
+        "center_nm": 996,
+        "obs_id": "MSGRMDS_6001",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_6001/"
+      }
+    ],
+    "credit": "Data: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington (MESSENGER). Developed by RRR + Claude. Not made or endorsed by NASA, APL or Carnegie.",
+    "sources": [
+      {
+        "name": "MESSENGER MDIS three-filter map of Mercury (MD3), PDS Imaging Node",
+        "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/msgrmds_6001/"
+      }
+    ]
+  },
+  "finish": {
+    "stretch": 0.6,
+    "black": 1,
+    "white": 60,
+    "saturation": 1.8,
+    "even": true
+  },
+  "facts": {
+    "checked": "2027-01-01",
+    "claims": [
+      {
+        "text": "Caloris basin is about 1,550 kilometers in diameter; bright orange spots just inside the rim are thought to mark volcanic features",
+        "source": "https://science.nasa.gov/photojournal/caloris-basin-in-color/"
+      },
+      {
+        "text": "Munch, Sander and Poe, left to right, in the northwest of Caloris: smooth volcanic plains look orange and the darker rock they dug up looks blue",
+        "source": "https://photojournal.jpl.nasa.gov/catalog/PIA19421"
+      },
+      {
+        "text": "infrared, near-infrared and violet pictures shown as red, green and blue; an eye sees about 400 to 700 nm",
+        "source": "https://science.nasa.gov/photojournal/mercury-shows-its-true-colors/"
+      }
+    ]
+  }
+}
